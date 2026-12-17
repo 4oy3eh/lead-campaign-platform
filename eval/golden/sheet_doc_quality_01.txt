@@ -1,0 +1,100 @@
+# Labelling sheet — task doc_quality v1
+# Fill in the value after each colon. Leave a block unanswered to skip
+# that document. Do not reorder or delete the ### header lines.
+#
+# is_real_business (yes | no | unsure)
+#     Does this text come from the website of a real, operating business or
+#     organisation? Answer no for a parked domain, a hosting placeholder, a
+#     hijacked or spam page, an error page, or a page with no content at all.
+#     Answer unsure only when the text genuinely could be either.
+# has_classifiable_signal (yes | no)
+#     Does the text say what the business actually does, well enough to place
+#     it in an industry taxonomy? A single trade word is enough -
+#     'Tanzschule', 'CNC Drehtechnik' - while a company name and a welcome
+#     greeting are not. This is a separate question from the one above: a real
+#     business can have a document that identifies it without saying what it
+#     sells, and that document is useless to a classifier.
+# correct_status (ok | empty | junk | dead)
+#     The status this document should carry. ok: usable text from a real site.
+#     empty: a real site whose text says nothing usable, or no text at all.
+#     junk: not a real company's page - parked, hijacked, blocked, an error
+#     dump, a cookie wall or an unrendered template. dead: the site could not
+#     be reached at all, so there is no text to read.
+# junk_kind (parked | hijacked | blocked | error_dump | consent_banner | unrendered_template | other)
+#     Which kind of junk. parked: a domain-for-sale or registrar holding page.
+#     hijacked: a real domain now serving unrelated spam, usually gambling or
+#     pharma. blocked: a bot wall or captcha. error_dump: a server error or
+#     stack trace. consent_banner: nothing but a cookie dialog.
+#     unrendered_template: raw template placeholders such as {{title}}. other:
+#     junk that fits none of these.
+# note (free text)
+#     Why this was a hard call. One line, free text.
+
+### 0001 https://www.tischlerei-musterholz.example/  [language: ?]
+--- document ---
+TITLE: Tischlerei Musterholz – Möbel nach Maß und Bestattungen
+META: Ihre Tischlerei in Musterstadt: Einbaumöbel, Küchen, Innentüren. Außerdem Bestattungsinstitut mit eigener Trauerhalle.
+LEISTUNGEN: Einbauschränke / Küchen nach Maß / Innentüren und Treppen / Fenster aus Holz / Bestattungen: Erd-, Feuer- und Seebestattung, Bestattungsvorsorge, Überführungen
+HOME: Willkommen bei der Tischlerei Musterholz. Seit 1978 fertigen wir in unserer Werkstatt Möbel nach Maß für Wohnung, Praxis und Laden. Im Trauerfall sind wir Tag und Nacht für Sie erreichbar: Unser Bestattungsinstitut übernimmt alle Formalitäten.
+IMPRESSUM: Tischlerei Musterholz GmbH / Beispielweg 12, 00123 Musterstadt / Geschäftsführer: Max Mustermann / Tel. 0000 123456 / E-Mail: info(at)tischlerei-musterholz(punkt)example / Registergericht: Amtsgericht Musterstadt, HRB 00123
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 
+
+### 0002 https://www.beispiel-haustechnik.example/  [language: de]
+--- document ---
+TITLE: Beispiel Haustechnik GmbH & Co. KG | Heizung Sanitär Klima
+META: Heizungsbau, Badsanierung, Lüftung und Klimatechnik in Exempeldorf und Umgebung. 24-Stunden-Notdienst.
+LEISTUNGEN: Heizungsmodernisierung / Wärmepumpen / Badsanierung / Lüftungsanlagen / Klimageräte / Wartung und Notdienst
+HOME: Wir sind Ihr Meisterbetrieb für Heizung, Sanitär und Klima. Von der Beratung über die Planung bis zur Montage erhalten Sie alles aus einer Hand. Unser Team aus 25 Monteuren ist im ganzen Landkreis unterwegs.
+IMPRESSUM: Beispiel Haustechnik GmbH & Co. KG / Industriering 4, 00234 Exempeldorf / Registergericht: Amtsgericht Musterstadt, HRA 00234 / Persönlich haftende Gesellschafterin: Beispiel Haustechnik Verwaltungs-GmbH, Amtsgericht Musterstadt, HRB 00235 / Diese vertreten durch die Geschäftsführer Erika Musterfrau und Hans Beispiel / Telefon: +49 (0) 0000 98765 / E-Mail: kontakt [at] beispiel-haustechnik [dot] example
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 
+
+### 0003 http://malermeister-platzhalter.example/  [language: ?]
+--- document ---
+TITLE: Malermeister Paul Platzhalter
+HOME: Maler- und Lackierarbeiten, Fassadenanstrich, Tapezieren und Bodenbeläge. Kostenlose Beratung vor Ort.
+IMPRESSUM: Inhaber: Paul Platzhalter, Malermeister / Einzelunternehmen / Farbgasse 3, 00345 Musterstadt / Telefon 0000 34567 / Mobil 0000 3456789 / E-Mail: maler.platzhalter@mail.example / Zuständige Kammer: Handwerkskammer Musterstadt
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 
+
+### 0004 https://www.muster-steuerberatung.example/  [language: ?]
+--- document ---
+TITLE: Muster & Partner Steuerberater PartG mbB
+META: Steuerberatung, Lohnbuchhaltung, Jahresabschluss und Unternehmensberatung für Mittelstand und Freiberufler.
+LEISTUNGEN: Finanzbuchhaltung / Lohn- und Gehaltsabrechnung / Jahresabschlüsse / Steuererklärungen / Existenzgründungsberatung / Unternehmensnachfolge
+HOME: Unsere Kanzlei betreut seit über 30 Jahren Handwerksbetriebe, Ärzte und Freiberufler. Wir arbeiten digital mit DATEV Unternehmen online.
+IMPRESSUM: Muster & Partner Steuerberater PartG mbB / Kanzleiweg 9, 00456 Musterstadt / Partner: StB Dipl.-Kfm. Moritz Muster, StBin Jana Exempel, StB Udo Unbekannt / Partnerschaftsregister: Amtsgericht Musterstadt, PR 00045 / Zuständige Kammer: Steuerberaterkammer Musterland / Telefon: 0000 45600 / E-Mail: kanzlei (ät) muster-steuerberatung.example
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 
+
+### 0005 https://www.autohaus-exempel.example/  [language: ?]
+--- document ---
+TITLE: Autohaus Exempel – Neu- und Gebrauchtwagen, Werkstatt, Waschstraße
+META: Ihr Autohaus in Beispielhausen: über 150 Gebrauchtwagen, Meisterwerkstatt für alle Marken und Waschstraße mit Innenreinigung.
+LEISTUNGEN: Gebrauchtwagen / Finanzierung und Leasing / Inspektion und HU / Reifenservice / Unfallinstandsetzung / Waschstraße: Programme ab 8 Euro, Innenreinigung, Lackpflege
+HOME: Bei uns finden Sie geprüfte Gebrauchtwagen mit Garantie. Unsere Meisterwerkstatt repariert Fahrzeuge aller Marken, und in unserer Waschstraße glänzt Ihr Auto in fünf Minuten wieder.
+IMPRESSUM: Autohaus Exempel GmbH / Ausfallstraße 100, 00567 Beispielhausen / Geschäftsführer: Otto Normalverbraucher / Telefon 0000 5670 / E-Mail verkauf@autohaus-exempel.example / HRB 00567 / Bankverbindung: IBAN DE00 0000 0000 0000 0000 00
+JSONLD: AutoDealer, AutoRepair, AutoWash
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 

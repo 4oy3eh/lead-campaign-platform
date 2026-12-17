@@ -1,0 +1,19 @@
+{anrede_line}
+
+ich nehme Bezug auf unsere Schreiben vom {datum_schreiben_1} und {datum_schreiben_2}.
+
+{ki_url_text}
+
+**Warum wir Ihnen schreiben**
+
+Viele kleine und mittelständische Unternehmen verlieren im Alltag Zeit durch unklare Abläufe und doppelte Arbeit. Muster Beratung hilft, diese Abläufe zu ordnen, damit Ihr Team sich auf das Wesentliche konzentriert.
+
+**Unverbindliches Kennenlernen**
+
+In einem kurzen Online-Gespräch von 15 Minuten klären wir, ob unser Angebot zu Ihnen passt.
+
+{terminlink}
+
+Mit freundlichen Grüßen
+Erika Musterfrau
+Muster Beratung GmbH

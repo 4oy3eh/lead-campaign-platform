@@ -1,0 +1,12 @@
+{
+ "name": "r1_B_lite_secq_m",
+ "model": "gemini-2.5-flash-lite",
+ "template": "prompts/v3.txt",
+ "max_secondary": 3,
+ "schema": "areas_first",
+ "top_k": 10,
+ "candidates": "baseline",
+ "thinking_budget": 0,
+ "author": "r1-B",
+ "notes": "lite25_v3 + a verbatim zitat before each secondary code + drop secondaries the judge marks niedrig. Run: run_b.py SPEC DATASET SPLIT --sec-quote --sec-floor mittel."
+}

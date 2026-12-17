@@ -1,0 +1,27 @@
+# The PostgreSQL server the test suite runs against (test/conftest.py).
+#
+#   mise run db-up      start it and wait until it accepts connections
+#   mise run db-down    stop it; the data lives in tmpfs and is gone
+#
+# Same image as the CI service container (.github/workflows/check.yml) and the
+# same major version as the production server. Only for tests: trust auth, no
+# password, reachable from this machine only.
+
+# One fixed name, so every checkout shares one server on port 55432.
+name: lead-campaign-platform-test
+
+services:
+  postgres:
+    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    environment:
+      POSTGRES_HOST_AUTH_METHOD: trust
+    ports:
+      - "127.0.0.1:55432:5432"
+    # PGDATA of the 17 image; from PostgreSQL 18 on it is /var/lib/postgresql.
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres"]
+      interval: 2s
+      timeout: 5s
+      retries: 30

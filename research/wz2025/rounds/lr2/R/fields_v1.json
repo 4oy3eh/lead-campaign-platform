@@ -1,0 +1,28 @@
+{
+ "T": {"route": "T", "field": "organisation", "options": [
+  ["kein Verband: Unternehmen, Praxis, Einrichtung oder Verein, der selbst Leistungen für Kunden oder Teilnehmer anbietet (Code nach dieser Leistung)", null],
+  ["Vereinigung von Unternehmen, Betrieben oder Einrichtungen (Branchenverband, Kammer, Innung): 94.11.0", "94.11.0"],
+  ["Vereinigung einzelner Berufsangehöriger oder Fachleute (Berufsverband, Fachgesellschaft): 94.12.0", "94.12.0"],
+  ["Gewerkschaft oder Beamtenbund: 94.20.0", "94.20.0"],
+  ["Partei: 94.92.0", "94.92.0"],
+  ["Kirche oder Religionsgemeinschaft: 94.91.0", "94.91.0"],
+  ["Sportverband, Sportbund oder Liga: 93.19.0", "93.19.0"],
+  ["einzelner Sportverein: 93.12.0", "93.12.0"],
+  ["Verein oder Verband für Kultur, Musik, Heimat oder Hobby: 94.99.2", "94.99.2"],
+  ["Verein oder Verband für Bildung, Wissenschaft oder Forschung: 94.99.1", "94.99.1"],
+  ["Verbraucher-, Mieter- oder Automobilverein: 94.99.3", "94.99.3"],
+  ["Jugendverband: 94.99.4", "94.99.4"],
+  ["andere Vereinigung (Selbsthilfe, Umwelt, Senioren, Städte und Kreise, Förderverein): 94.99.9", "94.99.9"]
+ ]},
+ "H": {"route": "H", "field": "unterkunft", "options": [
+  ["keine Unterkunft als Hauptgeschäft", null],
+  ["Hotel mit Restaurant, auch für Gäste von außen: 55.10.1", "55.10.1"],
+  ["Hotel ohne Restaurant, höchstens Frühstück: 55.10.2", "55.10.2"],
+  ["Gasthof: Gaststätte oder Gasthaus mit Gästezimmern: 55.10.3", "55.10.3"],
+  ["Pension: Gästezimmer, Essen nur für Hausgäste: 55.10.4", "55.10.4"],
+  ["Ferienwohnungen, -häuser oder -zimmer zur Selbstversorgung: 55.20.2", "55.20.2"],
+  ["Erholungs- oder Ferienheim für einen bestimmten Personenkreis: 55.20.1", "55.20.1"],
+  ["Jugendherberge, Hostel oder Hütte: 55.20.3", "55.20.3"],
+  ["Campingplatz: 55.30.1", "55.30.1"]
+ ]}
+}

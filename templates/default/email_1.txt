@@ -1,0 +1,19 @@
+{anrede_line}
+
+{if has_pdf_2}ich nehme Bezug auf unsere Schreiben vom {datum_schreiben_1} und vom {datum_schreiben_2}. Siehe Anlage.{endif}{if pdf_count == 1}ich nehme Bezug auf unser Schreiben vom {datum_schreiben_1}. Siehe Anlage.{endif}{if not pdf_count}ich melde mich heute mit einem Anliegen, das für Ihr Unternehmen interessant sein könnte.{endif}
+
+{ki_url_text}
+
+**Warum wir Ihnen schreiben**
+
+Viele kleine und mittelständische Unternehmen verlieren im Alltag Zeit durch unklare Abläufe und doppelte Arbeit. Muster Beratung hilft, diese Abläufe zu ordnen, damit Ihr Team sich auf das Wesentliche konzentriert.
+
+**Unverbindliches Kennenlernen**
+
+In einem kurzen Online-Gespräch von 15 Minuten klären wir, ob unser Angebot zu Ihnen passt.
+
+{terminlink}
+
+Mit freundlichen Grüßen
+Erika Musterfrau
+Muster Beratung GmbH

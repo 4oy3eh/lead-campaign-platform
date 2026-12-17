@@ -1,0 +1,16 @@
+{
+ "name": "r1_C_both_rep",
+ "model": "gemini-3.1-flash-lite",
+ "template": "rounds/r1/C/r1_C_both.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 13,
+ "detailed": 0,
+ "candidates": "r_pool10p3v2",
+ "thinking_budget": null,
+ "thinking_level": "minimal",
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "Second run of r1_C_both (runner rounds/r1/C/run_c.py --notes rounds/r1/C/notes.json).",
+ "author": "r1-C"
+}

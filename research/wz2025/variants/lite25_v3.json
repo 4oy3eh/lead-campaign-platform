@@ -1,0 +1,4 @@
+{"name": "lite25_v3", "model": "gemini-2.5-flash-lite", "template": "prompts/v3.txt",
+ "max_secondary": 3, "schema": "areas_first", "top_k": 10, "candidates": "baseline",
+ "thinking_budget": 0, "author": "orchestrator",
+ "notes": "Backup: the best 2.5-flash-lite configuration so far (areas first + examples)."}

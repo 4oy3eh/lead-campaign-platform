@@ -1,0 +1,97 @@
+{
+  "smtp": {
+    "host": "smtp.yourprovider.com",
+    "port": 587,
+    "imap_port": 993,
+    "user": "your-email@example.com",
+    "password": "your-app-password",
+    "from_email": "your-email@example.com",
+    "from_name": "Your Name"
+  },
+  "campaign": {
+    "delay_between_emails": 120,
+    "letter_1_days_before": 14,
+    "letter_2_days_before": 7,
+    "followup_reminder_days": 7,
+    "email_subject": "Zusammenarbeit und Vereinbarung eines Zoom-Meetings",
+    "terminlink": "https://calendly.com/your-name/30min"
+  },
+  "database": {
+    "postgres_host": "localhost",
+    "postgres_port": 5432,
+    "postgres_database": "lead_campaign",
+    "postgres_user": "postgres",
+    "postgres_password": ""
+  },
+  "output": {
+    "pdf_directory": "data/pdfs"
+  },
+  "test_mode": {
+    "enabled": true,
+    "test_email": "your-test-email@example.com"
+  },
+  "llm": {
+    "entries": [
+      {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "provider": "gemini",
+        "api_key": "your-gemini-api-key",
+        "model": "gemini-3.1-flash-lite",
+        "label": "Account 1"
+      }
+    ],
+    "timeout": 60,
+    "privacy_filter": true
+  },
+  "gemini": {
+    "prompt_file": "prompts/ki_personalization.txt"
+  },
+  "discovery": {
+    "model": "gemini-pro-latest",
+    "llm_timeout": 180,
+    "thinking_budget": 512,
+    "fetch_timeout": 15,
+    "parallel_fetch": 8,
+    "enrich_parallel": 4
+  },
+  "email_import": {
+    "fetch_timeout": 15,
+    "parallel_fetch": 8
+  },
+  "extractor": {
+    "use_playwright": false,
+    "fetch_timeout": 20,
+    "signal_threshold_words": 5,
+    "render_threshold_words": 15,
+    "max_target_pages": 4,
+    "max_leistungen_words": 800,
+    "cache_ttl_days": 30,
+    "drop_home_when_covered": false
+  },
+  "contact_forms": {
+    "delay_between_forms": 120,
+    "request_timeout": 30,
+    "sender": {
+      "name": "Your Name",
+      "email": "your-email@example.com",
+      "phone": "+49 XXX XXXXXXX",
+      "company": "Your Company Name",
+      "website": "www.your-website.com"
+    }
+  },
+  "pdf": {
+    "margin_left_mm": 25,
+    "margin_right_mm": 20,
+    "margin_top_p1_mm": 50,
+    "margin_top_p2_mm": 25,
+    "margin_bottom_mm": 28,
+    "address_gap_mm": 28
+  },
+  "company": {
+    "app_title": "Lead Campaign Platform"
+  },
+  "ui": {
+    "language": null
+  },
+  "first_run_completed": false
+}

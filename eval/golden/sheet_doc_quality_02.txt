@@ -1,0 +1,93 @@
+# Labelling sheet — task doc_quality v1
+# Fill in the value after each colon. Leave a block unanswered to skip
+# that document. Do not reorder or delete the ### header lines.
+#
+# is_real_business (yes | no | unsure)
+#     Does this text come from the website of a real, operating business or
+#     organisation? Answer no for a parked domain, a hosting placeholder, a
+#     hijacked or spam page, an error page, or a page with no content at all.
+#     Answer unsure only when the text genuinely could be either.
+# has_classifiable_signal (yes | no)
+#     Does the text say what the business actually does, well enough to place
+#     it in an industry taxonomy? A single trade word is enough -
+#     'Tanzschule', 'CNC Drehtechnik' - while a company name and a welcome
+#     greeting are not. This is a separate question from the one above: a real
+#     business can have a document that identifies it without saying what it
+#     sells, and that document is useless to a classifier.
+# correct_status (ok | empty | junk | dead)
+#     The status this document should carry. ok: usable text from a real site.
+#     empty: a real site whose text says nothing usable, or no text at all.
+#     junk: not a real company's page - parked, hijacked, blocked, an error
+#     dump, a cookie wall or an unrendered template. dead: the site could not
+#     be reached at all, so there is no text to read.
+# junk_kind (parked | hijacked | blocked | error_dump | consent_banner | unrendered_template | other)
+#     Which kind of junk. parked: a domain-for-sale or registrar holding page.
+#     hijacked: a real domain now serving unrelated spam, usually gambling or
+#     pharma. blocked: a bot wall or captcha. error_dump: a server error or
+#     stack trace. consent_banner: nothing but a cookie dialog.
+#     unrendered_template: raw template placeholders such as {{title}}. other:
+#     junk that fits none of these.
+# note (free text)
+#     Why this was a hard call. One line, free text.
+
+### 0001 https://www.it-beispiel.example/  [language: en]
+--- document ---
+TITLE: IT Beispiel UG (haftungsbeschränkt) – Software & IT Consulting
+META: Custom software development, IT consulting and managed hardware for small businesses.
+HOME: We build web applications and internal tools for small and medium-sized companies, advise on IT security and supply and maintain office hardware. Download our free checklist and win a voucher worth 50 euro in our newsletter raffle.
+IMPRESSUM: IT Beispiel UG (haftungsbeschränkt) / Platzhalterallee 21, 00678 Musterstadt / Managing director: Tina Testfrau / Phone: +49 0000 678901 / Email: hello@it-beispiel.example / Commercial register: HRB 00678, Amtsgericht Musterstadt
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 
+
+### 0002 https://www.sportverein-musterstadt.example/  [language: ?]
+--- document ---
+TITLE: SV Musterstadt 1921 e.V.
+HOME: Fußball, Turnen, Tischtennis und Gesundheitssport für alle Altersgruppen. Probetraining jederzeit möglich.
+IMPRESSUM: SV Musterstadt 1921 e.V. / Sportplatzweg 1, 00789 Musterstadt / Vertretungsberechtigter Vorstand: 1. Vorsitzende Klara Fiktiv, 2. Vorsitzender Lars Lorem / Vereinsregister: Amtsgericht Musterstadt, VR 00789 / E-Mail: vorstand(at)sportverein-musterstadt.example
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 
+
+### 0003 https://www.beispiel-energie-ag.example/  [language: ?]
+--- document ---
+TITLE: Beispiel Energie AG – Strom und Wärme aus der Region
+META: Regionaler Energieversorger: Ökostrom, Erdgas, Wärmecontracting und Ladesäulen für Elektroautos.
+LEISTUNGEN: Stromtarife / Gastarife / Wärmecontracting / Photovoltaik-Pachtmodelle / Ladeinfrastruktur
+HOME: Die Beispiel Energie AG versorgt rund 40.000 Haushalte und Betriebe in der Region mit Strom und Gas.
+IMPRESSUM: Beispiel Energie AG / Energieplatz 1, 00890 Exempeldorf / Vorstand: Dr. Erwin Exempel (Vorsitzender), Sabine Stichprobe / Vorsitzender des Aufsichtsrats: Bürgermeister a. D. Gustav Gänsefüßchen / Handelsregister: Amtsgericht Musterstadt, HRB 00890 / Telefon: 0000 890-0 / E-Mail: service@beispiel-energie-ag.example
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 
+
+### 0004 https://www.cafe-am-musterplatz.example/  [language: ?]
+--- document ---
+TITLE: Café am Musterplatz
+HOME: Frühstück, hausgemachte Torten und Mittagstisch. Ihr Ansprechpartner für Feiern: Herr Moritz Muster. Kontakt über das Formular.
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 
+
+### 0005 https://www.fahrschule-beispiel.example/  [language: ?]
+--- document ---
+TITLE: Fahrschule Beispiel – Führerschein Klasse B, A, BE
+HOME: Theorieunterricht montags und mittwochs, Ferienkurse, Motorradausbildung.
+IMPRESSUM: Fahrschule Beispiel / Inh. Lieschen Müller-Muster e.K. / Lenkradstraße 5, 00901 Beispielhausen / Telefon: 0000 90123 / E-Mail: Bitte nutzen Sie unser Kontaktformular. / HRA 00901, Amtsgericht Musterstadt
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 

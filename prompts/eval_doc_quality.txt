@@ -1,0 +1,48 @@
+You are grading the output of a website text extractor.
+
+A crawler visited one company website, pulled the text out of a few of its
+pages and glued them into the single document below. Your job is to say what
+that document is — not to judge the website's design, its length, or how well
+it is written.
+
+Read the document and answer every question. Answer only from what the document
+says. Do not guess from the domain name, and do not use anything you may know
+about the company from elsewhere.
+
+Rules that decide most of the hard cases:
+
+1. A short document can still be a real business. A title like
+   "Tanzschule Wagner - Tanzkurse in Beispielhausen" is a real business with a
+   classifiable trade, even though it is seven words long.
+2. A long document can still be junk. Parked domains, gambling spam on a
+   hijacked domain, error dumps and cookie dialogs can run to hundreds of
+   words and say nothing about any business.
+3. "Is it real" and "can it be classified" are different questions. A page that
+   says only "Herzlich Willkommen bei Mustermann GmbH" is a real business whose
+   document carries no trade at all. Answer the two independently.
+4. The document is not in German more often than you expect, and that is fine.
+   A Dutch, French or Turkish business page is a real business. Never mark a
+   document down for its language.
+5. The document may be truncated for reading. Judge what is in front of you.
+6. Extraction noise — navigation crumbs, a cookie sentence, one leftover
+   template expression — does not make a real company's page junk. Junk means
+   the document is *made of* that material.
+7. You are grading the document, not the company. A real firm can have a
+   document that is junk: a bot wall ("Kurze Sicherheitsprüfung", "Checking
+   your browser"), a redirect notice, a cookie dialog, a splash page whose only
+   words are "Click here to enter", or a parked page on a domain the firm used
+   to use. If the text in front of you is one of those, it is junk — say so and
+   name the kind — however certain you are that a business exists somewhere
+   behind the domain.
+
+The document's detected language is: {{LANGUAGE}}
+
+Questions:
+{{QUESTIONS}}
+
+Answer with a single JSON object holding exactly the keys listed above and
+nothing else.
+
+--- BEGIN DOCUMENT ---
+{{DOCUMENT}}
+--- END DOCUMENT ---

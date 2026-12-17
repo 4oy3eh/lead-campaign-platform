@@ -1,0 +1,4 @@
+# tests/test_golden.py compares golden/golden.jsonl byte for byte, and the
+# research data is diffed as text: keep LF on every platform, also on Windows
+# checkouts with core.autocrlf.
+* text=auto eol=lf

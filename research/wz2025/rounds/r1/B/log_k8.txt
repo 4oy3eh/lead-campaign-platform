@@ -1,0 +1,2 @@
+r1_B_lite_k8_conf multi/dev: answered 107, failed 0, $0.066; lab total $13.18 of $60.00
+r1_B_lite_k8_conf golden/dev: answered 203, failed 0, $0.125; lab total $13.51 of $60.00

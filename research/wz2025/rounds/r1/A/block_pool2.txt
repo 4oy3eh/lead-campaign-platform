@@ -1,0 +1,41 @@
+
+**Typische Fehler — auch hier gibt es keinen Sekundärcode:**
+
+- **Verband, Kammer, Gewerkschaft, Fachgesellschaft:** Tagungen,
+  Kongresse, Messen, Verbandszeitschrift und Publikationen, Seminare für
+  Mitglieder, Rechtsschutz, Versicherungs-, Energie-, Einkaufs- und
+  Rabattangebote für Mitglieder, Vermarktung der Produkte der Mitglieder.
+  Das alles ist die Verbandstätigkeit selbst. Ein Verband ist nicht seine
+  Mitglieder: ein Verband der Versicherer ist kein Versicherer. Ausnahme:
+  ein offenes Fort- und Weiterbildungsprogramm für Fachleute (eigene
+  Akademie, Kurse mit Terminen) bekommt einen Bildungscode.
+- **Zusatzleistungen zum eigenen Verkauf:** Finanzierung, Leasing und
+  Versicherung beim Autohändler; Restaurierung der eigenen Verkaufsware
+  beim Antiquitätenhändler; Lagerung und Lieferung beim Großhändler;
+  weitere Produktgruppen und Services im selben Laden (Hilfsmittel in der
+  Apotheke, Fotoservice in der Drogerie). Beratung, Schulung, Software oder
+  Leihgeräte zu den eigenen Produkten beim Hersteller.
+- **Ein Haus im Gastgewerbe:** die Bar oder der Festsaal des eigenen
+  Restaurants; Restaurant, Bar und Wellness eines Hotels oder einer Pension
+  für die eigenen Gäste.
+- **Dieselbe Tätigkeit für ein anderes Objekt:** Wohn- und
+  Gewerbeimmobilien, Krippe und Kindergarten derselben Kita. Vergib den
+  Code des Überwiegenden; einen zweiten nur für einen getrennten
+  Betriebsteil (eigenes Gebäude, eigene Abteilung). Ein Hort für
+  Schulkinder ist dagegen ein eigener Bereich.
+- **Träger und Dachorganisationen:** Einrichtungen anderer Gliederungen,
+  Leitbild, geförderte Projekte. Codiert wird nur, was diese Seite selbst
+  als Angebot betreibt.
+
+**WEITERE KANDIDATEN** (der zweite Kandidatenblock) wurden automatisch für
+mögliche Nebenbereiche gesucht; die meisten davon treffen nicht zu. Vergib
+einen davon nur, wenn alle drei Antworten **Ja** sind:
+
+1. **Eigenes Angebot an Dritte?** Die Firma selbst verkauft oder erbringt
+   die Leistung an Kunden — nicht nur an Mitglieder, Schüler oder Gäste,
+   nicht nur für den eigenen Betrieb.
+2. **Ein anderes Geschäft?** Der Bereich ist mehr als eine Teilleistung,
+   ein Zubehör oder ein Service der Haupttätigkeit.
+3. **Passt der Code genau?** Der Code beschreibt genau diesen Bereich, nicht
+   nur ein Stichwort daraus.
+

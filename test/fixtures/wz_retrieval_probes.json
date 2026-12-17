@@ -1,0 +1,349 @@
+{
+  "description": "Hand-written German website snippets with the WZ 2025 code each should retrieve. Used by 'python -m enrichment.wz_classifier.probe' to measure top-K recall of the embedding retriever without waiting for human-labelled golden data. Texts imitate what a CompactSiteDoc carries: what the business says about itself, in its own words. 'expected' lists every code that is defensibly correct — where a concept genuinely spans sibling codes (Ingenieurbüro, Handelsvertretung) forcing one would measure the author's guess rather than the retriever.",
+  "wz_version": "WZ 2025",
+  "probes": [
+    {
+      "id": "unternehmensberatung",
+      "group": "pilot",
+      "expected": ["70.20.0"],
+      "text": "Wir beraten mittelständische Unternehmen bei Strategie, Organisation und Prozessoptimierung. Unsere Schwerpunkte sind Change-Management, Restrukturierung, Kostensenkungsprogramme und Interim Management. Über 200 erfolgreiche Projekte in Industrie und Handel."
+    },
+    {
+      "id": "personalberatung",
+      "group": "pilot",
+      "expected": ["78.10.0", "70.20.0"],
+      "text": "Personalberatung und Executive Search. Wir besetzen Fach- und Führungspositionen, führen Direktansprache durch und begleiten den gesamten Auswahlprozess bis zur Vertragsunterzeichnung."
+    },
+    {
+      "id": "zeitarbeit",
+      "group": "pilot",
+      "expected": ["78.20.1", "78.20.2"],
+      "text": "Zeitarbeit und Arbeitnehmerüberlassung. Wir stellen Ihnen kurzfristig qualifizierte Mitarbeiter für Produktion, Logistik und Handwerk zur Verfügung. Über 500 Zeitarbeitnehmer im Einsatz."
+    },
+    {
+      "id": "steuerberatung",
+      "group": "pilot",
+      "expected": ["69.20.2"],
+      "text": "Steuerberatungskanzlei für Unternehmer und Freiberufler. Jahresabschlüsse, Steuererklärungen, Lohnbuchhaltung und Betriebsprüfungen. Ihr Steuerberater in Fragen der Unternehmensnachfolge."
+    },
+    {
+      "id": "buchfuehrung",
+      "group": "pilot",
+      "expected": ["69.20.3"],
+      "text": "Wir übernehmen Ihre laufende Finanzbuchhaltung: Belegerfassung, Kontierung, Umsatzsteuervoranmeldung und offene Posten. Buchführungsbüro für kleine und mittlere Betriebe."
+    },
+    {
+      "id": "wirtschaftspruefung",
+      "group": "pilot",
+      "expected": ["69.20.1"],
+      "text": "Wirtschaftsprüfungsgesellschaft. Wir prüfen Jahres- und Konzernabschlüsse nach HGB und IFRS, erstellen Sonderprüfungen und Unternehmensbewertungen. Vereidigte Buchprüfer."
+    },
+    {
+      "id": "rechtsanwalt",
+      "group": "pilot",
+      "expected": ["69.10.1"],
+      "text": "Rechtsanwaltskanzlei mit Schwerpunkt Arbeitsrecht, Familienrecht und Verkehrsrecht. Wir vertreten Sie außergerichtlich und vor Gericht. Erstberatung nach Terminvereinbarung."
+    },
+    {
+      "id": "versicherungsmakler",
+      "group": "pilot",
+      "expected": ["66.22.1"],
+      "text": "Ihr unabhängiger Versicherungsmakler. Wir vergleichen die Tarife aller Gesellschaften und vermitteln Ihnen die passende Haftpflicht-, Hausrat- und Gewerbeversicherung. Als Makler stehen wir auf Ihrer Seite, nicht auf der des Versicherers."
+    },
+    {
+      "id": "versicherungsvertreter",
+      "group": "pilot",
+      "expected": ["66.22.2"],
+      "text": "Ihre Generalagentur vor Ort. Als gebundener Versicherungsvertreter betreue ich Kunden meiner Gesellschaft in allen Fragen der Vorsorge, Sach- und Kfz-Versicherung."
+    },
+    {
+      "id": "kreditvermittlung",
+      "group": "pilot",
+      "expected": ["66.19.2"],
+      "text": "Baufinanzierung und Ratenkredit zum Bestzins. Wir vermitteln Ihnen Darlehen von über 400 Banken und Sparkassen, prüfen Förderprogramme und begleiten Sie bis zur Auszahlung. Unabhängige Finanzierungsvermittlung."
+    },
+    {
+      "id": "callcenter",
+      "group": "pilot",
+      "expected": ["82.20.0"],
+      "text": "Ihr Partner für Kundenservice. Inbound- und Outbound-Telefonie, Terminvereinbarung, Bestellannahme, Hotline und Beschwerdemanagement. 120 Arbeitsplätze an zwei Standorten."
+    },
+    {
+      "id": "handelsvertretung_maschinen",
+      "group": "pilot",
+      "expected": ["46.14.9", "46.14.1", "46.14.2", "46.14.3"],
+      "text": "Handelsvertretung für Maschinen und technische Anlagen. Wir vertreten europäische Hersteller im deutschen Markt, betreuen den Außendienst und vermitteln Geschäfte auf Provisionsbasis. Kein Eigenlager."
+    },
+    {
+      "id": "handelsvertretung_lebensmittel",
+      "group": "pilot",
+      "expected": ["46.17.2", "46.17.1"],
+      "text": "Handelsagentur für Lebensmittel und Getränke. Wir vermitteln als Handelsvertreter im Namen und für Rechnung namhafter Produzenten an Großhandel und Filialisten."
+    },
+    {
+      "id": "immobilienmakler_wohnen",
+      "group": "pilot",
+      "expected": ["68.31.1"],
+      "text": "Immobilienmakler für Wohnimmobilien. Wir vermitteln Eigentumswohnungen, Einfamilienhäuser und Grundstücke, erstellen Wertermittlungen und begleiten Sie zum Notartermin."
+    },
+    {
+      "id": "hausverwaltung",
+      "group": "pilot",
+      "expected": ["68.32.1"],
+      "text": "WEG- und Mietverwaltung. Wir verwalten Wohnungseigentümergemeinschaften, erstellen Hausgeldabrechnungen, organisieren Eigentümerversammlungen und koordinieren Handwerker."
+    },
+    {
+      "id": "werbeagentur",
+      "group": "pilot",
+      "expected": ["73.11.0"],
+      "text": "Werbeagentur für Markenführung und Kampagnen. Wir entwickeln Corporate Design, Anzeigen, Plakate und Onlinewerbung und übernehmen die komplette Kampagnenplanung."
+    },
+    {
+      "id": "marktforschung",
+      "group": "pilot",
+      "expected": ["73.20.0"],
+      "text": "Institut für Markt- und Meinungsforschung. Wir führen Telefon- und Onlinebefragungen, Fokusgruppen und Panelstudien durch und werten sie statistisch aus."
+    },
+    {
+      "id": "softwareentwicklung",
+      "group": "pilot",
+      "expected": ["62.10.3", "62.10.9"],
+      "text": "Wir entwickeln individuelle Unternehmenssoftware. Von der Anforderungsanalyse über die Programmierung bis zum Betrieb: ERP-Anbindungen, Fachanwendungen und Schnittstellen."
+    },
+    {
+      "id": "webagentur",
+      "group": "pilot",
+      "expected": ["62.10.1"],
+      "text": "Wir gestalten und programmieren Websites und Onlineshops. Webdesign, Responsive Layouts, Content-Management-Systeme und Suchmaschinenoptimierung aus einer Hand."
+    },
+    {
+      "id": "it_systemhaus",
+      "group": "pilot",
+      "expected": ["62.20.1", "62.20.2"],
+      "text": "IT-Systemhaus für den Mittelstand. Wir betreuen Netzwerke und Server, richten Arbeitsplätze ein, beraten zur IT-Sicherheit und übernehmen den laufenden Support."
+    },
+    {
+      "id": "rechenzentrum",
+      "group": "pilot",
+      "note": "LABEL CORRECTED after the first probe run. Originally expected 63.10.1 alone; the retriever answered 63.10.2 and was right. The text names Housing, which 63.10.2 covers explicitly as Colocation-Rechenzentren, and Hosting, which 63.10.9 covers; 63.10.1 is data processing. The probe text spans all three siblings, so all three are accepted.",
+      "expected": ["63.10.2", "63.10.9", "63.10.1"],
+      "text": "Hosting und Housing im deutschen Rechenzentrum. Wir betreiben Server, sichern Ihre Daten und stellen Rechenkapazität und Datenverarbeitungsdienste bereit."
+    },
+    {
+      "id": "uebersetzungsbuero",
+      "group": "pilot",
+      "expected": ["74.30.1"],
+      "text": "Übersetzungsbüro für Fachtexte. Beglaubigte Übersetzungen, technische Dokumentation und Lokalisierung in über 30 Sprachen durch vereidigte Übersetzer."
+    },
+    {
+      "id": "architekturbuero",
+      "group": "pilot",
+      "expected": ["71.11.1", "71.11.2", "71.11.3", "71.11.4"],
+      "text": "Architekturbüro für Hochbau. Wir planen Wohn- und Gewerbebauten von der Entwurfsplanung über die Genehmigungsplanung bis zur Bauleitung."
+    },
+    {
+      "id": "ingenieurbuero",
+      "group": "pilot",
+      "expected": ["71.12.2", "71.12.1", "71.12.6"],
+      "text": "Ingenieurbüro für Tragwerksplanung. Statische Berechnungen, Bewehrungspläne und Standsicherheitsnachweise für Hoch- und Ingenieurbau."
+    },
+    {
+      "id": "elektroinstallation",
+      "group": "trade",
+      "expected": ["43.21.0"],
+      "text": "Elektroinstallation für Neubau und Sanierung. Wir verlegen Leitungen, installieren Verteiler, Beleuchtung und Photovoltaikanschlüsse und prüfen ortsfeste Anlagen nach DGUV V3."
+    },
+    {
+      "id": "sanitaer_heizung",
+      "group": "trade",
+      "expected": ["43.22.0"],
+      "text": "Sanitär, Heizung, Klima. Wir montieren Bäder, tauschen Heizkessel gegen Wärmepumpen und warten Lüftungsanlagen. Notdienst rund um die Uhr."
+    },
+    {
+      "id": "dachdecker",
+      "group": "trade",
+      "expected": ["43.41.1"],
+      "text": "Dachdeckerei und Bauspenglerei. Steildach, Flachdach, Dachfenster und Dachrinnen. Wir decken neu, reparieren Sturmschäden und dämmen Dachgeschosse."
+    },
+    {
+      "id": "malerbetrieb",
+      "group": "trade",
+      "expected": ["43.34.1"],
+      "text": "Malerbetrieb für Innen- und Außenanstriche. Tapezieren, Lackieren, Fassadenanstrich und Wärmedämmverbundsysteme. Meisterbetrieb seit 1978."
+    },
+    {
+      "id": "bautischlerei",
+      "group": "trade",
+      "expected": ["43.32.2", "16.23.0"],
+      "text": "Bautischlerei und Innenausbau. Wir fertigen und montieren Türen, Fenster, Treppen und Einbauschränke nach Maß."
+    },
+    {
+      "id": "gala_bau",
+      "group": "trade",
+      "expected": ["81.30.1"],
+      "text": "Garten- und Landschaftsbau. Wir legen Gärten an, pflastern Wege und Einfahrten, bauen Terrassen und Teiche und übernehmen die Grünpflege für Gewerbeobjekte."
+    },
+    {
+      "id": "gebaeudereinigung",
+      "group": "trade",
+      "expected": ["81.21.0"],
+      "text": "Gebäudereinigung für Büros, Praxen und Wohnanlagen. Unterhaltsreinigung, Treppenhausreinigung, Grundreinigung und Winterdienst."
+    },
+    {
+      "id": "kfz_werkstatt",
+      "group": "trade",
+      "expected": ["95.31.3", "95.31.4"],
+      "text": "Freie Kfz-Werkstatt für alle Marken. Inspektion, Bremsen, Kupplung, Klimaservice und HU-Abnahme. Reparatur und Instandhaltung von Pkw und Transportern."
+    },
+    {
+      "id": "spedition",
+      "group": "trade",
+      "expected": ["52.26.1"],
+      "text": "Spedition und Logistik. Wir organisieren Stückgut- und Teilladungsverkehre in ganz Europa, übernehmen Zollabwicklung und Lagerhaltung für unsere Kunden."
+    },
+    {
+      "id": "taxiunternehmen",
+      "group": "trade",
+      "expected": ["49.32.0", "49.33.0"],
+      "text": "Taxi- und Mietwagenunternehmen. Krankenfahrten, Flughafentransfer und Kurierfahrten rund um die Uhr. 18 Fahrzeuge im Einsatz."
+    },
+    {
+      "id": "sicherheitsdienst",
+      "group": "trade",
+      "expected": ["80.01.4", "80.01.5"],
+      "text": "Privater Wach- und Sicherheitsdienst. Objektschutz, Werkschutz, Revierstreifen und Veranstaltungsschutz durch geprüftes Sicherheitspersonal nach §34a GewO."
+    },
+    {
+      "id": "baeckerei",
+      "group": "trade",
+      "expected": ["10.71.0"],
+      "text": "Handwerksbäckerei in vierter Generation. Wir backen Brot, Brötchen und Kuchen täglich frisch in eigener Backstube und beliefern acht Filialen."
+    },
+    {
+      "id": "restaurant",
+      "group": "trade",
+      "expected": ["56.11.1"],
+      "text": "Restaurant mit gutbürgerlicher Küche. Mittagstisch, Abendkarte und Bedienung am Platz. Wir richten Familienfeiern und Betriebsfeste bis 80 Personen aus."
+    },
+    {
+      "id": "hotel",
+      "group": "trade",
+      "expected": ["55.10.1"],
+      "text": "Hotel mit 42 Zimmern, Restaurant und Tagungsräumen. Übernachtung mit Frühstücksbuffet, Wellnessbereich und Parkplätzen direkt am Haus."
+    },
+    {
+      "id": "friseursalon",
+      "group": "trade",
+      "expected": ["96.21.0"],
+      "text": "Friseursalon für Damen und Herren. Schneiden, Föhnen, Farbe, Strähnen und Hochsteckfrisuren. Terminvereinbarung online oder telefonisch."
+    },
+    {
+      "id": "kosmetikstudio",
+      "group": "trade",
+      "expected": ["96.22.0"],
+      "text": "Kosmetikstudio für Gesichtsbehandlungen, Wimpernverlängerung, Maniküre und dauerhafte Haarentfernung. Wir beraten Sie zu Ihrem Hauttyp."
+    },
+    {
+      "id": "fitnessstudio",
+      "group": "trade",
+      "expected": ["93.13.0"],
+      "text": "Fitnessstudio auf 1200 Quadratmetern. Geräte- und Freihanteltraining, Kurse, Personal Training und Sauna. Mitgliedschaft ab 29 Euro monatlich."
+    },
+    {
+      "id": "fotostudio",
+      "group": "trade",
+      "expected": ["74.20.1"],
+      "text": "Fotostudio für Porträt-, Hochzeits- und Businessfotografie. Wir fotografieren im Studio und vor Ort und liefern retuschierte Bilder digital."
+    },
+    {
+      "id": "bestattungsinstitut",
+      "group": "trade",
+      "expected": ["96.30.1"],
+      "text": "Bestattungsinstitut. Wir begleiten Angehörige bei Erd-, Feuer- und Seebestattungen, übernehmen Formalitäten, Überführung und Trauerdruck."
+    },
+    {
+      "id": "zahnarztpraxis",
+      "group": "trade",
+      "expected": ["86.23.0"],
+      "text": "Zahnarztpraxis für die ganze Familie. Prophylaxe, Füllungen, Zahnersatz, Implantologie und Kinderzahnheilkunde. Angstpatienten willkommen."
+    },
+    {
+      "id": "physiotherapie",
+      "group": "trade",
+      "expected": ["86.95.1"],
+      "text": "Praxis für Physiotherapie. Krankengymnastik, manuelle Therapie, Lymphdrainage und Rückenschule auf Rezept und als Privatleistung."
+    },
+    {
+      "id": "apotheke",
+      "group": "trade",
+      "expected": ["47.73.0"],
+      "text": "Ihre Apotheke im Zentrum. Rezepteinlösung, Arzneimittelberatung, Rezepturen aus eigener Herstellung, Blutdruckmessung und Botendienst."
+    },
+    {
+      "id": "tierarztpraxis",
+      "group": "trade",
+      "expected": ["75.00.1"],
+      "text": "Tierarztpraxis für Kleintiere. Impfungen, Kastrationen, Zahnbehandlung, Röntgen und Ultraschall für Hund, Katze und Heimtiere."
+    },
+    {
+      "id": "fahrschule",
+      "group": "trade",
+      "expected": ["85.53.1"],
+      "text": "Fahrschule für alle Klassen. Theorieunterricht, Fahrstunden, Intensivkurse und Auffrischungsfahrten. Wir bringen Sie sicher zum Führerschein."
+    },
+    {
+      "id": "kindergarten",
+      "group": "longtail",
+      "expected": ["85.10.2"],
+      "text": "Unser Kindergarten betreut 75 Kinder ab drei Jahren in vier Gruppen. Wir arbeiten nach dem situationsorientierten Ansatz und bieten Frühstück und Mittagessen."
+    },
+    {
+      "id": "musikschule",
+      "group": "longtail",
+      "expected": ["85.52.0"],
+      "text": "Musikschule für Kinder und Erwachsene. Einzel- und Gruppenunterricht in Klavier, Gitarre, Geige und Gesang, Musikalische Früherziehung und Orchester."
+    },
+    {
+      "id": "universitaetsbibliothek",
+      "group": "longtail",
+      "expected": ["91.11.0"],
+      "text": "Die Universitätsbibliothek bietet Zugang zu Fachliteratur, Zeitschriften und Datenbanken. Ausleihe, Fernleihe, Lesesäle und Schulungen für Studierende und Lehrende."
+    },
+    {
+      "id": "museum",
+      "group": "longtail",
+      "expected": ["91.21.0"],
+      "text": "Unser Museum zeigt die Stadtgeschichte in einer Dauerausstellung und wechselnden Sonderausstellungen. Führungen, museumspädagogische Angebote und Archivbestände."
+    },
+    {
+      "id": "sportverein",
+      "group": "longtail",
+      "expected": ["93.12.0"],
+      "text": "Der Turn- und Sportverein bietet Fußball, Handball, Turnen und Leichtathletik in 14 Abteilungen. Über 1800 Mitglieder, Trainingszeiten und Beitrittsformular auf der Website."
+    },
+    {
+      "id": "kleingartenverein",
+      "group": "longtail",
+      "expected": ["94.99.9", "94.99.2"],
+      "text": "Der Kleingartenverein bewirtschaftet 120 Parzellen im Vereinsgelände. Unsere Gartenfreunde pflegen Beete, Obstbäume und das Vereinsheim. Satzung, Pachtvertrag und Termine der Mitgliederversammlung finden Sie hier."
+    },
+    {
+      "id": "kirchengemeinde",
+      "group": "longtail",
+      "expected": ["94.91.0"],
+      "text": "Herzlich willkommen in unserer Kirchengemeinde. Gottesdienste, Konfirmandenunterricht, Kirchenmusik und Seelsorge. Termine der Gemeindeversammlung und Kontakt zum Pfarramt."
+    },
+    {
+      "id": "ferienwohnung",
+      "group": "longtail",
+      "expected": ["55.20.2"],
+      "text": "Gemütliche Ferienwohnungen und Apartments an der Ostsee. Fewo mit Meerblick, Übernachtung mit Frühstück, wochenweise Vermietung an Urlaubsgäste. Hunde erlaubt."
+    },
+    {
+      "id": "berufsverband",
+      "group": "longtail",
+      "expected": ["94.12.0"],
+      "text": "Der Berufsverband vertritt die Interessen seiner Mitglieder gegenüber Politik und Verwaltung, organisiert Fortbildungen und gibt eine Fachzeitschrift heraus."
+    }
+  ]
+}

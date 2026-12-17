@@ -1,0 +1,16 @@
+{
+ "name": "r3_F_final_rep",
+ "model": "gemini-3.1-flash-lite",
+ "template": "rounds/r3/F/r3_F_final.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 13,
+ "detailed": 0,
+ "candidates": "r_snippool",
+ "thinking_budget": null,
+ "thinking_level": "minimal",
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "r3_F_shop (softened goods bullet) with notes_f2.json = notes_f.json plus: a Dachverband of clubs is coded by the clubs' purpose (music/culture 94.99.2, sport 93.19.0), not 94.11. Runner rounds/r1/C/run_c.py --notes rounds/r3/F/notes_f2.json",
+ "author": "r3-F"
+}

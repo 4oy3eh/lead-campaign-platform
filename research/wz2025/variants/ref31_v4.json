@@ -1,0 +1,4 @@
+{"name": "ref31_v4", "model": "gemini-3.1-flash-lite", "template": "prompts/v4.txt",
+ "max_secondary": 3, "schema": "default", "top_k": 10, "candidates": "baseline",
+ "thinking_level": "minimal", "author": "orchestrator",
+ "notes": "Reference: the shipped configuration since 2026-10-12."}

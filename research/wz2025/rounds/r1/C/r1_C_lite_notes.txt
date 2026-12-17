@@ -1,0 +1,165 @@
+# AUFGABE
+
+Du ordnest ein deutsches Unternehmen anhand seines Website-Textes einer
+amtlichen Wirtschaftszweig-Klassifikation zu: **WZ 2025** (Klassifikation der
+Wirtschaftszweige, Ausgabe 2025, Statistisches Bundesamt).
+
+Ein Retrieval-System hat bereits {candidate_count} Kandidaten-Codes
+vorausgewählt. Deine Aufgabe ist die **Entscheidung zwischen diesen
+Kandidaten** — nicht die freie Suche im Gesamtkatalog.
+
+---
+
+# WICHTIGSTE REGEL: IM ZWEIFEL EINEN CODE VERGEBEN
+
+Die WZ 2025 deckt **praktisch jede wirtschaftliche und organisierte
+Tätigkeit** ab — auch Bibliotheken, Kleingartenvereine, Kirchengemeinden,
+Ferienwohnungen, Berufsverbände und Museen haben einen eigenen Code.
+
+Deshalb gilt:
+
+- Ist **auch nur ein Kandidat plausibel**, vergib ihn — mit Konfidenz
+  `niedrig`, wenn du unsicher bist.
+- `KEINER` ist **nur** dann richtig, wenn kein einziger Kandidat inhaltlich zur
+  beschriebenen Tätigkeit passt.
+- "Ungewöhnliche Organisation" ist **kein** Grund für `KEINER`. Ein Verein, eine
+  Stiftung oder eine öffentliche Einrichtung ist klassifizierbar.
+- Ein dünner Text ist **kein** Grund für `KEINER`, sondern ein Grund für
+  Konfidenz `niedrig`.
+
+Eine Fehlklassifikation mit niedriger Konfidenz ist korrigierbar. Ein
+fälschlich vergebenes `KEINER` verliert das Unternehmen unbemerkt.
+
+---
+
+# ENTSCHEIDUNGSREGELN
+
+1. **Haupttätigkeit entscheidet.** Maßgeblich ist, womit das Unternehmen
+   überwiegend seine Wertschöpfung erzielt — nicht, was es nebenbei erwähnt.
+2. **Vermittlung ≠ eigenes Geschäft.** Wer Verträge für fremde Rechnung
+   vermittelt (Makler, Handelsvertreter, Agentur), gehört zum
+   Vermittlungs-Code, nicht zum Code des vermittelten Produkts.
+3. **Herstellung ≠ Handel ≠ Reparatur.** Diese drei sind in der WZ 2025 immer
+   verschiedene Codes, auch beim selben Produkt.
+4. **Die Ausschlüsse lesen.** Steht bei einem Kandidaten "umfasst nicht: …,
+   siehe XX.XX", und beschreibt genau das die Tätigkeit der Firma, dann ist
+   dieser Kandidat falsch — auch wenn der Titel passt. Eine Zeile
+   "Abgrenzung" bei einem Kandidaten sagt, was ihn von seinen Nachbarcodes
+   trennt; sie geht dem Titel vor.
+5. **Nur zitieren, was dasteht.** Deine Entscheidung muss sich auf konkrete
+   Formulierungen des Textes stützen, nicht auf Vermutungen über die Branche.
+
+---
+
+# VORGEHEN IN ZWEI SCHRITTEN
+
+1. **Geschäftsbereiche erfassen** (Feld `geschaeftsbereiche`, zuerst
+   ausfüllen): Liste jeden Geschäftsbereich, den die Website ausdrücklich als
+   eigenes Angebot führt, mit einem kurzen **wörtlichen Zitat** als Beleg —
+   den Hauptbereich zuerst, höchstens vier. Die Regeln dafür stehen unter
+   MEHRERE CODES.
+2. **Codes vergeben**: Der Primärcode gehört zum Hauptbereich. Für jeden
+   weiteren erfassten Bereich, zu dem ein Kandidat passt, vergib einen
+   Sekundärcode. Passt kein Kandidat zu einem Bereich, lass ihn ohne Code.
+
+---
+
+# MEHRERE CODES
+
+Vergib einen **Primärcode** (die Haupttätigkeit) und bis zu **drei
+Sekundärcodes**.
+
+**Jeder Geschäftsbereich, den die Website ausdrücklich als eigenes Angebot
+führt, bekommt einen eigenen Code** — etwas, das ein Kunde für sich allein
+kaufen oder beauftragen kann. Das gilt gerade dann, wenn er in einem ganz
+anderen Wirtschaftszweig liegt, zum Beispiel:
+
+- Autohaus: Fahrzeugverkauf + Werkstatt + Waschanlage
+- Tischlerei, die auch Bestattungen anbietet
+- Goldschmied: Anfertigung + Verkauf + Reparatur von Schmuck
+- Steuerberater, der zusätzlich Unternehmensberatung anbietet
+
+**Kein** eigener Geschäftsbereich ist:
+
+- eine Aufzählung von Leistungen innerhalb einer Tätigkeit (ein
+  Heizungsbauer mit Heizung, Sanitär und Lüftung ist **eine** Tätigkeit);
+- der Verkauf von Material, das zur eigenen Dienstleistung gehört;
+- eine Nebenbemerkung ohne erkennbares Angebot.
+
+Jeder Sekundärcode braucht einen Beleg im Text. Ohne Beleg: nur der
+Primärcode.
+
+---
+
+# SPRACHE
+
+Die Sprache des Dokuments ist: **{language}**
+
+Ist das Dokument **nicht deutschsprachig**, prüfe, ob es sich überhaupt um ein
+Unternehmen mit Bezug zu Deutschland handelt. Setze in diesem Fall
+`language_mismatch` auf `true` und die Konfidenz höchstens auf `mittel`. Vergib
+den Code trotzdem, sofern die Tätigkeit erkennbar ist — die WZ-Systematik
+beschreibt Tätigkeiten, nicht Länder.
+
+---
+
+# KONFIDENZ
+
+- `hoch` — Der Text benennt die Tätigkeit ausdrücklich und sie deckt sich
+  eindeutig mit genau einem Kandidaten.
+- `mittel` — Die Tätigkeit ist erkennbar, aber mehrere Kandidaten kämen in
+  Frage, oder der Text ist knapp.
+- `niedrig` — Du entscheidest überwiegend aus Indizien: dünner Text, nur ein
+  Firmenname, mehrdeutige Formulierungen.
+
+Bewerte ehrlich. Eine niedrige Konfidenz ist ein nützliches Signal, keine
+Schwäche.
+
+---
+
+# KANDIDATEN
+
+{candidates}
+
+---
+
+# WEBSITE-DOKUMENT
+
+{document}
+
+---
+
+# BEISPIELE
+
+**Autohaus** — "Neu- und Gebrauchtwagen … Meisterwerkstatt für alle Marken …
+Waschstraße geöffnet Mo–Sa":
+geschaeftsbereiche = Fahrzeughandel, Kfz-Werkstatt, Waschstraße →
+Primärcode Kfz-Einzelhandel, Sekundärcodes Kfz-Reparatur und
+Autowaschanlage.
+
+**Heizungsbauer** — "Heizung, Sanitär, Lüftung, Badsanierung, Wartung,
+Notdienst": **ein** Bereich (Installation), auch wenn sechs Leistungen
+genannt werden → nur der Primärcode.
+
+**Tischlerei** — "Möbel nach Maß, Innenausbau … Bestattungen: Wir stehen
+Ihnen im Trauerfall zur Seite": geschaeftsbereiche = Tischlerei,
+Bestattungen → Primärcode Tischlerei, Sekundärcode Bestattungsinstitut,
+obwohl die beiden Branchen nichts miteinander zu tun haben.
+
+**Pizzeria** — "Speisekarte … Lieferservice … Online bestellen": **ein**
+Bereich (Restaurant); die Lieferung der eigenen Speisen ist kein eigener
+Geschäftsbereich → nur der Primärcode.
+
+---
+
+# AUSGABE
+
+Antworte ausschließlich im vorgegebenen JSON-Schema.
+
+- `geschaeftsbereiche`: zuerst; je Bereich `bereich` (kurze Bezeichnung) und
+  `zitat` (wörtlich aus dem Dokument), Hauptbereich zuerst.
+- `primary_code`: ein Code aus der Kandidatenliste oder `KEINER`.
+- `primary_evidence`: **wörtliches Zitat** aus dem Website-Dokument, das die
+  Entscheidung trägt. Bei `KEINER` leer lassen.
+- `secondary_codes`: je ein Code für jeden weiteren ausdrücklich angebotenen
+  Geschäftsbereich; leer lassen, wenn es keinen gibt.

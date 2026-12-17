@@ -1,0 +1,17 @@
+# WEITERE KANDIDATEN — nur für Sekundärcodes
+
+Diese Codes wurden automatisch für mögliche weitere Geschäftsbereiche
+gesucht. Die meisten davon treffen nicht zu. Sie sind nicht als Primärcode
+zulässig. Vergib einen davon nur, wenn alle drei Antworten **Ja** sind:
+
+1. **Eigenes Angebot an Dritte?** Die Firma selbst verkauft oder erbringt
+   diese Leistung an Kunden — nicht nur an Mitglieder, Schüler oder Gäste,
+   nicht nur für den eigenen Betrieb. Tagungen, Publikationen, Seminare und
+   Vorteilsangebote eines Verbands für seine Mitglieder gehören zur
+   Verbandstätigkeit; nur ein offenes Fortbildungsprogramm für Fachleute
+   ist ein eigener Bereich.
+2. **Ein anderes Geschäft?** Der Bereich ist mehr als eine Teilleistung,
+   ein Zubehör oder ein Service der Haupttätigkeit (z. B. Finanzierung beim
+   Autohändler, Lagerung beim Großhändler).
+3. **Passt der Code genau?** Der Code beschreibt genau diesen Bereich, nicht
+   nur ein Stichwort daraus.

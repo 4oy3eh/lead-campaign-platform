@@ -1,0 +1,40 @@
+<!-- Email Signature Template
+     ─────────────────────────────────────────────────────────────────
+     Text variables (substituted at send time):
+       {sender_name}     — sender full name
+       {sender_email}    — sender email address
+       {sender_phone}    — phone number
+       {sender_company}  — company / firm name
+       {sender_website}  — website URL
+
+     Image references (upload images via Company tab → Edit Signature):
+       <img src="cid:sig_img_1">  → sig_image_1.<ext> in profile folder
+       <img src="cid:sig_img_2">  → sig_image_2.<ext> in profile folder
+       … and so on.
+
+     Edit this template in: Company tab → Edit Signature…
+     Image files on disk:   <AppData>/profiles/<profile>/sig_image_1.png …
+     ─────────────────────────────────────────────────────────────────
+-->
+<table style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#333333;margin-top:18px;border-top:1px solid #dddddd;padding-top:12px;">
+  <tr>
+    <!-- Logo column — uncomment after uploading sig_image_1 via the editor -->
+    <!--
+    <td style="padding-right:16px;border-right:2px solid #0066CC;vertical-align:middle;">
+      <img src="cid:sig_img_1" alt="Logo" style="max-width:110px;height:auto;display:block;">
+    </td>
+    -->
+    <td style="vertical-align:top;line-height:1.7;">
+      <strong style="font-size:14px;color:#111111;">{sender_name}</strong><br>
+      <span style="color:#555555;">{sender_company}</span><br>
+      <span style="color:#555555;">{sender_phone}</span><br>
+      <a href="mailto:{sender_email}" style="color:#0066CC;text-decoration:none;">{sender_email}</a><br>
+      <a href="{sender_website}" style="color:#0066CC;text-decoration:none;">{sender_website}</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" style="padding-top:8px;font-size:10px;color:#999999;line-height:1.4;">
+      <!-- Impressum / Legal notice — add your text here -->
+    </td>
+  </tr>
+</table>

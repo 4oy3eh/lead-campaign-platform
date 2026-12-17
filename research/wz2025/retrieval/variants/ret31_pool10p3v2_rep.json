@@ -1,0 +1,4 @@
+{"name": "ret31_pool10p3v2_rep", "model": "gemini-3.1-flash-lite", "template": "prompts/v4.txt",
+ "max_secondary": 3, "schema": "default", "top_k": 13, "candidates": "r_pool10p3v2",
+ "thinking_level": "minimal", "author": "retrieval",
+ "notes": "ref31_v4 with retrieval candidates r_pool10p3v2 (see retrieval/cands.py)."}

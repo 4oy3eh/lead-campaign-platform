@@ -1,0 +1,97 @@
+# Labelling sheet — task doc_quality v1
+# Fill in the value after each colon. Leave a block unanswered to skip
+# that document. Do not reorder or delete the ### header lines.
+#
+# is_real_business (yes | no | unsure)
+#     Does this text come from the website of a real, operating business or
+#     organisation? Answer no for a parked domain, a hosting placeholder, a
+#     hijacked or spam page, an error page, or a page with no content at all.
+#     Answer unsure only when the text genuinely could be either.
+# has_classifiable_signal (yes | no)
+#     Does the text say what the business actually does, well enough to place
+#     it in an industry taxonomy? A single trade word is enough -
+#     'Tanzschule', 'CNC Drehtechnik' - while a company name and a welcome
+#     greeting are not. This is a separate question from the one above: a real
+#     business can have a document that identifies it without saying what it
+#     sells, and that document is useless to a classifier.
+# correct_status (ok | empty | junk | dead)
+#     The status this document should carry. ok: usable text from a real site.
+#     empty: a real site whose text says nothing usable, or no text at all.
+#     junk: not a real company's page - parked, hijacked, blocked, an error
+#     dump, a cookie wall or an unrendered template. dead: the site could not
+#     be reached at all, so there is no text to read.
+# junk_kind (parked | hijacked | blocked | error_dump | consent_banner | unrendered_template | other)
+#     Which kind of junk. parked: a domain-for-sale or registrar holding page.
+#     hijacked: a real domain now serving unrelated spam, usually gambling or
+#     pharma. blocked: a bot wall or captcha. error_dump: a server error or
+#     stack trace. consent_banner: nothing but a cookie dialog.
+#     unrendered_template: raw template placeholders such as {{title}}. other:
+#     junk that fits none of these.
+# note (free text)
+#     Why this was a hard call. One line, free text.
+
+### 0001 https://www.hofgut-muster.example/  [language: ?]
+--- document ---
+TITLE: Hofgut Muster – Milchviehbetrieb, Hofladen und Ferienwohnungen
+META: Familienbetrieb mit 120 Milchkühen, Hofladen mit eigenen Produkten und drei Ferienwohnungen.
+HOME: Auf unserem Hof leben 120 Milchkühe. Im Hofladen verkaufen wir Käse, Eier, Kartoffeln und Obst aus der Region. Urlaub auf dem Bauernhof: Unsere drei Ferienwohnungen bieten Platz für zwei bis sechs Personen.
+IMPRESSUM: Hofgut Muster GbR / Gesellschafter: Jakob Muster und Johanna Muster / Feldweg 2, 00912 Exempeldorf / Telefon 0000 9120 / hofgut [at] hofgut-muster [punkt] example
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 
+
+### 0002 https://www.musterbau-beispielhausen.example/  [language: ?]
+--- document ---
+TITLE: Musterbau Beispielhausen GmbH – Hochbau, Tiefbau, Sanierung
+META: Bauunternehmen in Beispielhausen: Rohbau, schlüsselfertiges Bauen, Kellerabdichtung und Altbausanierung aus einer Hand.
+LEISTUNGEN: Rohbau / Schlüsselfertiges Bauen / Kellerabdichtung / Altbausanierung / Pflasterarbeiten / Kanalbau / Erdarbeiten / Containerdienst
+HOME: Seit drei Generationen steht die Musterbau Beispielhausen GmbH für solides Handwerk im Hoch- und Tiefbau. Wir planen und errichten Einfamilienhäuser, Mehrfamilienhäuser und Gewerbehallen schlüsselfertig, übernehmen Rohbau, Kellerabdichtung und Sanierung im Bestand. Unsere Bauleiter begleiten Sie vom ersten Entwurf bis zur Abnahme. Seit drei Generationen steht die Musterbau Beispielhausen GmbH für solides Handwerk im Hoch- und Tiefbau. Wir planen und errichten Einfamilienhäuser, Mehrfamilienhäuser und Gewerbehallen schlüsselfertig, übernehmen Rohbau, Kellerabdichtung und Sanierung im Bestand. Unsere Bauleiter begleiten Sie vom ersten Entwurf bis zur Abnahme. Seit drei Generationen steht die Musterbau Beispielhausen GmbH für solides Handwerk im Hoch- und Tiefbau. Wir planen und errichten Einfamilienhäuser, Mehrfamilienhäuser und Gewerbehallen schlüsselfertig, übernehmen Rohbau, Kellerabdichtung und Sanierung im Bestand. Unsere Bauleiter begleiten Sie vom ersten Entwurf bis zur Abnahme. Seit drei Generationen steht die Musterbau Beispielhausen GmbH für solides Handwerk im Hoch- und Tiefbau. Wir planen und errichten Einfamilienhäuser, Mehrfamilienhäuser und Gewerbehallen schlüsselfertig, übernehmen Rohbau, Kellerabdichtung und Sanierung im Bestand. Unsere Bauleiter begleiten Sie vom ersten Entwurf bis zur Abnahme. Seit drei Generationen steht die Musterbau Beispielhausen GmbH für solides Handwerk im Hoch- und Tiefbau. Wir planen und errichten Einfamilienhäuser, Mehrfamilienhäuser und Gewerbehallen schlüsselfertig, übernehmen Rohbau, Kellerabdichtung und Sanierung im Bestand. Unsere Bauleiter begleiten Sie vom ersten Entwurf bis zur Abnahme. Seit drei Generationen steht die Musterbau Beispielhausen GmbH für solides Handwerk im Hoch- und Tiefbau. Wir planen und errichten Einfamilienhäuser, Mehrfamilienhäuser und Gewerbehallen schlüsselfertig, übernehmen Rohbau, Kellerabdichtung und Sanierung im Bestand. Unsere Bauleiter begleiten Sie vom ersten Entwurf bis zur Abnahme. Seit drei Generationen steht die Musterbau Beispielhausen GmbH für solides Handwerk im Hoch- und Tiefbau. Wir planen und errichten Einfamilienhäuser, Mehrfamilienhäuser und Gewerbehallen schlüsselfertig, übernehmen Rohbau, Kellerabdichtung und Sanierung im Bestand. Unsere Bauleiter begleiten Sie vom ersten Entwurf bis zur Abnahme. Seit drei Generationen steht die Musterbau Beispielhausen GmbH für solides Handwerk im Hoch- und Tiefbau. Wir planen und errichten Einfamilienhäuser, Mehrfamilienhäuser und Gewerbehallen schlüsselfertig, übernehmen Rohbau, Kellerabdichtung und Sanierung im Bestand. Unsere Bauleiter begleiten Sie vom ersten Entwurf bis zur Abnahme. Seit drei Generationen steht die Musterbau Beispielhausen GmbH für solides Handwerk im Hoch- und Tiefbau. Wir planen und errichten Einfamilienhäuser, Mehrfamilienhäuser und Gewerbehallen schlüsselfertig, übernehmen Rohbau, Kellerabdichtung und Sanierung im Bestand. Unsere Bauleiter begleiten Sie vom ersten Entwurf bis zur Abnahme. Seit drei Generationen steht die Musterbau Beispielhausen GmbH für solides Handwerk im Hoch- und Tiefbau. Wir planen und errichten Einfamilienhäuser, Mehrfamilienhäuser und Gewerbehallen schlüsselfertig, übernehmen Rohbau, Kellerabdichtung und Sanierung im Bestand. Unsere Bauleiter begleiten Sie vom ersten Entwurf bis zur Abnahme. Seit drei Generationen steht die Musterbau Beispielhausen GmbH für solides Handwerk im Hoch- und Tiefbau. Wir planen und errichten Einfamilienhäuser, Mehrfamilienhäuser und Gewerbehallen schlüsselfertig, übernehmen Rohbau, Kellerabdichtung und Sanierung im Bestand. Unsere Bauleiter begleiten Sie vom ersten Entwurf bis zur
+[... truncated for labelling ...]
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 
+
+### 0003 https://www.kanzlei-ohne-namen.example/  [language: ?]
+--- document ---
+TITLE: Rechtsanwaltskanzlei am Beispielmarkt
+META: Arbeitsrecht, Mietrecht und Verkehrsrecht.
+HOME: Wir beraten und vertreten Privatpersonen und Unternehmen.
+IMPRESSUM: Kanzlei am Beispielmarkt / Beispielmarkt 8, 00923 Musterstadt / Zuständige Kammer: Rechtsanwaltskammer Musterland / Berufsrechtliche Regelungen: BRAO, BORA, RVG
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 
+
+### 0004 https://www.reisen-exempel.example/  [language: ?]
+--- document ---
+TITLE: Reisen Exempel – Reisebüro und Busreisen
+META: Pauschalreisen, Kreuzfahrten und eigene Busreisen ab Musterstadt.
+LEISTUNGEN: Reisebüro: Pauschalreisen aller großen Veranstalter, Flüge, Kreuzfahrten / Busunternehmen: Tagesfahrten, Mehrtagesreisen, Vereinsfahrten mit unseren drei Reisebussen
+HOME: Im Reisebüro beraten wir Sie persönlich. Mit unseren eigenen Bussen fahren wir zu Weihnachtsmärkten, an die See und in die Berge.
+IMPRESSUM: Reisen Exempel GmbH / Bahnhofsvorplatz 4, 00934 Musterstadt / Geschäftsführung: Pia Probe, Bernd Beispielhaft, Tom Testmann / Telefon 0000 93400 / E-Mail: info@reisen-exempel.example / IBAN: DE00 1234 5678 0000 0000 00
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 
+
+### 0005 https://www.muster-holding.example/  [language: ?]
+--- document ---
+TITLE: Muster Holding GmbH
+HOME: Herzlich willkommen. Wir freuen uns auf Ihren Besuch.
+IMPRESSUM: Muster Holding GmbH / Musterstraße 1, 00945 Musterstadt / Geschäftsführer: Max Mustermann / HRB 00945
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 

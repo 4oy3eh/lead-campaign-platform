@@ -1,0 +1,4 @@
+{"name": "r1_A_rules", "model": "gemini-3.1-flash-lite", "template": "rounds/r1/A/r1_A_rules.txt",
+ "max_secondary": 3, "schema": "default", "top_k": 13, "candidates": "r_pool10p3v2",
+ "thinking_level": "minimal", "author": "r1-A",
+ "notes": "ret31_pool10p3v2 with V4 plus a three-question check for every secondary code, typed FP patterns from the dev errors and a pool-2 warning."}

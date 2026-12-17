@@ -1,0 +1,16 @@
+{
+ "name": "lr1_P_r94",
+ "model": "gemini-2.5-flash-lite",
+ "template": "prompts/v3.txt",
+ "max_secondary": 3,
+ "schema": "areas_first",
+ "top_k": 10,
+ "detailed": 0,
+ "candidates": "r_snip10",
+ "thinking_budget": 0,
+ "thinking_level": null,
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "Router: documents whose candidates contain a 94.x code get lr1_P_sec (its prompt, [Abschnitt X] tags, abschnitt field); all others get ret25_snip10 unchanged (V3). One call per document. Runner run_p.py --route 94 --route-template rounds/lr1/P/lr1_P_sec.txt.",
+ "author": "lr1-P"
+}

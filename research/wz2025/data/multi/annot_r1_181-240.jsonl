@@ -1,0 +1,60 @@
+{"site": 181, "activities": [{"activity": "Industrieverband der PVC-Folien- und Bahnenhersteller", "code": "94.11.0", "main": true}], "confidence": "hoch"}
+{"site": 182, "activities": [{"activity": "Fotolabor (Filmentwicklung, Abzüge, Digitalisierung)", "code": "74.20.2", "main": true}, {"activity": "Fotostudio (Passbilder, Porträt, Hochzeit, Werbeaufnahmen)", "code": "74.20.1", "main": false}], "confidence": "mittel"}
+{"site": 183, "activities": [{"activity": "Landesverband der Kunstschulen (Dachverband von Bildungseinrichtungen)", "code": "94.99.1", "main": true}], "confidence": "mittel"}
+{"site": 184, "activities": [{"activity": "Augenoptiker (Brillen, Kontaktlinsen)", "code": "47.74.1", "main": true}], "confidence": "hoch"}
+{"site": 185, "activities": [{"activity": "Öffentliche Gemeindebibliothek", "code": "91.11.0", "main": true}, {"activity": "Gemeindearchiv", "code": "91.12.0", "main": false}], "confidence": "mittel"}
+{"site": 186, "activities": [{"activity": "Restaurant mit Bedienung", "code": "56.11.1", "main": true}, {"activity": "Catering", "code": "56.21.0", "main": false}], "confidence": "mittel"}
+{"site": 187, "activities": [{"activity": "Gewerkschaft (Geschäftsstelle)", "code": "94.20.0", "main": true}], "confidence": "hoch"}
+{"site": 188, "activities": [{"activity": "Gewerkschaft und Berufsverband der Forstbeschäftigten", "code": "94.20.0", "main": true}], "confidence": "mittel"}
+{"site": 189, "activities": [{"activity": "Gewerkschaft", "code": "94.20.0", "main": true}], "confidence": "hoch"}
+{"site": 190, "activities": [{"activity": "Rettungsdienst", "code": "86.92.0", "main": true}, {"activity": "Kindertagesstätten", "code": "85.10.2", "main": false}, {"activity": "Tagespflege für Senioren", "code": "87.10.3", "main": false}, {"activity": "Ambulanter Pflegedienst", "code": "86.94.1", "main": false}, {"activity": "Essen auf Rädern (Auslieferung von Apetito-Menüs)", "code": "53.20.4", "main": false}], "confidence": "mittel"}
+{"site": 191, "activities": [{"activity": "Logopädische Praxis", "code": "86.99.0", "main": true}], "confidence": "hoch"}
+{"site": 192, "activities": [{"activity": "Interessenverband der Waldbesitzer", "code": "94.11.0", "main": true}], "confidence": "hoch"}
+{"site": 193, "activities": [{"activity": "Kommunalpolitische Vereinigung einer Partei", "code": "94.92.0", "main": true}], "confidence": "hoch"}
+{"site": 194, "activities": [{"activity": "Betrieb einer Gemeinschaftskläranlage", "code": "37.00.2", "main": true}], "confidence": "hoch"}
+{"site": 195, "activities": [{"activity": "Landesverband der Bergmanns- und bergmännischen Musikvereine", "code": "94.99.2", "main": true}], "confidence": "mittel"}
+{"site": 196, "activities": [{"activity": "Sportverband (Fechten)", "code": "93.19.0", "main": true}], "confidence": "hoch"}
+{"site": 197, "activities": [{"activity": "Herstellung von Sattlerwaren (Zaumzeug)", "code": "15.12.0", "main": true}, {"activity": "Anfertigung von Planen, Markisen, Sonnensegeln", "code": "13.96.0", "main": false}, {"activity": "Aufpolstern und Neubezug von Stühlen und Sesseln", "code": "95.24.0", "main": false}, {"activity": "Reparatur von Taschen", "code": "95.23.0", "main": false}], "confidence": "mittel"}
+{"site": 198, "activities": [{"activity": "Autolackiererei", "code": "95.31.1", "main": true}, {"activity": "Karosseriearbeiten und Unfallreparaturen", "code": "95.31.3", "main": false}], "confidence": "hoch"}
+{"site": 199, "activities": [{"activity": "Kreishandwerkerschaft (Dachverband der Innungen)", "code": "94.11.0", "main": true}], "confidence": "hoch"}
+{"site": 200, "activities": [{"activity": "Pension (Übernachtung mit Frühstück)", "code": "55.10.4", "main": true}, {"activity": "Saalvermietung für Feiern und Tagungen", "code": "68.20.2", "main": false}], "confidence": "mittel"}
+{"site": 201, "activities": [{"activity": "Fachverband und Landesinnung der Elektrohandwerke", "code": "94.11.0", "main": true}, {"activity": "Bildungszentrum Elektrotechnik (Aus- und Weiterbildung)", "code": "85.59.2", "main": false}], "confidence": "mittel"}
+{"site": 202, "activities": [{"activity": "Arbeitnehmerüberlassung / Zeitarbeit", "code": "78.20.1", "main": true}, {"activity": "Direktvermittlung und Headhunting", "code": "78.10.0", "main": false}, {"activity": "Beratung im Personalmanagement", "code": "70.20.0", "main": false}], "confidence": "mittel"}
+{"site": 203, "activities": [{"activity": "Tischler-Innung (Handwerksorganisation)", "code": "94.11.0", "main": true}], "confidence": "hoch"}
+{"site": 204, "activities": [{"activity": "Deutsch-französische Jugendbegegnungen / Sprachreisen (Jugendarbeit)", "code": "88.99.1", "main": true}, {"activity": "Aus- und Fortbildung (Gruppenleiter, Gruppendolmetscher)", "code": "85.59.2", "main": false}], "confidence": "mittel"}
+{"site": 205, "activities": [{"activity": "Kaffeerösterei", "code": "10.83.0", "main": true}, {"activity": "Café", "code": "56.11.4", "main": false}], "confidence": "hoch"}
+{"site": 206, "activities": [{"activity": "Glaser-Innung (Handwerksorganisation)", "code": "94.11.0", "main": true}], "confidence": "hoch"}
+{"site": 207, "activities": [{"activity": "Vermietung einer Ferienwohnung", "code": "55.20.2", "main": true}], "confidence": "hoch"}
+{"site": 208, "activities": [{"activity": "Kindertagesstätte (Kindergarten)", "code": "85.10.2", "main": true}, {"activity": "Hort (Betreuung von Schulkindern)", "code": "88.91.1", "main": false}, {"activity": "Kinderkrippe", "code": "85.10.1", "main": false}, {"activity": "Seniorenwohnen mit Service (Betreuung durch Präsenzkraft)", "code": "88.10.3", "main": false}], "confidence": "mittel"}
+{"site": 209, "activities": [{"activity": "Kindergarten", "code": "85.10.2", "main": true}, {"activity": "Kinderkrippe", "code": "85.10.1", "main": false}], "confidence": "hoch"}
+{"site": 210, "activities": [{"activity": "Wirtschafts- und Arbeitgeberverband der Bauindustrie", "code": "94.11.0", "main": true}], "confidence": "hoch"}
+{"site": 211, "activities": [{"activity": "Verbraucherorganisation (Verbraucherschutz, Interessenvertretung)", "code": "94.99.3", "main": true}, {"activity": "Verbraucherberatung in Beratungsstellen (u. a. Schuldnerberatung)", "code": "88.99.3", "main": false}], "confidence": "mittel"}
+{"site": 212, "activities": [{"activity": "Wissenschaftliche Fachgesellschaft für Medizintechnik", "code": "94.12.0", "main": true}], "confidence": "hoch"}
+{"site": 213, "activities": [{"activity": "Ingenieurplanung von Ingenieurbauwerken (Brücken, Tunnel, Verkehrsinfrastruktur)", "code": "71.12.1", "main": true}, {"activity": "Prüfung, Bauüberwachung und Bauwerksprüfung", "code": "71.12.6", "main": false}], "confidence": "mittel"}
+{"site": 214, "activities": [{"activity": "Elektroinstallation (Elektrofachhandwerk)", "code": "43.21.0", "main": true}], "confidence": "mittel"}
+{"site": 215, "activities": [{"activity": "Craftbier-Brauerei", "code": "11.05.0", "main": true}, {"activity": "Ferienwohnungen", "code": "55.20.2", "main": false}, {"activity": "Bierbad (Wellness)", "code": "96.23.0", "main": false}], "confidence": "hoch"}
+{"site": 216, "activities": [{"activity": "Hotel mit Wirtshaus (Restaurant)", "code": "55.10.1", "main": true}], "confidence": "hoch"}
+{"site": 217, "activities": [{"activity": "Tierarztpraxis für Klein- und Heimtiere", "code": "75.00.1", "main": true}], "confidence": "hoch"}
+{"site": 218, "activities": [{"activity": "Arbeitgeber- und Branchenverband der Systemgastronomie", "code": "94.11.0", "main": true}], "confidence": "hoch"}
+{"site": 219, "activities": [{"activity": "Industrieverband der Geobaustoff-Hersteller", "code": "94.11.0", "main": true}], "confidence": "hoch"}
+{"site": 220, "activities": [{"activity": "Berufsverband der Straßenbau- und Verkehrsingenieure", "code": "94.12.0", "main": true}], "confidence": "hoch"}
+{"site": 221, "activities": [{"activity": "Kassenärztliche Vereinigung (Körperschaft der Vertragsärzte)", "code": "94.12.0", "main": true}], "confidence": "mittel"}
+{"site": 222, "activities": [{"activity": "Vermietung von Schulschließfächern an Schüler/Eltern", "code": "77.22.0", "main": true}], "confidence": "mittel"}
+{"site": 223, "activities": [{"activity": "Wirtschaftsclub / Business-Netzwerk (Verein)", "code": "94.99.9", "main": true}], "confidence": "mittel"}
+{"site": 224, "activities": [{"activity": "Berufsverband nephrologischer Pflegeberufe", "code": "94.12.0", "main": true}, {"activity": "Fort- und Weiterbildung für nephrologisches Fachpersonal", "code": "85.59.2", "main": false}], "confidence": "mittel"}
+{"site": 225, "activities": [{"activity": "Blumengeschäft / Floristik", "code": "47.76.1", "main": true}, {"activity": "Floristik-Kurse und Workshops", "code": "85.52.0", "main": false}], "confidence": "mittel"}
+{"site": 226, "activities": [{"activity": "Kindertagesstätte (Kindergarten)", "code": "85.10.2", "main": true}, {"activity": "Kinderkrippe", "code": "85.10.1", "main": false}], "confidence": "hoch"}
+{"site": 227, "activities": [{"activity": "Sozialwissenschaftliche Praxisforschung und wissenschaftliche Begleitung", "code": "72.20.0", "main": true}, {"activity": "Berufsbegleitende Fortbildung für Fachkräfte der Sozialen Arbeit", "code": "85.59.2", "main": false}], "confidence": "mittel"}
+{"site": 228, "activities": [{"activity": "Brauerei (Gasthausbrauerei, Bierspezialitäten)", "code": "11.05.0", "main": true}, {"activity": "Gasthaus / Restaurant", "code": "56.11.1", "main": false}], "confidence": "mittel"}
+{"site": 229, "activities": [{"activity": "Dachverband katholischer Akademiker- und Studentenverbände", "code": "94.99.9", "main": true}], "confidence": "niedrig"}
+{"site": 230, "activities": [{"activity": "Medizinische Fachgesellschaft für Intensiv- und Notfallmedizin", "code": "94.12.0", "main": true}, {"activity": "Fortbildungskurse und Webinare für Ärzte und Pflege", "code": "85.59.2", "main": false}], "confidence": "mittel"}
+{"site": 231, "activities": [{"activity": "Landesarbeitsgemeinschaft zur Förderung von Tanz in der kulturellen Jugendbildung", "code": "94.99.2", "main": true}, {"activity": "Berufsbegleitende Fortbildung für Tanzpädagog*innen und Multiplikator*innen", "code": "85.59.2", "main": false}], "confidence": "mittel"}
+{"site": 232, "activities": [{"activity": "Grundschule", "code": "85.20.0", "main": true}], "confidence": "hoch"}
+{"site": 233, "activities": [{"activity": "Dachverband von Selbsthilfeorganisationen für Stomaträger (Patientenvertretung)", "code": "94.99.9", "main": true}], "confidence": "hoch"}
+{"site": 234, "activities": [{"activity": "Berufliche Weiterbildung und Umschulung", "code": "85.59.2", "main": true}, {"activity": "Aktivierungs- und Integrationsmaßnahmen für Arbeitslose und Rehabilitanden", "code": "88.99.9", "main": false}], "confidence": "mittel"}
+{"site": 235, "activities": [{"activity": "Verband der öffentlichen Versicherer (Wirtschaftsverband)", "code": "94.11.0", "main": true}], "confidence": "hoch"}
+{"site": 236, "activities": [{"activity": "Einzelhandel mit Damenmode (Boutiquen)", "code": "47.71.0", "main": true}], "confidence": "hoch"}
+{"site": 237, "activities": [{"activity": "Notarkammer (Berufskammer der Notare)", "code": "94.12.0", "main": true}], "confidence": "hoch"}
+{"site": 238, "activities": [{"activity": "Private Kranken- und Krankenzusatzversicherung (inkl. Auslandskrankenversicherung)", "code": "65.12.1", "main": true}, {"activity": "Sterbegeldversicherung", "code": "65.11.0", "main": false}], "confidence": "mittel"}
+{"site": 239, "activities": [{"activity": "Einzelhandel mit Fahrrädern, E-Bikes und Zubehör", "code": "47.63.1", "main": true}, {"activity": "Fahrradreparatur und Durchsichten", "code": "95.29.0", "main": false}, {"activity": "Fahrradverleih", "code": "77.21.0", "main": false}], "confidence": "hoch"}
+{"site": 240, "activities": [{"activity": "Einzelhandel mit Fruchtgummi und Lakritz (Filialen und Onlineshop)", "code": "47.24.0", "main": true}, {"activity": "Herstellung von Fruchtgummi (eigene Rezepturen)", "code": "10.82.0", "main": false}], "confidence": "mittel"}

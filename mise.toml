@@ -1,0 +1,100 @@
+# Pinned toolchain and the quality-gate tasks.
+#
+#   mise install         fetch the pinned tools
+#   mise run setup       install the Python dependencies into .venv
+#   hk install --mise    install the git hooks (hk.pkl)
+#   mise run db-up       start the PostgreSQL test server (needs Docker)
+#   mise run check       the gate: must pass before every commit and PR
+
+[tools]
+python = "3.11.18"
+ruff = "0.17.6"
+hk = "2.15.0"
+# hk evaluates hk.pkl with the pkl CLI.
+pkl = "0.33.1"
+betterleaks = "1.10.1"
+osv-scanner = "2.7.1"
+# The newest release at least 7 days old (renovate.json minimumReleaseAge);
+# 1.4.0 reports the same diagnostics on this code.
+ty = "1.1.0"
+
+[env]
+# Every task runs inside the project venv, built from the pinned python.
+_.python.venv = { path = ".venv", create = true }
+
+[tasks.setup]
+description = "Install app and dev dependencies into .venv"
+run = "python -m pip install -r requirements-dev.txt"
+
+[tasks.lint]
+description = "Lint with ruff (rules in pyproject.toml)"
+run = "ruff check ."
+
+[tasks.fix]
+description = "Apply ruff autofixes"
+run = "ruff check --fix ."
+
+[tasks.imports]
+description = "Check the package layer contracts (import-linter, rules in pyproject.toml)"
+# The whole import graph is built on every run; --no-cache keeps
+# .import_linter_cache out of the working tree.
+run = "lint-imports --no-cache"
+
+[tasks.secrets]
+description = "Scan the working tree for secrets (tracked and untracked, not ignored files)"
+# hk lists the files git would track, so ignored files such as config.json
+# and .venv are never scanned.
+run = "hk check --all --step betterleaks"
+
+[tasks.secrets-history]
+description = "Scan the full git history for secrets"
+run = "betterleaks git . --config .betterleaks.toml --redact --no-banner --verbose"
+
+[tasks.types]
+description = "Type-check the packages listed in [tool.ty] (pyproject.toml)"
+run = "ty check"
+
+[tasks.osv]
+description = "Check pinned Python dependencies against the OSV database"
+# requirements-dev.txt pulls in requirements.txt, so this covers both; the
+# research extras (research/wz2025/requirements.txt) are scanned as well.
+run = "osv-scanner scan source --lockfile requirements-dev.txt --lockfile research/wz2025/requirements.txt"
+
+[tasks.db-up]
+description = "Start the PostgreSQL test server (compose.yaml, 127.0.0.1:55432)"
+run = "docker compose up --detach --wait"
+
+[tasks.db-down]
+description = "Stop the PostgreSQL test server and discard its data"
+run = "docker compose down"
+
+[tasks.test]
+description = "Run the test suite with Qt in offscreen mode, measuring coverage (coverage.xml)"
+env = { QT_QPA_PLATFORM = "offscreen" }
+# The wall-clock budgets run in `timing`: tracing slows them past their limits.
+run = 'python -m pytest test/ research/wz2025/tests -q -m "not timing" --cov --cov-report=xml'
+
+[tasks.test-fast]
+description = "Run the whole suite, timing tests included, without coverage (the pre-push hook)"
+env = { QT_QPA_PLATFORM = "offscreen" }
+# Untraced, so the wall-clock budgets run in the same pass. `check` and CI
+# keep `test` + `timing` + `diff-cover`.
+run = "python -m pytest test/ research/wz2025/tests -q"
+
+[tasks.timing]
+description = "Run the wall-clock budget tests, without coverage"
+env = { QT_QPA_PLATFORM = "offscreen" }
+# Waits for a running `test`, so the budgets are not measured on a busy machine.
+wait_for = ["test"]
+run = 'python -m pytest test/ research/wz2025/tests -q -m timing'
+
+[tasks.diff-cover]
+description = "Fail when less than 90 % of the changed app lines are covered (coverage.xml from `test`)"
+# Reads the coverage.xml of the last `test` run and waits for a running one.
+# The tooling folders are not app code and are not measured.
+wait_for = ["test"]
+run = 'diff-cover coverage.xml --compare-branch=origin/main --fail-under=90 --exclude "test/*" "research/*" "eval/*" "scripts/*" "migrations/*"'
+
+[tasks.check]
+description = "The quality gate: lint, import contracts, types, secrets, dependency audit, tests, budgets, changed-lines coverage"
+depends = ["lint", "imports", "types", "secrets", "osv", "test", "timing", "diff-cover"]

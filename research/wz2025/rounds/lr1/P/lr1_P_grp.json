@@ -1,0 +1,4 @@
+{"name": "lr1_P_grp", "model": "gemini-2.5-flash-lite", "template": "rounds/lr1/P/lr1_P_sec.txt",
+ "max_secondary": 3, "schema": "areas_first", "top_k": 10, "candidates": "r_snip10",
+ "thinking_budget": 0, "author": "lr1-P",
+ "notes": "lr1_P_sec with the candidates grouped under Abschnitt headings instead of the [Abschnitt X] tags (same prompt, same labels). Runner run_p.py --section --group."}

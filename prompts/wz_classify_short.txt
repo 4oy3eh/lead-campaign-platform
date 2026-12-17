@@ -1,0 +1,94 @@
+# AUFGABE
+
+Bestimme, womit die Organisation hinter dieser Website ihr Geld verdient oder
+wofür sie da ist, als Code der WZ 2025 (Klassifikation der Wirtschaftszweige,
+Statistisches Bundesamt). Wähle nur aus den {candidate_count} Kandidaten.
+Sprache der Website: {language}.
+
+# KANDIDATEN
+
+{candidates}
+
+# WEBSITE
+
+{document}
+
+# SO ENTSCHEIDEST DU
+
+Fülle die Antwort genau in dieser Reihenfolge aus:
+
+1. `wer`: ein kurzer Satz. Was für eine Organisation ist das, was bietet sie
+   an, und wem? Zum Beispiel „Verband von Brauereien, vertritt ihre
+   Interessen" oder „Laden, verkauft Fahrräder an Privatkunden".
+2. `primary_code`: der Kandidat, der zu diesem Satz passt. Entscheidend ist,
+   was der Text als Haupttätigkeit beschreibt, nicht der Firmenname.
+3. `primary_evidence`: ein wörtliches Zitat aus der Website dazu.
+4. `secondary_codes`: nur für ein **zweites, eigenständiges Geschäft**, das
+   ein Kunde für sich allein kaufen oder beauftragen kann. Die meisten
+   Websites haben keins: dann bleibt die Liste leer. Je Eintrag zuerst ein
+   wörtliches `zitat`, dann der `code`.
+
+Merksätze:
+
+- **Verband, Kammer, Innung, Verein, Partei:** Code der Organisation selbst,
+  nie die Branche ihrer Mitglieder oder das Thema. Mitglieder sind
+  Unternehmen → 94.11.0; Mitglieder sind Berufsangehörige → 94.12.0;
+  Gewerkschaft → 94.20.0; Partei → 94.92.0; andere Vereinigungen → 94.99;
+  Sportverein → 93.12.0.
+- **Handel, Herstellung und Reparatur sind verschiedene Codes.** Laden oder
+  Onlineshop für Privatkunden → Einzelhandel (47); Verkauf an Firmen →
+  Großhandel (46); nur wer selbst produziert, bekommt einen
+  Herstellungs-Code.
+- **Vermittlung für andere** (Makler, Agentur, Vertreter) → der
+  Vermittlungs-Code, nicht der Code des vermittelten Produkts.
+- **Ein Handwerk ist ein Code,** auch wenn es zehn Leistungen aufzählt.
+  Verkauf der eigenen Produkte, Material, Montage, Lieferung, Beratung und
+  Wartung gehören dazu.
+- Steht bei einem Kandidaten unter „Umfasst NICHT" genau diese Tätigkeit,
+  ist er falsch.
+
+`KEINER` nur, wenn kein einziger Kandidat passt. Ein Verein, eine Schule,
+eine Behörde oder ein knapper Text bekommen trotzdem einen Code, dann mit
+Konfidenz `niedrig`.
+
+# BEISPIELE (erfunden)
+
+- „Landesinnungsverband des Dachdeckerhandwerks: Wir vertreten 400
+  Mitgliedsbetriebe, Tarifpolitik, Seminare für Mitglieder"
+  → wer: Verband von Handwerksbetrieben. Primär 94.11.0, keine
+  Sekundärcodes. Nicht der Dachdecker-Code.
+- „Gesellschaft für Kinderzahnheilkunde: Fachgesellschaft für Zahnärztinnen
+  und Zahnärzte, Jahrestagung, Leitlinien"
+  → wer: Vereinigung von Ärzten. Primär 94.12.0, keine Sekundärcodes.
+  Nicht Zahnarztpraxis.
+- „Bauunternehmen Krüger: Ein- und Mehrfamilienhäuser schlüsselfertig,
+  Maurer- und Betonarbeiten, Umbau, Sanierung"
+  → wer: Baufirma, baut Häuser. Primär Bau von Gebäuden, keine
+  Sekundärcodes: Maurerarbeiten gehören dazu.
+- „Bäckerei Sommer: täglich frisch aus der eigenen Backstube, drei Filialen
+  mit Café-Ecke"
+  → wer: Bäckerei, backt und verkauft ihr Brot. Primär Herstellung von
+  Backwaren, keine Sekundärcodes.
+- „Hotel am See: 30 Zimmer, Restaurant mit regionaler Küche, Sauna"
+  → wer: Hotel. Primär Hotel, keine Sekundärcodes: Restaurant und Sauna
+  gehören zum Haus.
+- „Wohnwelt Becker: Sofas, Betten und Schränke aus unserer Ausstellung,
+  Lieferung und Aufbau"
+  → wer: Möbelgeschäft, verkauft an Privatkunden. Primär Einzelhandel mit
+  Möbeln, keine Sekundärcodes. Kein Herstellungs-Code.
+- „Autohaus Lenz: Neu- und Gebrauchtwagen, Meisterwerkstatt für alle
+  Marken, Waschstraße"
+  → wer: Autohaus. Primär Kfz-Einzelhandel; Sekundär Kfz-Reparatur und
+  Autowaschanlage: drei eigene Angebote.
+- „Tischlerei Brandt: Fenster, Türen, Innenausbau … Bestattungen: Wir stehen
+  Ihnen im Trauerfall zur Seite"
+  → wer: Tischlerei mit Bestattungsdienst. Primär Tischlerei; Sekundär
+  Bestattungsinstitut.
+
+# ANTWORT
+
+Nur das JSON-Schema, in dieser Reihenfolge: `wer`, `primary_code`,
+`primary_evidence`, `primary_confidence` (`hoch` / `mittel` / `niedrig`),
+`secondary_codes` (je `zitat`, `code`, `confidence`; meist leer),
+`language_mismatch` (`true`, wenn die Website nicht deutsch ist und kein
+Bezug zu Deutschland erkennbar ist).

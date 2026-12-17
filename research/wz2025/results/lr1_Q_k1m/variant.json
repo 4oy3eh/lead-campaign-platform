@@ -1,0 +1,16 @@
+{
+ "name": "lr1_Q_k1m",
+ "model": "gemini-2.5-flash-lite",
+ "template": "rounds/lr1/Q/q_k1.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 10,
+ "detailed": 0,
+ "candidates": "r_snip10",
+ "thinking_budget": 0,
+ "thinking_level": null,
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "lr1_Q_k1 (prompt q_k1.txt) + drop secondaries the judge marks niedrig. Run: rounds/lr1/Q/run_q.py SPEC DATASET dev --agent lr1-Q --sec-floor mittel",
+ "author": "lr1-Q"
+}

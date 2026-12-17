@@ -1,0 +1,16 @@
+{
+ "name": "lr1_P_sec",
+ "model": "gemini-2.5-flash-lite",
+ "template": "rounds/lr1/P/lr1_P_sec.txt",
+ "max_secondary": 3,
+ "schema": "areas_first",
+ "top_k": 10,
+ "detailed": 0,
+ "candidates": "r_snip10",
+ "thinking_budget": 0,
+ "thinking_level": null,
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "ret25_snip10 + an abschnitt field (sections among the candidates) before the code, and a short ABSCHNITT block (association != members' trade, shop != maker). Runner run_p.py --section.",
+ "author": "lr1-P"
+}

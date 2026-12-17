@@ -1,0 +1,4 @@
+{"name": "r1_C_lite_notes", "model": "gemini-2.5-flash-lite", "template": "rounds/r1/C/r1_C_lite_notes.txt",
+ "max_secondary": 3, "schema": "areas_first", "top_k": 10, "candidates": "baseline",
+ "thinking_budget": 0, "author": "r1-C",
+ "notes": "lite25_v3 (V3) plus one sentence in rule 4; runner rounds/r1/C/run_c.py --single --notes rounds/r1/C/notes.json attaches the per-code Abgrenzung notes to the candidate entries."}

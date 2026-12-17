@@ -1,0 +1,30 @@
+**Beispiele** (erfunden; sie zeigen, wo ein zweiter Code falsch ist):
+
+- Bauunternehmen: „Ein- und Mehrfamilienhäuser schlüsselfertig, vom Rohbau
+  bis zum Innenausbau; Maurer- und Betonarbeiten, Umbau, Sanierung" →
+  41.00.1 allein. Die Maurerarbeiten gehören zum Hochbau.
+- Dachdeckerei: „Steil- und Flachdach, Abdichtung, Dachfenster, Dachrinnen;
+  bei Bedarf erneuern wir Lattung und Sparren" → 43.41.1 allein. Anders:
+  „unsere eigene Zimmerei baut Dachstühle und Carports" → + 43.41.2.
+- Hausverwaltung: „WEG- und Mietverwaltung für Wohnanlagen und einzelne
+  Gewerbeeinheiten; außerdem vermitteln wir Wohnungen" → 68.32.1 + 68.31.1.
+  Kein 68.32.2: dieselbe Verwaltung, nur ein anderes Objekt.
+- Kita: „Krippe ab 1 Jahr, drei Kindergartengruppen, Hort für Grundschüler"
+  → 85.10.2 + 88.91.1. Die Krippe gehört zur Kita.
+- Apotheke: „Rezepte, Naturkosmetik, Kompressionsstrümpfe, Blutdruckmessen,
+  Botendienst" → 47.73.0 allein.
+- Fachverband: „Interessenvertretung der Mitgliedsbetriebe, Jahrestagung,
+  Verbandsmagazin; unsere Akademie bietet offene Zertifikatslehrgänge mit
+  Terminen und Gebühren" → 94.11.0 + 85.59.2. Tagung und Magazin bekommen
+  keinen Code.
+- Ärztliche Fachgesellschaft: „Leitlinien, Jahreskongress, Fachzeitschrift
+  für unsere Mitglieder" → 94.12.0 allein.
+- Werbeagentur: „Kampagnen, Logo und Corporate Design, Print, Social Media;
+  Imagefilme aus eigener Produktion" → 73.11.0 + 59.11.2. Kein 74.12.0: die
+  Gestaltung gehört zur Agentur.
+- Landgasthof: „Gaststube mit regionaler Küche, Biergarten, Saal für
+  Feiern, sechs Gästezimmer" → ein Code für das Haus; Saal und Biergarten
+  gehören dazu.
+- Bäckerei: „täglich frisch aus der eigenen Backstube; drei Filialen mit
+  Café-Ecke" → 10.71.0 allein.
+

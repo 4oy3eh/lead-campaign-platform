@@ -1,0 +1,16 @@
+{
+ "name": "lr2_S_angp",
+ "model": "gemini-2.5-flash-lite",
+ "template": "rounds/lr2/S/s_angp.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 10,
+ "detailed": 0,
+ "candidates": "r_snip10",
+ "thinking_budget": 0,
+ "thinking_level": null,
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "Paraphrase check of lr2_S_ang on q_k1p. Run: rounds/lr2/S/run_s.py SPEC DATASET dev --agent lr2-S --offers --sec-floor mittel --require-offer",
+ "author": "lr2-S"
+}

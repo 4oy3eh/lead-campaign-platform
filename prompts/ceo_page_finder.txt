@@ -1,0 +1,26 @@
+You are analysing a German company homepage to find a page that lists leadership, management, or team members.
+
+Your task: identify the single best URL that most likely contains the CEO, Geschäftsführer, Inhaber, or management team.
+
+Target pages (in priority order):
+1. /team, /team.html, /unser-team, /our-team
+2. /management, /geschaeftsfuehrung, /geschäftsführung, /fuehrung, /führung
+3. /about, /about-us, /ueber-uns, /über-uns, /wir-ueber-uns
+4. /leadership, /board, /vorstand, /company
+5. Any link whose anchor text contains: Team, Über uns, Management, Geschäftsführer, Führung, Leitung, Vorstand, About
+
+Rules:
+- Return only absolute URLs from the same domain as {base_url}
+- Never return the homepage itself
+- Return at most 2 candidate URLs, ordered by confidence
+- If no suitable page is found, return an empty list
+
+Respond with ONLY valid JSON — no markdown, no explanation:
+{
+  "suggested_urls": ["https://example.de/team", "https://example.de/ueber-uns"]
+}
+
+Homepage URL: {base_url}
+
+Homepage HTML (truncated):
+{html}

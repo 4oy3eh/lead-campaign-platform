@@ -1,0 +1,16 @@
+{
+ "name": "r2_D_snip10ref_rep",
+ "model": "gemini-3.1-flash-lite",
+ "template": "prompts/v4.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 10,
+ "detailed": 0,
+ "candidates": "r_snip10",
+ "thinking_budget": null,
+ "thinking_level": "minimal",
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "Second run of the reference ret31_snip10 (identical spec, prompts/v4.txt), to measure its run-to-run noise; runner harness/run.py.",
+ "author": "r2-D"
+}

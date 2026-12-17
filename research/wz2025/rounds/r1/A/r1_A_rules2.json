@@ -1,0 +1,4 @@
+{"name": "r1_A_rules2", "model": "gemini-3.1-flash-lite", "template": "rounds/r1/A/r1_A_rules2.txt",
+ "max_secondary": 3, "schema": "default", "top_k": 13, "candidates": "r_pool10p3v2",
+ "thinking_level": "minimal", "author": "r1-A",
+ "notes": "r1_A_rules, fixed for the TPs it lost: no Möbel at Tischlerei, Hort kept, Lohnarbeit and own manufacturing or repair beside a shop count, test 2 names kinds of activity."}

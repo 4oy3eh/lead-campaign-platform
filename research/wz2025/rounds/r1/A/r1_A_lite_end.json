@@ -1,0 +1,4 @@
+{"name": "r1_A_lite_end", "model": "gemini-2.5-flash-lite", "template": "rounds/r1/A/r1_A_lite_end.txt",
+ "max_secondary": 3, "schema": "areas_first", "top_k": 10, "candidates": "baseline",
+ "thinking_budget": 0, "author": "r1-A",
+ "notes": "r1_A_lite_rules plus an output rule: exactly one secondary code per further listed area, none for the main area or the represented trade. lite25_v3 plus the r1-A check for every secondary code (own offer to third parties / another business / not a second code for the same activity) and typed FP patterns, incl. 2.5-lite's own: association coded by its members' trade, a trade's own manufacturing, a maker's own retail."}

@@ -1,0 +1,16 @@
+{
+ "name": "r1_C_lite_n94",
+ "model": "gemini-2.5-flash-lite",
+ "template": "rounds/r1/C/r1_C_lite_notes.txt",
+ "max_secondary": 3,
+ "schema": "areas_first",
+ "top_k": 10,
+ "detailed": 0,
+ "candidates": "baseline",
+ "thinking_budget": 0,
+ "thinking_level": null,
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "r1_C_lite_notes with only the four 94.x notes: runner rounds/r1/C/run_c.py --single --notes rounds/r1/C/notes94.json. Golden-only check (budget).",
+ "author": "r1-C"
+}

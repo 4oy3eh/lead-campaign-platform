@@ -1,0 +1,2 @@
+r1_B_lite_gate multi/dev: answered 102, failed 0, $0.079; lab total $9.51 of $60.00
+r1_B_lite_gate golden/dev: answered 203, failed 0, $0.154; lab total $9.94 of $60.00

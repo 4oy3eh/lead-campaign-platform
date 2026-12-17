@@ -1,0 +1,24 @@
+# Artifacts of the WZ research that are never committed (see README.md):
+# scraped site text with personal data, and regenerable vectors and caches.
+
+# Site texts and everything that embeds them
+data/golden_docs.json
+data/multi_docs.json
+data/multi/blind/
+embeddings/inputs.json
+embeddings/docs_clean.json
+tokens/prompts_*.jsonl
+# Raw model answers quote the sites
+raw/
+
+# Regenerable vectors, caches and derived files
+*.npz
+*.npy
+*.pkl
+data/multi/catalog.tsv
+retrieval/work/areas_*.jsonl
+retrieval/work/snippets_*.jsonl
+
+# Local tooling
+.venv_emb/
+data/multi/tools_*/

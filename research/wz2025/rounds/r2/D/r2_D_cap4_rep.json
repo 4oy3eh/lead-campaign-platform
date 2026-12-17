@@ -1,0 +1,12 @@
+{
+ "name": "r2_D_cap4_rep",
+ "model": "gemini-3.1-flash-lite",
+ "template": "rounds/r2/D/r2_D_cap4.txt",
+ "max_secondary": 4,
+ "schema": "default",
+ "top_k": 13,
+ "candidates": "r_pool10p3v2",
+ "thinking_level": "minimal",
+ "author": "r2-D",
+ "notes": "Second run of r2_D_cap4. r2_D_trim with max_secondary 4 ('bis zu vier'); runner rounds/r1/C/run_c.py --notes rounds/r2/D/notes_trim.json"
+}

@@ -1,0 +1,4 @@
+{"name": "lr1_Q_k1p", "model": "gemini-2.5-flash-lite", "template": "rounds/lr1/Q/q_k1p.txt",
+ "max_secondary": 3, "schema": "default", "top_k": 10, "candidates": "r_snip10",
+ "thinking_budget": 0, "author": "lr1-Q",
+ "notes": "Robustness check of lr1_Q_k1: the same content paraphrased, examples reordered and renamed. Run: rounds/lr1/Q/run_q.py SPEC DATASET dev --agent lr1-Q"}

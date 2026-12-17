@@ -1,0 +1,1 @@
+Hallo {anrede_short}, sind unsere Schreiben vom {datum_schreiben_1} und vom {datum_schreiben_2} angekommen? Gerne schicken wir sie Ihnen noch einmal per Email. Viele Grüße, Erika Musterfrau (www.muster-beratung.example)

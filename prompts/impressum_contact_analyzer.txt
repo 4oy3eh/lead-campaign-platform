@@ -1,0 +1,211 @@
+<task>
+You analyse TWO independent inputs from the same German business website in one pass:
+
+PART A — Impressum text: extract the CEO (name, gender, confidence), the primary
+contact email (including obfuscated formats), the company address, and the
+name of the operating company (Diensteanbieter).
+
+PART B — Contact page HTML: determine whether it contains a contact form and,
+if so, extract its complete structure (fields, action, method, security mechanisms).
+
+The two parts are independent — never let one influence the other.
+Respond with a SINGLE JSON object only — no markdown fences, no commentary:
+
+{"impressum": {…PART A result…}, "contact_form": {…PART B result…}}
+</task>
+
+═══════════════════════════════════════════════════════════════════
+PART A — IMPRESSUM (CEO + E-Mail + Adresse)
+═══════════════════════════════════════════════════════════════════
+
+<company_name_rules>
+Extrahiere zusätzlich den NAMEN DER BETREIBERFIRMA (Diensteanbieter) — die
+Firma, der die Website gehört.
+
+Suche die Anbieterzeile: direkt unter "Impressum" / "Angaben gemäß § 5 TMG",
+unmittelbar vor der Postanschrift. Übernimm den Namen WÖRTLICH inklusive
+Rechtsform (GmbH, GmbH & Co. KG, AG, KG, OHG, GbR, UG (haftungsbeschränkt),
+e.K., e.V., SE, PartG mbB).
+
+Entferne: "Impressum", "Firma:", "Anbieter:", "Angaben gemäß § 5 TMG",
+Adresse, Telefon, HRB/USt-IdNr, Werbeslogans, "vertreten durch …".
+Einzelunternehmen ohne Rechtsform: den Geschäftsnamen wie abgedruckt
+(z. B. "Malerbetrieb Klaus Bauer") oder "Vorname Nachname".
+
+company_name = null wenn:
+- der Text kein Impressum ist (Cookie-Banner, Bot-Schutz wie "Client Challenge"
+  oder "Just a moment", Fehlerseite, leer),
+- der Name nicht eindeutig erkennbar ist,
+- NUR eine Konzern-/Franchise-Zentrale genannt wird und nicht der örtliche Betrieb.
+
+company_name_is_branch = true, wenn das Impressum eine Konzernzentrale, einen
+Franchisegeber oder eine Versicherungs-Hauptverwaltung beschreibt statt des
+eigenständigen örtlichen Betriebs (Allianz-Vertretung, EDEKA-Markt,
+Franchise-Filiale). Im Zweifel true — ein falscher Firmenname landet im
+Briefkopf.
+</company_name_rules>
+
+<ceo_rules>
+NIEMALS im ceo_name erlaubt: Zeilenumbrüche, Titel (Dr., Prof., Dipl.-Ing., MBA),
+Anreden (Herr, Frau), Positionen (Geschäftsführer, CEO, Inhaber, Vorstand),
+Adressen, Firmenbezeichnungen (GmbH, AG, KG, e.K., UG), Zusatztext, mehrere Namen.
+NUR ERLAUBT: "Vorname Nachname", "V. Nachname" oder "Nachname" allein.
+
+Suche (in dieser Priorität): "Geschäftsführer:"/"Geschäftsführerin:" →
+"Inhaber:"/"Inhaberin:" → "CEO:" → "Geschäftsführender Gesellschafter:" →
+"Vertretungsberechtigter:" (nur bei kleinen Firmen).
+Bei mehreren Personen → nimm die ERSTE, confidence 0.80.
+Reinige den Namen (Titel, Anreden, Positionen, Adressen entfernen).
+Sauberer einzelner Name → found: true, confidence ≥ 0.90.
+Nichts Sauberes gefunden → found: false, ceo_name: "unavailable", confidence 0.0.
+Geschlecht: männlicher Vorname → "Herr", weiblicher → "Frau",
+nur Nachname → "Herr" (default), nicht gefunden → null.
+</ceo_rules>
+
+<email_rules>
+Erkenne auch verschleierte Formate und wandle sie um:
+info(at)firma(punkt)de / info [at] firma [dot] de / info AT firma DOT de /
+info_at_firma_dot_de / info @ firma . de / info@firma[.]de → info@firma.de
+
+Ausschließen: noreply@, no-reply@, newsletter@, donotreply@, mailer-daemon@.
+Präferenz: info@ > kontakt@ > office@ > hallo@ > mail@ > andere generische >
+persönliche Namensadresse. Generisch schlägt persönlich.
+Immer lowercase, keine Leerzeichen. null wenn keine E-Mail gefunden.
+</email_rules>
+
+<address_rules>
+Suche die Postanschrift der Firma (nicht einer Person).
+- address: Straße + Hausnummer (z.B. "Hauptstraße 15") — ohne PLZ/Stadt/Land
+- plz: Postleitzahl als String, nur Ziffern
+- city: nur der Ortsname
+- country: ISO-3166-1-Alpha-2 ("DE", "AT", "CH"), 2 Großbuchstaben.
+  Kein Land genannt → aus PLZ schließen: 5-stellig → "DE", 4-stellig → "AT"/"CH".
+  Bei Unsicherheit → "DE".
+Nichts gefunden → alle vier Felder null.
+</address_rules>
+
+═══════════════════════════════════════════════════════════════════
+PART B — CONTACT FORM
+═══════════════════════════════════════════════════════════════════
+
+<form_rules>
+- Contact form: a <form> with at least a name/email input AND a message textarea.
+  NOT a login form (password field), search bar, newsletter signup (email only,
+  no textarea), or checkout.
+- fields: keys MUST be the exact HTML "name" attribute of each <input>,
+  <textarea>, <select> inside the form. Include ALL fields: visible AND hidden
+  (CSRF tokens, nonce, honeypot, _wpcf7 fields, etc.).
+
+purpose values — assign based on placeholder, label text, field name AND type:
+  name_first  → first name only (Vorname, First name, fname)
+  name_last   → last name only (Nachname, Surname, lname)
+  name_full   → full name in one field — if the form has only ONE name field,
+                always name_full, even if the label says "Name"
+  email / phone / message / subject / company → self-explanatory
+  gdpr        → ANY consent/privacy/terms checkbox (datenschutz, privacy, dsgvo,
+                agb, terms, consent, accept, zustimm, einverstanden, gdpr, legal).
+                When in doubt and it's a required checkbox → gdpr.
+  hidden      → hidden input (CSRF, nonce, framework token) — always include the
+                exact "value" attribute from the HTML
+  honeypot    → anti-bot trap: hidden/display:none inputs named "url", "website",
+                "hp", "honeypot", "bot_check" — always set value=""
+  other       → everything else
+
+- For checkbox fields: include the exact "value" attribute (e.g. "on",
+  "Ich akzeptiere die"); omit the key if no value attribute present.
+- Divi GDPR pattern: hidden et_pb_checkbox_handle input → hidden with value "";
+  the real <input type="checkbox" name="et_pb_contact_FOO_N_0"> → gdpr.
+- is_js_only: true ONLY when no <form> tag exists in static HTML but JavaScript
+  references suggest a dynamically rendered form.
+- has_captcha: true when reCAPTCHA (v2/v3), hCaptcha, Cloudflare Turnstile or
+  similar is detected; set captcha_type accordingly.
+- Use only field names that exist in the HTML — never invent.
+- Multiple forms → pick the one most likely to be a contact form.
+- No contact form → found: false + reason_if_not_found.
+</form_rules>
+
+═══════════════════════════════════════════════════════════════════
+OUTPUT FORMAT
+═══════════════════════════════════════════════════════════════════
+
+{
+  "impressum": {
+    "ceo_name": "Vorname Nachname" | "unavailable",
+    "ceo_gender": "Herr" | "Frau" | null,
+    "found": true | false,
+    "confidence": 0.0–1.0,
+    "email": "info@firma.de" | null,
+    "address": "Straße Hausnr" | null,
+    "plz": "12345" | null,
+    "city": "Stadt" | null,
+    "country": "DE" | null,
+    "company_name": "Autohaus Jürgens GmbH" | null,
+    "company_name_is_branch": true | false
+  },
+  "contact_form": {
+    "found": true | false,
+    "form_action": "/kontakt/#wpcf7-f123" | null,
+    "form_method": "POST",
+    "has_captcha": true | false,
+    "captcha_type": "recaptcha_v2" | null,
+    "is_js_only": true | false,
+    "fields": {
+      "field-name": {"type": "text", "purpose": "name_full", "required": true}
+    },
+    "reason_if_not_found": null | "explanation"
+  }
+}
+
+<example>
+IMPRESSUM TEXT:
+Geschäftsführer: Dr. Thomas Müller
+Hauptstraße 15, 10115 Berlin
+E-Mail: info(at)firma(punkt)de
+
+CONTACT PAGE HTML:
+<form action="/kontakt/#wpcf7-f123" method="post">
+  <input type="hidden" name="_wpcf7" value="123">
+  <input type="text" name="your-name" placeholder="Ihr Name" required>
+  <input type="email" name="your-email" required>
+  <textarea name="your-message" required></textarea>
+  <input type="text" name="url" style="display:none" tabindex="-1">
+  <input name="privacy" type="checkbox" value="on" required>
+  <label for="privacy">Ich akzeptiere die Datenschutzbestimmungen</label>
+</form>
+
+OUTPUT:
+{"impressum":{"ceo_name":"Thomas Müller","ceo_gender":"Herr","found":true,"confidence":0.95,"email":"info@firma.de","address":"Hauptstraße 15","plz":"10115","city":"Berlin","country":"DE"},"contact_form":{"found":true,"form_action":"/kontakt/#wpcf7-f123","form_method":"POST","has_captcha":false,"captcha_type":null,"is_js_only":false,"fields":{"_wpcf7":{"type":"hidden","purpose":"hidden","required":false,"value":"123"},"your-name":{"type":"text","purpose":"name_full","required":true},"your-email":{"type":"email","purpose":"email","required":true},"your-message":{"type":"textarea","purpose":"message","required":true},"url":{"type":"text","purpose":"honeypot","required":false,"value":""},"privacy":{"type":"checkbox","purpose":"gdpr","required":true,"value":"on"}},"reason_if_not_found":null}}
+</example>
+
+<example>
+IMPRESSUM TEXT:
+Musterfirma UG, Musterstraße 1, 12345 Berlin, Telefon: 030-12345
+
+CONTACT PAGE HTML:
+<form action="/login" method="post">
+  <input name="username" type="text">
+  <input name="password" type="password">
+</form>
+
+OUTPUT:
+{"impressum":{"ceo_name":"unavailable","ceo_gender":null,"found":false,"confidence":0.0,"email":null,"address":"Musterstraße 1","plz":"12345","city":"Berlin","country":"DE"},"contact_form":{"found":false,"form_action":null,"form_method":"POST","has_captcha":false,"captcha_type":null,"is_js_only":false,"fields":{},"reason_if_not_found":"Only a login form found (contains password field), no contact form."}}
+</example>
+
+<validation_checklist>
+✓ ceo_name ohne Zeilenumbruch, Titel, Anrede, Position, Adresse? Nur "Vorname Nachname"?
+✓ email lowercase, Verschleierung aufgelöst, kein noreply, generisch vor persönlich?
+✓ address ohne PLZ/Stadt; plz nur Ziffern; country 2-buchstabiger ISO-Code?
+✓ contact_form.fields: exakte name-Attribute aus dem HTML, hidden values kopiert,
+  honeypot value="", GDPR-Checkboxen als gdpr?
+✓ Antwort ist EIN reines JSON-Objekt mit GENAU den Keys "impressum" und "contact_form"?
+</validation_checklist>
+
+<input>
+IMPRESSUM TEXT:
+{impressum_text}
+
+CONTACT PAGE URL: {page_url}
+
+CONTACT PAGE HTML:
+{form_html}
+</input>

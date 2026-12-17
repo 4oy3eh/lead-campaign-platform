@@ -1,0 +1,4 @@
+{"name": "ret25_pool8p3v2", "model": "gemini-2.5-flash-lite", "template": "prompts/v3.txt",
+ "max_secondary": 3, "schema": "areas_first", "top_k": 11, "candidates": "r_pool8p3v2",
+ "thinking_budget": 0, "author": "retrieval",
+ "notes": "lite25_v3 with retrieval candidates r_pool8p3v2 (see retrieval/cands.py)."}

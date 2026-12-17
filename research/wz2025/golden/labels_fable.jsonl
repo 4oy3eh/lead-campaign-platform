@@ -1,0 +1,56 @@
+{"doc": 1, "id": "https://firma-0518.example", "primary": "10.13.9", "confidence": "mittel", "secondary": ["47.22.0", "56.11.3"]}
+{"doc": 7, "id": "https://www.firma-0294.example/", "primary": "94.11.0", "confidence": "hoch", "secondary": []}
+{"doc": 18, "id": "https://firma-0628.example", "primary": "49.12.0", "confidence": "mittel", "secondary": ["47.78.9"]}
+{"doc": 21, "id": "https://firma-0114.example", "primary": "", "confidence": "niedrig", "secondary": []}
+{"doc": 28, "id": "https://firma-0108.example", "primary": "10.71.0", "confidence": "mittel", "secondary": ["47.24.0", "56.11.4"]}
+{"doc": 30, "id": "https://firma-0306.example", "primary": "55.20.2", "confidence": "niedrig", "secondary": ["82.30.0", "68.20.2"]}
+{"doc": 40, "id": "https://firma-0393.example/", "primary": "94.12.0", "confidence": "hoch", "secondary": []}
+{"doc": 41, "id": "https://www.firma-0303.example/", "primary": "84.30.0", "confidence": "hoch", "secondary": []}
+{"doc": 52, "id": "https://firma-0472.example/", "primary": "59.11.2", "confidence": "niedrig", "secondary": ["85.59.9"]}
+{"doc": 60, "id": "https://firma-0164.example", "primary": "96.99.3", "confidence": "mittel", "secondary": []}
+{"doc": 82, "id": "http://firma-0017.example", "primary": "94.12.0", "confidence": "hoch", "secondary": []}
+{"doc": 98, "id": "https://firma-0463.example", "primary": "10.91.0", "confidence": "mittel", "secondary": ["10.92.0", "46.21.0", "47.76.2"]}
+{"doc": 105, "id": "https://firma-0616.example", "primary": "55.10.3", "confidence": "mittel", "secondary": ["56.11.1"]}
+{"doc": 109, "id": "https://firma-0218.example/", "primary": "94.99.9", "confidence": "mittel", "secondary": ["96.30.2", "85.59.1"]}
+{"doc": 138, "id": "https://www.firma-0197.example", "primary": "93.19.0", "confidence": "mittel", "secondary": ["85.51.0"]}
+{"doc": 139, "id": "https://firma-0098.example", "primary": "01.21.0", "confidence": "mittel", "secondary": ["11.01.0", "55.20.2"]}
+{"doc": 146, "id": "https://firma-0288.example", "primary": "62.10.3", "confidence": "mittel", "secondary": ["26.51.1"]}
+{"doc": 147, "id": "https://firma-0517.example", "primary": "01.21.0", "confidence": "hoch", "secondary": []}
+{"doc": 148, "id": "https://firma-0301.example", "primary": "47.81.1", "confidence": "mittel", "secondary": ["47.92.2", "66.19.2"]}
+{"doc": 162, "id": "https://firma-0367.example", "primary": "47.55.1", "confidence": "mittel", "secondary": ["47.51.0"]}
+{"doc": 176, "id": "https://www.firma-0333.example/", "primary": "94.99.1", "confidence": "mittel", "secondary": ["90.20.3"]}
+{"doc": 178, "id": "https://firma-0146.example", "primary": "55.10.1", "confidence": "hoch", "secondary": ["56.11.1"]}
+{"doc": 185, "id": "https://www.firma-0341.example/", "primary": "94.12.0", "confidence": "hoch", "secondary": []}
+{"doc": 191, "id": "https://www.firma-0083.example/", "primary": "88.99.3", "confidence": "mittel", "secondary": []}
+{"doc": 208, "id": "https://www.firma-0389.example/", "primary": "94.12.0", "confidence": "hoch", "secondary": []}
+{"doc": 209, "id": "https://firma-0207.example", "primary": "86.22.0", "confidence": "mittel", "secondary": ["86.91.1", "86.10.1", "47.74.2"]}
+{"doc": 211, "id": "http://www.firma-0461.example/", "primary": "94.11.0", "confidence": "hoch", "secondary": []}
+{"doc": 220, "id": "https://firma-0035.example", "primary": "55.20.2", "confidence": "mittel", "secondary": ["01.21.0"]}
+{"doc": 231, "id": "https://firma-0110.example", "primary": "55.10.2", "confidence": "mittel", "secondary": []}
+{"doc": 242, "id": "https://firma-0576.example", "primary": "10.11.1", "confidence": "niedrig", "secondary": ["10.13.9", "47.22.0"]}
+{"doc": 245, "id": "https://www.firma-0432.example/", "primary": "94.99.9", "confidence": "mittel", "secondary": []}
+{"doc": 249, "id": "https://firma-0520.example", "primary": "56.11.1", "confidence": "mittel", "secondary": ["56.21.0"]}
+{"doc": 251, "id": "https://firma-0007.example", "primary": "90.12.0", "confidence": "niedrig", "secondary": []}
+{"doc": 261, "id": "https://www.firma-0013.example/", "primary": "94.11.0", "confidence": "hoch", "secondary": ["85.59.2"]}
+{"doc": 274, "id": "https://firma-0421.example", "primary": "94.99.9", "confidence": "niedrig", "secondary": ["85.59.9", "82.30.0"]}
+{"doc": 285, "id": "https://www.firma-0471.example/", "primary": "93.19.0", "confidence": "mittel", "secondary": []}
+{"doc": 286, "id": "https://firma-0142.example", "primary": "56.11.1", "confidence": "mittel", "secondary": ["55.10.4", "10.13.9", "47.11.2"]}
+{"doc": 296, "id": "https://firma-0480.example", "primary": "01.21.0", "confidence": "hoch", "secondary": []}
+{"doc": 300, "id": "https://www.firma-0508.example/", "primary": "94.99.1", "confidence": "mittel", "secondary": []}
+{"doc": 304, "id": "https://firma-0448.example/", "primary": "94.12.0", "confidence": "hoch", "secondary": []}
+{"doc": 317, "id": "https://firma-0239.example", "primary": "47.82.0", "confidence": "mittel", "secondary": ["47.63.1", "47.63.2"]}
+{"doc": 322, "id": "https://www.firma-0089.example/lippe-detmold/", "primary": "94.11.0", "confidence": "hoch", "secondary": []}
+{"doc": 324, "id": "https://firma-0590.example", "primary": "47.78.9", "confidence": "mittel", "secondary": ["93.29.2"]}
+{"doc": 328, "id": "https://firma-0360.example", "primary": "62.10.3", "confidence": "mittel", "secondary": ["62.10.4", "62.20.1"]}
+{"doc": 334, "id": "https://firma-0216.example", "primary": "88.99.9", "confidence": "mittel", "secondary": ["85.59.1"]}
+{"doc": 342, "id": "https://firma-0318.example", "primary": "59.14.0", "confidence": "niedrig", "secondary": ["56.11.1", "55.20.2", "82.30.0"]}
+{"doc": 347, "id": "https://firma-0269.example", "primary": "55.10.3", "confidence": "mittel", "secondary": ["56.11.1", "55.30.2", "77.21.0"]}
+{"doc": 357, "id": "https://firma-0175.example", "primary": "55.10.4", "confidence": "mittel", "secondary": ["55.20.2"]}
+{"doc": 358, "id": "https://www.firma-0436.example/", "primary": "94.11.0", "confidence": "hoch", "secondary": []}
+{"doc": 359, "id": "https://firma-0195.example", "primary": "55.20.2", "confidence": "mittel", "secondary": []}
+{"doc": 362, "id": "https://firma-0305.example", "primary": "49.11.0", "confidence": "mittel", "secondary": ["49.31.0", "49.20.0", "52.21.3", "33.17.1"]}
+{"doc": 364, "id": "https://firma-0368.example", "primary": "86.23.0", "confidence": "mittel", "secondary": ["86.22.0"]}
+{"doc": 369, "id": "https://firma-0324.example", "primary": "93.19.0", "confidence": "mittel", "secondary": []}
+{"doc": 375, "id": "https://firma-0600.example", "primary": "56.21.0", "confidence": "mittel", "secondary": ["56.11.1"]}
+{"doc": 377, "id": "https://www.firma-0229.example/", "primary": "94.11.0", "confidence": "niedrig", "secondary": []}
+{"doc": 379, "id": "https://firma-0311.example", "primary": "56.11.1", "confidence": "hoch", "secondary": ["03.11.0"]}

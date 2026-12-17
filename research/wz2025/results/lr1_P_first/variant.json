@@ -1,0 +1,16 @@
+{
+ "name": "lr1_P_first",
+ "model": "gemini-2.5-flash-lite",
+ "template": "rounds/lr1/P/lr1_P_first.txt",
+ "max_secondary": 3,
+ "schema": "areas_first",
+ "top_k": 10,
+ "detailed": 0,
+ "candidates": "r_snip10",
+ "thinking_budget": 0,
+ "thinking_level": null,
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "lr1_P_sec with the abschnitt field FIRST (before the areas), the G/C rule dropped (T rule and sport/school line kept), neutral C label (set 3). Runner run_p.py --section --section-first --tag --labels 3.",
+ "author": "lr1-P"
+}

@@ -1,0 +1,4 @@
+{"name": "r2_E_n94_secq_m", "model": "gemini-2.5-flash-lite", "template": "rounds/r1/C/r1_C_lite_notes.txt",
+ "max_secondary": 3, "schema": "areas_first", "top_k": 10, "candidates": "baseline",
+ "thinking_budget": 0, "author": "r2-E",
+ "notes": "r2_E_n94 + B's verbatim zitat before each secondary + drop niedrig secondaries. Run: rounds/r2/E/run_e.py SPEC DATASET dev --notes rounds/r1/C/notes94.json --sec-quote --sec-floor mittel."}

@@ -1,0 +1,12 @@
+{
+ "name": "r1_B_lite_k8_conf",
+ "model": "gemini-2.5-flash-lite",
+ "template": "prompts/v3.txt",
+ "max_secondary": 3,
+ "schema": "areas_first",
+ "top_k": 8,
+ "candidates": "baseline",
+ "thinking_budget": 0,
+ "author": "r1-B",
+ "notes": "lite25_v3 with top_k 8 (baseline candidates) + --sec-floor hoch."
+}

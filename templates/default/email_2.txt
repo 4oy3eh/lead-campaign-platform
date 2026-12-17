@@ -1,0 +1,10 @@
+{anrede_line}
+
+ich nehme Bezug auf unsere Email vom {datum_email_1} (s.u.).
+
+Da wir keine Rückmeldung erhalten haben, gehen wir davon aus, dass wir aktuell nichts für Sie tun können. Sollte unser Angebot später interessant werden, kommen Sie gerne auf uns zu.
+
+Mit freundlichen Grüßen
+Erika Musterfrau
+Muster Beratung GmbH
+www.muster-beratung.example

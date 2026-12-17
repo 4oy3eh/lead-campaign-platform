@@ -1,0 +1,16 @@
+{
+ "name": "r2_D_snipb",
+ "model": "gemini-3.1-flash-lite",
+ "template": "rounds/r2/D/r2_D_snipb.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 10,
+ "detailed": 0,
+ "candidates": "r_snip10",
+ "thinking_budget": null,
+ "thinking_level": "minimal",
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "single list r_snip10 + A's typed bullets, no three-question test + trimmed notes; runner rounds/r1/C/run_c.py --notes rounds/r2/D/notes_trim.json --single",
+ "author": "r2-D"
+}

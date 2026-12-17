@@ -1,0 +1,16 @@
+{
+ "name": "r1_C_notes",
+ "model": "gemini-3.1-flash-lite",
+ "template": "rounds/r1/C/r1_C_notes.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 13,
+ "detailed": 0,
+ "candidates": "r_pool10p3v2",
+ "thinking_budget": null,
+ "thinking_level": "minimal",
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "r1_A_pool2 plus one sentence in rule 4; runner rounds/r1/C/run_c.py --notes rounds/r1/C/notes.json attaches a one-sentence 'Abgrenzung' note to each candidate entry whose code (or prefix) has one (94.x, 46/47, maker-vs-shop, 43 sub-trades, Wohn/Gewerbe, Krippe, 55.x, bars, congresses).",
+ "author": "r1-C"
+}

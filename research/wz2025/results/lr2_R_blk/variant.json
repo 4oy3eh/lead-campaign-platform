@@ -1,0 +1,16 @@
+{
+ "name": "lr2_R_blk",
+ "model": "gemini-2.5-flash-lite",
+ "template": "rounds/lr1/Q/q_k1.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 10,
+ "detailed": 0,
+ "candidates": "r_snip10",
+ "thinking_budget": 0,
+ "thinking_level": null,
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "lr1_Q_k1m + routed hint blocks (blocks_v1.json): T (94.x or 93.19.0 candidate) association subclasses and sport federations; H (two or more 55.x candidates) accommodation subclasses; F (01.x in top 3 + 47/10/11) farm with Hofladen. Unrouted documents keep q_k1 (prefilled from lr1_Q_k1m). Run: rounds/lr2/R/run_r.py SPEC DATASET dev --agent lr2-R --sec-floor mittel --blocks rounds/lr2/R/blocks_v1.json --prefill lr1_Q_k1m",
+ "author": "lr2-R"
+}

@@ -1,0 +1,28 @@
+# Development and CI dependencies: the app's own plus the test runner and
+# the import-linter.
+# pytest's own dependencies are pinned too, so an install from this file is
+# reproducible and OSV-Scanner checks the exact versions (colorama and
+# packaging are already pinned in requirements.txt).
+-r requirements.txt
+pytest==9.2.0
+iniconfig==2.3.1
+pluggy==1.7.0
+pygments==2.21.0
+# Layer contracts (`mise run imports`, [tool.importlinter] in pyproject.toml).
+# grimp builds the import graph; click (pinned in requirements.txt, the app
+# needs it too) and rich are import-linter's CLI, markdown-it-py and mdurl are
+# rich's own dependencies (pygments is above).
+import-linter==2.17
+grimp==3.20
+rich==15.0.0
+markdown-it-py==4.3.0
+mdurl==0.1.2
+# Coverage of the test run (`mise run test` writes coverage.xml) and the
+# changed-lines gate on it (`mise run diff-cover`, [tool.coverage] in
+# pyproject.toml). coverage is Apache-2.0, pytest-cov MIT, diff-cover
+# Apache-2.0; chardet (0BSD) is diff-cover's own dependency, and so are
+# Jinja2 (requirements.txt), pluggy and pygments (above).
+coverage==7.18.0
+pytest-cov==7.1.0
+diff-cover==12.0.0
+chardet==7.7.0

@@ -1,0 +1,4 @@
+{"name": "r1_A_pool2_rep", "model": "gemini-3.1-flash-lite", "template": "rounds/r1/A/r1_A_pool2.txt",
+ "max_secondary": 3, "schema": "default", "top_k": 13, "candidates": "r_pool10p3v2",
+ "thinking_level": "minimal", "author": "r1-A",
+ "notes": "Second run of r1_A_pool2. V4 unchanged plus typed FP bullets that are not trade sub-services (associations, add-ons to selling, one house in hospitality, same activity other object, umbrella operators) and a three-question test for pool-2 codes only."}

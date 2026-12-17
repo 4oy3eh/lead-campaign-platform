@@ -1,0 +1,6 @@
+{"doc": 21, "id": "https://firma-0114.example", "primary": "", "confidence": "hoch", "secondary": [], "source": "operator_adjudicated"}
+{"doc": 30, "id": "https://firma-0306.example", "primary": "68.20.2", "confidence": "mittel", "secondary": ["82.30.0", "56.21.0"], "source": "operator_adjudicated"}
+{"doc": 52, "id": "https://firma-0472.example/", "primary": "85.59.2", "confidence": "hoch", "secondary": [], "source": "operator_adjudicated"}
+{"doc": 105, "id": "https://firma-0616.example", "primary": "55.20.2", "confidence": "mittel", "secondary": ["56.21.0", "68.20.2"], "source": "operator_adjudicated"}
+{"doc": 242, "id": "https://firma-0576.example", "primary": "10.13.9", "confidence": "hoch", "secondary": ["10.11.1", "10.11.2", "47.22.0"], "source": "operator_adjudicated"}
+{"doc": 274, "id": "https://firma-0421.example", "primary": "85.59.9", "confidence": "mittel", "secondary": [], "source": "operator_adjudicated"}

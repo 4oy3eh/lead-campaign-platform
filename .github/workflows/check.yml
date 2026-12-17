@@ -1,0 +1,85 @@
+# The quality gate: the same `mise run check` a developer runs locally
+# (lint + imports + types + secrets + osv + test + timing + diff-cover), on every
+# pull request and every push to main.
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  # A newer push to a PR supersedes the old run; every push to main is checked.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    services:
+      # A throwaway server for the PostgreSQL tests, the same image as
+      # compose.yaml (Renovate updates both together). Each test creates its
+      # own database and schema and drops it afterwards, so the server starts
+      # empty.
+      postgres:
+        image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+        env:
+          # Reachable only from this job; no password to leak or to scan.
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+
+    env:
+      # Qt widgets run without a display.
+      QT_QPA_PLATFORM: offscreen
+      # The PostgreSQL test server (test/conftest.py); locally the defaults
+      # point at the compose server instead.
+      LCP_TEST_PG_HOST: localhost
+      LCP_TEST_PG_PORT: "5432"
+      LCP_TEST_PG_USER: postgres
+      LCP_TEST_PG_PASSWORD: ""
+      # Every skip fails the run: a missing server or library must not pass the gate.
+      LCP_TEST_STRICT: "1"
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # Full history, so origin/main exists for `mise run diff-cover`. On a
+          # push to main the diff against origin/main is empty and passes.
+          fetch-depth: 0
+
+      # Libraries the PyQt6 wheels load even with the offscreen platform.
+      - name: Install Qt system libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends \
+            libegl1 libgl1 libxkbcommon0 libfontconfig1 libdbus-1-3
+
+      # Installs the tools pinned in mise.toml and caches them.
+      - uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
+        with:
+          version: 2026.12.0
+
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/pip
+          key: pip-${{ runner.os }}-${{ hashFiles('mise.toml', 'requirements.txt', 'requirements-dev.txt') }}
+          restore-keys: pip-${{ runner.os }}-
+
+      - name: Install Python dependencies
+        run: mise run setup
+
+      - name: Run the quality gate
+        run: mise run check

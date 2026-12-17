@@ -1,0 +1,4 @@
+{"name": "ret25_rr10", "model": "gemini-2.5-flash-lite", "template": "prompts/v3.txt",
+ "max_secondary": 3, "schema": "areas_first", "top_k": 10, "candidates": "r_rr10_docorder",
+ "thinking_budget": 0, "author": "retrieval",
+ "notes": "lite25_v3 with retrieval candidates r_rr10_docorder (see retrieval/cands.py)."}

@@ -1,0 +1,16 @@
+{
+ "name": "r2_E_n94",
+ "model": "gemini-2.5-flash-lite",
+ "template": "rounds/r1/C/r1_C_lite_notes.txt",
+ "max_secondary": 3,
+ "schema": "areas_first",
+ "top_k": 10,
+ "detailed": 0,
+ "candidates": "baseline",
+ "thinking_budget": 0,
+ "thinking_level": null,
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "lite25_v3 + C's four 94.x notes (= r1_C_lite_n94). Run: rounds/r2/E/run_e.py SPEC DATASET dev --notes rounds/r1/C/notes94.json (raw logged).",
+ "author": "r2-E"
+}

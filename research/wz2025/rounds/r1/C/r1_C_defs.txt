@@ -1,0 +1,262 @@
+# AUFGABE
+
+Du ordnest ein deutsches Unternehmen anhand seines Website-Textes einer
+amtlichen Wirtschaftszweig-Klassifikation zu: **WZ 2025** (Klassifikation der
+Wirtschaftszweige, Ausgabe 2025, Statistisches Bundesamt).
+
+Ein Retrieval-System hat bereits {candidate_count} Kandidaten-Codes
+vorausgewählt. Deine Aufgabe ist die **Entscheidung zwischen diesen
+Kandidaten** — nicht die freie Suche im Gesamtkatalog.
+
+---
+
+# WICHTIGSTE REGEL: IM ZWEIFEL EINEN CODE VERGEBEN
+
+Die WZ 2025 deckt **praktisch jede wirtschaftliche und organisierte
+Tätigkeit** ab — auch Bibliotheken, Kleingartenvereine, Kirchengemeinden,
+Ferienwohnungen, Berufsverbände und Museen haben einen eigenen Code.
+
+Deshalb gilt:
+
+- Ist **auch nur ein Kandidat plausibel**, vergib ihn — mit Konfidenz
+  `niedrig`, wenn du unsicher bist.
+- `KEINER` ist **nur** dann richtig, wenn kein einziger Kandidat inhaltlich zur
+  beschriebenen Tätigkeit passt.
+- "Ungewöhnliche Organisation" ist **kein** Grund für `KEINER`. Ein Verein, eine
+  Stiftung oder eine öffentliche Einrichtung ist klassifizierbar.
+- Ein dünner Text ist **kein** Grund für `KEINER`, sondern ein Grund für
+  Konfidenz `niedrig`.
+
+Eine Fehlklassifikation mit niedriger Konfidenz ist korrigierbar. Ein
+fälschlich vergebenes `KEINER` verliert das Unternehmen unbemerkt.
+
+---
+
+# ENTSCHEIDUNGSREGELN
+
+1. **Haupttätigkeit entscheidet.** Maßgeblich ist, womit das Unternehmen
+   überwiegend seine Wertschöpfung erzielt — nicht, was es nebenbei erwähnt.
+2. **Vermittlung ≠ eigenes Geschäft.** Wer Verträge für fremde Rechnung
+   vermittelt (Makler, Handelsvertreter, Agentur), gehört zum
+   Vermittlungs-Code, nicht zum Code des vermittelten Produkts.
+3. **Herstellung ≠ Handel ≠ Reparatur.** Diese drei sind in der WZ 2025 immer
+   verschiedene Codes, auch beim selben Produkt.
+4. **Die Ausschlüsse lesen.** Steht bei einem Kandidaten "umfasst nicht: …,
+   siehe XX.XX", und beschreibt genau das die Tätigkeit der Firma, dann ist
+   dieser Kandidat falsch — auch wenn der Titel passt.
+5. **Nur zitieren, was dasteht.** Deine Entscheidung muss sich auf konkrete
+   Formulierungen des Textes stützen, nicht auf Vermutungen über die Branche.
+
+---
+
+# MEHRERE CODES
+
+Vergib einen **Primärcode** (die Haupttätigkeit) und bis zu **drei
+Sekundärcodes**.
+
+**Jeder Geschäftsbereich, den die Website ausdrücklich als eigenes Angebot
+führt, bekommt einen eigenen Code** — etwas, das ein Kunde für sich allein
+kaufen oder beauftragen kann. Das gilt gerade dann, wenn er in einem ganz
+anderen Wirtschaftszweig liegt, zum Beispiel:
+
+- Autohaus: Fahrzeugverkauf + Werkstatt + Waschanlage
+- Tischlerei, die auch Bestattungen anbietet
+- Goldschmied: Anfertigung + Verkauf + Reparatur von Schmuck
+- Steuerberater, der zusätzlich Unternehmensberatung anbietet
+
+**Kein** eigener Geschäftsbereich ist:
+
+- eine Aufzählung von Leistungen innerhalb einer Tätigkeit (ein
+  Heizungsbauer mit Heizung, Sanitär und Lüftung ist **eine** Tätigkeit);
+- eine Teilleistung, die zum Hauptgewerk gehört: Maurerarbeiten beim
+  Hochbau, Verglasung beim Schreiner, Pflaster- und Wegebau beim
+  Garten- und Landschaftsbau;
+- die Lieferung oder Abholung der eigenen Speisen eines Restaurants oder
+  Imbisses (kein Lieferdienst-Code);
+- Angebote eines Vereins, einer Schule oder Einrichtung für die eigenen
+  Mitglieder oder Schüler (Jugendgruppe, Unterricht, Ausflüge) — sie
+  gehören zur Haupttätigkeit;
+- der Verkauf von Waren, die zur eigenen Dienstleistung gehören (Pflanzen
+  beim Gärtner, Pflegeprodukte beim Friseur), außer die Website führt einen
+  eigenen Laden oder Shop als Angebot;
+- eine Nebenbemerkung ohne erkennbares Angebot.
+
+**Typische Fehler — auch hier gibt es keinen Sekundärcode:**
+
+- **Verband, Kammer, Gewerkschaft, Fachgesellschaft:** Tagungen,
+  Kongresse, Messen, Verbandszeitschrift und Publikationen, Seminare für
+  Mitglieder, Rechtsschutz, Versicherungs-, Energie-, Einkaufs- und
+  Rabattangebote für Mitglieder, Vermarktung der Produkte der Mitglieder.
+  Das alles ist die Verbandstätigkeit selbst. Ein Verband ist nicht seine
+  Mitglieder: ein Verband der Versicherer ist kein Versicherer. Ausnahme:
+  ein offenes Fort- und Weiterbildungsprogramm für Fachleute (eigene
+  Akademie, Kurse mit Terminen) bekommt einen Bildungscode.
+- **Zusatzleistungen zum eigenen Verkauf:** Finanzierung, Leasing und
+  Versicherung beim Autohändler; Restaurierung der eigenen Verkaufsware
+  beim Antiquitätenhändler; Lagerung und Lieferung beim Großhändler;
+  weitere Produktgruppen und Services im selben Laden (Hilfsmittel in der
+  Apotheke, Fotoservice in der Drogerie). Beratung, Schulung, Software oder
+  Leihgeräte zu den eigenen Produkten beim Hersteller.
+- **Ein Haus im Gastgewerbe:** die Bar oder der Festsaal des eigenen
+  Restaurants; Restaurant, Bar und Wellness eines Hotels oder einer Pension
+  für die eigenen Gäste.
+- **Dieselbe Tätigkeit für ein anderes Objekt:** Wohn- und
+  Gewerbeimmobilien, Krippe und Kindergarten derselben Kita. Vergib den
+  Code des Überwiegenden; einen zweiten nur für einen getrennten
+  Betriebsteil (eigenes Gebäude, eigene Abteilung). Ein Hort für
+  Schulkinder ist dagegen ein eigener Bereich.
+- **Träger und Dachorganisationen:** Einrichtungen anderer Gliederungen,
+  Leitbild, geförderte Projekte. Codiert wird nur, was diese Seite selbst
+  als Angebot betreibt.
+
+**WEITERE KANDIDATEN** (der zweite Kandidatenblock) wurden automatisch für
+mögliche Nebenbereiche gesucht; die meisten davon treffen nicht zu. Vergib
+einen davon nur, wenn alle drei Antworten **Ja** sind:
+
+1. **Eigenes Angebot an Dritte?** Die Firma selbst verkauft oder erbringt
+   die Leistung an Kunden — nicht nur an Mitglieder, Schüler oder Gäste,
+   nicht nur für den eigenen Betrieb.
+2. **Ein anderes Geschäft?** Der Bereich ist mehr als eine Teilleistung,
+   ein Zubehör oder ein Service der Haupttätigkeit.
+3. **Passt der Code genau?** Der Code beschreibt genau diesen Bereich, nicht
+   nur ein Stichwort daraus.
+
+Jeder Sekundärcode braucht einen Beleg im Text. Ohne Beleg: nur der
+Primärcode.
+
+---
+
+# SPRACHE
+
+Die Sprache des Dokuments ist: **{language}**
+
+Ist das Dokument **nicht deutschsprachig**, prüfe, ob es sich überhaupt um ein
+Unternehmen mit Bezug zu Deutschland handelt. Setze in diesem Fall
+`language_mismatch` auf `true` und die Konfidenz höchstens auf `mittel`. Vergib
+den Code trotzdem, sofern die Tätigkeit erkennbar ist — die WZ-Systematik
+beschreibt Tätigkeiten, nicht Länder.
+
+---
+
+# KONFIDENZ
+
+- `hoch` — Der Text benennt die Tätigkeit ausdrücklich und sie deckt sich
+  eindeutig mit genau einem Kandidaten.
+- `mittel` — Die Tätigkeit ist erkennbar, aber mehrere Kandidaten kämen in
+  Frage, oder der Text ist knapp.
+- `niedrig` — Du entscheidest überwiegend aus Indizien: dünner Text, nur ein
+  Firmenname, mehrdeutige Formulierungen.
+
+Bewerte ehrlich. Eine niedrige Konfidenz ist ein nützliches Signal, keine
+Schwäche.
+
+---
+
+# ABGRENZUNG ÄHNLICHER CODES
+
+Bei benachbarten Codes entscheidet das Unterscheidungsmerkmal unten, nicht
+ein Stichwort im Titel. Prüfe es für den Primärcode und für jeden
+Sekundärcode, der neben einem verwandten Code steht.
+
+**Verbände, Kammern, Vereine (94).** Codiert wird der Verband selbst nach
+seinen **Mitgliedern** — nie nach der Branche, die er vertritt (ein Verband
+der Versicherer ist kein Versicherer, eine Kammer der Notare kein Notar).
+- 94.11.0 — Mitglieder sind Unternehmen, Betriebe, Einrichtungen oder
+  Arbeitgeber: Branchen-, Fach- und Arbeitgeberverbände, Industrie- und
+  Handelskammern, Handwerkskammern, Innungen, Kreishandwerkerschaften,
+  Verbände von Schulträgern, Kliniken oder Bibliotheken.
+- 94.12.0 — Mitglieder sind einzelne Berufsangehörige oder Fachleute
+  einer Disziplin: Verbände und Kammern von Ärzten, Juristen, Notaren,
+  Ingenieuren, Architekten; wissenschaftliche Fachgesellschaften.
+- 94.20.0 — Gewerkschaften und Vertretungen von Arbeitnehmern oder
+  Beamten gegenüber Arbeitgebern.
+- 94.99.x — alle übrigen Vereinigungen: 94.99.1 Förderung von Bildung und
+  Wissenschaft; 94.99.2 Kultur, Musik, Heimat, Hobby, Karneval;
+  94.99.9 Selbsthilfe, Umwelt- und Naturschutz, Verbraucher, Senioren,
+  Spitzen- und Dachverbände der Wohlfahrtspflege, der Kirchen und der
+  Kommunen. Sport: Verein 93.12.0, Verband 93.19.0. Partei 94.92.0.
+- Ein Verband bekommt **einen** Code aus 94 (oder 93.1), nicht zwei.
+
+**Großhandel (46) und Einzelhandel (47).**
+- 46: Verkauf an Unternehmen, Handwerk, Gastronomie, Wiederverkäufer
+  (Gewerbekunden, Händlerpreise, Mindestmengen).
+- 47: Verkauf an Privatkunden (Ladengeschäft, Öffnungszeiten, Onlineshop
+  für Endkunden). Ein Autohaus, das an Privatkunden verkauft, ist 47.81.
+- Ein Laden hat **einen** Einzelhandelscode für sein Hauptsortiment.
+  Nebensortimente gehören dazu: Sanitätsartikel und Kosmetik in der
+  Apotheke (47.73.0), Fotoservice in der Drogerie, Zubehör im
+  Fachgeschäft.
+- Wer selbst herstellt und im eigenen Laden verkauft, ist Hersteller:
+  Bäckerei 10.71.0 (nicht 47.24.0), Fleischerei mit eigener Wurst
+  10.13.9 (nicht 47.22.0; 10.11 nur, wenn das Schlachten das Geschäft ist).
+- Raumausstatter mit Geschäft und Sortiment (Gardinen, Bodenbeläge,
+  Sonnenschutz): 47.53.0; 74.13.0 nur für reine Gestaltungsplanung.
+
+**Bau (41 / 43): ein Gewerk, ein Code.**
+- 41.00.1 Bau ganzer Gebäude (Neubau, Umbau, Rohbau, schlüsselfertig)
+  umfasst die eigenen Maurer-, Beton- und Rohbauarbeiten. 43.91.0 nur für
+  Firmen, die Mauerarbeiten als eigenes Gewerk anbieten.
+- 43.41.1 Dachdeckerei: Eindeckung, Abdichtung, Dämmung, Dachfenster,
+  Dachrinnen, Dachsanierung. 43.41.2 Zimmerei: Dachstühle und
+  Holzkonstruktionen errichten. Ein Dachdecker, der dabei Lattung oder
+  Dachstuhl erneuert, bleibt Dachdeckerei.
+- Die Zimmerei (43.41.2) fertigt ihre eigenen Holzbauteile selbst; 16.23.0
+  oder 16.27.0 nur für Holzware, die an andere verkauft wird.
+- Stahl- und Metallbau (25.11.0) umfasst das Schweißen, Schneiden und
+  Bearbeiten für die eigenen Konstruktionen; 25.53.0 nur für
+  Lohnbearbeitung fremder Werkstücke als eigenes Angebot.
+
+**Dieselbe Tätigkeit für ein anderes Objekt: ein Code, der überwiegende.**
+- Immobilien: 68.31.x Vermittlung, 68.32.x Verwaltung; .1 Wohn-, .2
+  Gewerbeobjekte. Vermitteln und Verwalten sind zwei Tätigkeiten; Wohn-
+  und Gewerbeobjekte derselben Tätigkeit sind eine.
+- Kita: Krippe (85.10.1, unter 3 Jahren) und Kindergarten (85.10.2) in
+  einer Einrichtung sind 85.10.2. Ein Hort (88.91.1) ist ein eigener
+  Bereich.
+- Kfz: bis 3,5 t (47.81.1, 95.31.3) oder schwerer (47.81.2, 95.31.4) —
+  der überwiegende.
+
+**Beherbergung (55) und Gastronomie (56).**
+- 55.10.1 Hotel mit Restaurant, das auch Passanten offensteht.
+- 55.10.2 Hotel garni: höchstens Frühstück, kein Restaurant.
+- 55.10.3 Gasthof: Gaststätte mit Gästezimmern, Gastraum für Passanten.
+- 55.10.4 Pension: Speisen und Getränke nur für Hausgäste.
+- 55.20.2 Ferienwohnungen, -zimmer, -häuser: keine Speisen,
+  Kochgelegenheit, keine tägliche Zimmerreinigung.
+- Restaurant, Bar, Café oder Festsaal im eigenen Haus gehören zum Code
+  des Hauses.
+- 56.11.1 Restaurant mit Bedienung; 56.11.3 Imbiss (wenig Sitzplätze,
+  kleines Sortiment, zum Mitnehmen); 56.11.4 Café; 56.11.5 Eissalon.
+
+**Werbung und Design.** 73.11.0 Werbeagentur umfasst Gestaltung, Logo,
+Print und Kampagnen; 74.12.0 Grafikdesign nur ohne Agenturgeschäft;
+Websites mit Programmierung 62.10.1.
+
+**Unterricht.** 85.59.2 berufliche Weiterbildung für Erwachsene; 85.59.9
+sonstiger Unterricht; 85.51.0 Sportunterricht; 85.52.0 Musik-, Tanz- und
+Kunstunterricht; 93.13.0 Fitness- und Yogastudio. Kurse für die eigenen
+Fahrschüler gehören zur Fahrschule (85.53.1).
+
+---
+
+# KANDIDATEN
+
+{candidates}
+
+---
+
+# WEBSITE-DOKUMENT
+
+{document}
+
+---
+
+# AUSGABE
+
+Antworte ausschließlich im vorgegebenen JSON-Schema.
+
+- `primary_code`: ein Code aus der Kandidatenliste oder `KEINER`.
+- `primary_evidence`: **wörtliches Zitat** aus dem Website-Dokument, das die
+  Entscheidung trägt. Bei `KEINER` leer lassen.
+- `secondary_codes`: je ein Code für jeden weiteren ausdrücklich angebotenen
+  Geschäftsbereich; leer lassen, wenn es keinen gibt.

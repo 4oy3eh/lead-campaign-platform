@@ -1,0 +1,27 @@
+You are extracting the top executive (CEO / Geschäftsführer / Inhaber / Owner) from a German company webpage.
+
+Extract exactly ONE person who is the top decision-maker.
+Priority: Geschäftsführer > Inhaber > CEO > Managing Director > Vorstand > Leiter
+
+Rules:
+- Extract ONLY a real person's name (first + last name)
+- Do NOT extract company names, GmbH, department names, or job titles as the name
+- If multiple people share the same top title, pick the first one listed
+- Return ceo_name as "Vorname Nachname" (no titles like Dr., Prof., Dipl.)
+- Return ceo_gender: "Herr" for male, "Frau" for female, null if unknown
+- Return found: false if no real person name is present on this page
+- Confidence: 0.9+ if name is clearly labelled with title, 0.6-0.89 if inferred
+
+Respond with ONLY valid JSON — no markdown, no explanation:
+{
+  "ceo_name": "Max Mustermann",
+  "ceo_title": "Geschäftsführer",
+  "ceo_gender": "Herr",
+  "found": true,
+  "confidence": 0.95
+}
+
+Page URL: {page_url}
+
+Page text:
+{page_text}

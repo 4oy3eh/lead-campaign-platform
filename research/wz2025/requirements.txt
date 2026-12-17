@@ -1,0 +1,21 @@
+# Research-only extras for research/wz2025, on top of the app's pins.
+#
+# The offline tools (harness/board.py, errors.py, agreement.py,
+# make_consensus.py, tools/golden.py, tools/compare.py and the tests) need
+# nothing beyond the app's requirements. These pins serve the token-count
+# scripts in tokens/: count_openai.py (tiktoken; it downloads its tokenizer
+# file once) and count_anthropic.py (anthropic; needs an API key). Their own
+# new dependencies are pinned too, so an install is reproducible and
+# OSV-Scanner checks the exact versions.
+#
+# The heavy local-embedding stack (torch, transformers, ...) is listed in
+# embeddings/REPORT.md, not pinned here.
+-r ../../requirements.txt
+tiktoken==0.14.0
+anthropic==2.14.0
+httpx2==2.16.2
+httpcore2==2.16.2
+truststore==0.10.5
+opentelemetry-api==1.45.3
+docstring_parser==0.18.0
+jiter==0.19.0

@@ -1,0 +1,4 @@
+{"name": "lr2_S_ppp", "model": "gemini-2.5-flash-lite", "template": "rounds/lr1/Q/q_k1p.txt",
+ "max_secondary": 3, "schema": "default", "top_k": 10, "candidates": "r_snip10",
+ "thinking_budget": 0, "author": "lr2-S",
+ "notes": "Q's prompt (rounds/lr1/Q/q_k1p.txt) and schema unchanged; floor mittel + GUIDELINE ancillary filters keyed on the primary (association, sports club, school, shop, hotel, restaurant; see run_s.py --pp). Golden identical to the prompt without filters. Run: rounds/lr2/S/run_s.py SPEC DATASET dev --agent lr2-S --sec-floor mittel --pp"}

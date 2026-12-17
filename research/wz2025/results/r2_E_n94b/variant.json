@@ -1,0 +1,16 @@
+{
+ "name": "r2_E_n94b",
+ "model": "gemini-2.5-flash-lite",
+ "template": "rounds/r1/C/r1_C_lite_notes.txt",
+ "max_secondary": 3,
+ "schema": "areas_first",
+ "top_k": 10,
+ "detailed": 0,
+ "candidates": "baseline",
+ "thinking_budget": 0,
+ "thinking_level": null,
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "r2_E_n94 with corrected / extended 94 notes (rounds/r2/E/n94b.json): 94.99.3/.4 per catalog, 'not the members' trade code' in 94.11/94.12, Beamtenbuende in 94.20, 93.19.0 for sports associations. Run: rounds/r2/E/run_e.py SPEC DATASET dev --notes rounds/r2/E/n94b.json (raw logged).",
+ "author": "r2-E"
+}

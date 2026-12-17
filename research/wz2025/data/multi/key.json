@@ -1,0 +1,1635 @@
+[
+ {
+  "site": 1,
+  "website": "https://www.firma-0118.example/",
+  "run10_codes": [
+   "90.11.4"
+  ]
+ },
+ {
+  "site": 2,
+  "website": "http://www.firma-0186.example/",
+  "run10_codes": [
+   "86.96.0"
+  ]
+ },
+ {
+  "site": 3,
+  "website": "http://firma-0592.example",
+  "run10_codes": [
+   "63.10.9",
+   "61.90.1"
+  ]
+ },
+ {
+  "site": 4,
+  "website": "https://firma-0595.example/",
+  "run10_codes": [
+   "47.79.1",
+   "95.24.0"
+  ]
+ },
+ {
+  "site": 5,
+  "website": "http://www.firma-0383.example/",
+  "run10_codes": [
+   "94.91.0"
+  ]
+ },
+ {
+  "site": 6,
+  "website": "https://www.firma-0099.example",
+  "run10_codes": [
+   "85.31.1"
+  ]
+ },
+ {
+  "site": 7,
+  "website": "http://www.firma-0082.example/",
+  "run10_codes": [
+   "52.25.0",
+   "82.92.0"
+  ]
+ },
+ {
+  "site": 8,
+  "website": "https://www.firma-0397.example/",
+  "run10_codes": [
+   "43.32.2",
+   "43.33.0",
+   "43.34.2"
+  ]
+ },
+ {
+  "site": 9,
+  "website": "http://firma-0205.example/",
+  "run10_codes": [
+   "55.20.2"
+  ]
+ },
+ {
+  "site": 10,
+  "website": "http://firma-0029.example/",
+  "run10_codes": [
+   "41.00.1",
+   "43.91.0"
+  ]
+ },
+ {
+  "site": 11,
+  "website": "http://firma-0193.example/referenzen/projekte_li.php",
+  "run10_codes": [
+   "71.11.1"
+  ]
+ },
+ {
+  "site": 12,
+  "website": "http://www.firma-0272.example/",
+  "run10_codes": [
+   "93.12.0"
+  ]
+ },
+ {
+  "site": 13,
+  "website": "http://firma-0198.example/",
+  "run10_codes": [
+   "47.51.0",
+   "46.41.0"
+  ]
+ },
+ {
+  "site": 14,
+  "website": "http://firma-0115.example/",
+  "run10_codes": [
+   "86.23.0"
+  ]
+ },
+ {
+  "site": 15,
+  "website": "http://www.firma-0473.example/",
+  "run10_codes": [
+   "43.22.0",
+   "43.21.0"
+  ]
+ },
+ {
+  "site": 16,
+  "website": "https://www.firma-0079.example/",
+  "run10_codes": [
+   "73.11.0",
+   "74.20.1"
+  ]
+ },
+ {
+  "site": 17,
+  "website": "http://www.firma-0296.example/",
+  "run10_codes": [
+   "43.34.1",
+   "43.33.0"
+  ]
+ },
+ {
+  "site": 18,
+  "website": "http://firma-0479.example/",
+  "run10_codes": [
+   "63.10.9",
+   "46.37.0"
+  ]
+ },
+ {
+  "site": 19,
+  "website": "https://www.firma-0241.example",
+  "run10_codes": [
+   "66.19.9",
+   "66.19.2"
+  ]
+ },
+ {
+  "site": 20,
+  "website": "http://firma-0516.example/",
+  "run10_codes": [
+   "47.69.9",
+   "91.30.1"
+  ]
+ },
+ {
+  "site": 21,
+  "website": "http://www.firma-0578.example/",
+  "run10_codes": [
+   "47.81.1"
+  ]
+ },
+ {
+  "site": 22,
+  "website": "http://www.firma-0538.example/",
+  "run10_codes": [
+   "43.32.2",
+   "16.23.0"
+  ]
+ },
+ {
+  "site": 23,
+  "website": "https://www.firma-0458.example/",
+  "run10_codes": [
+   "86.94.1"
+  ]
+ },
+ {
+  "site": 24,
+  "website": "www.firma-0224.example",
+  "run10_codes": [
+   "94.92.0"
+  ]
+ },
+ {
+  "site": 25,
+  "website": "http://www.firma-0551.example",
+  "run10_codes": [
+   "43.22.0",
+   "43.21.0"
+  ]
+ },
+ {
+  "site": 26,
+  "website": "http://www.firma-0037.example/",
+  "run10_codes": [
+   "68.32.1",
+   "68.31.1"
+  ]
+ },
+ {
+  "site": 27,
+  "website": "http://www.firma-0173.example/",
+  "run10_codes": [
+   "43.41.1"
+  ]
+ },
+ {
+  "site": 28,
+  "website": "http://www.firma-0281.example",
+  "run10_codes": [
+   "43.41.2",
+   "16.23.0",
+   "43.32.2"
+  ]
+ },
+ {
+  "site": 29,
+  "website": "http://www.firma-0238.example",
+  "run10_codes": [
+   "43.42.1",
+   "33.20.0"
+  ]
+ },
+ {
+  "site": 30,
+  "website": "https://www.firma-0502.example/",
+  "run10_codes": [
+   "47.22.0",
+   "10.13.9"
+  ]
+ },
+ {
+  "site": 31,
+  "website": "http://firma-0246.example/",
+  "run10_codes": [
+   "56.11.2"
+  ]
+ },
+ {
+  "site": 32,
+  "website": "http://www.firma-0084.example/",
+  "run10_codes": [
+   "47.54.0",
+   "47.55.9"
+  ]
+ },
+ {
+  "site": 33,
+  "website": "http://www.firma-0387.example",
+  "run10_codes": [
+   "96.21.0"
+  ]
+ },
+ {
+  "site": 34,
+  "website": "http://firma-0085.example/",
+  "run10_codes": [
+   "10.71.0"
+  ]
+ },
+ {
+  "site": 35,
+  "website": "http://firma-0599.example",
+  "run10_codes": [
+   "86.96.0"
+  ]
+ },
+ {
+  "site": 36,
+  "website": "https://www.firma-0536.example/",
+  "run10_codes": [
+   "56.11.3",
+   "53.20.4"
+  ]
+ },
+ {
+  "site": 37,
+  "website": "http://www.firma-0425.example",
+  "run10_codes": [
+   "95.31.3"
+  ]
+ },
+ {
+  "site": 38,
+  "website": "http://www.firma-0203.example/",
+  "run10_codes": [
+   "43.41.1"
+  ]
+ },
+ {
+  "site": 39,
+  "website": "http://www.firma-0052.example/",
+  "run10_codes": [
+   "94.99.9"
+  ]
+ },
+ {
+  "site": 40,
+  "website": "https://www.firma-0619.example/",
+  "run10_codes": [
+   "85.52.0"
+  ]
+ },
+ {
+  "site": 41,
+  "website": "https://www.firma-0390.example/global-network/",
+  "run10_codes": [
+   "28.93.0",
+   "33.20.0"
+  ]
+ },
+ {
+  "site": 42,
+  "website": "https://www.firma-0477.example/",
+  "run10_codes": [
+   "95.31.4"
+  ]
+ },
+ {
+  "site": 43,
+  "website": "http://www.firma-0132.example",
+  "run10_codes": [
+   "46.83.3",
+   "49.41.0"
+  ]
+ },
+ {
+  "site": 44,
+  "website": "http://www.firma-0490.example",
+  "run10_codes": [
+   "23.70.0"
+  ]
+ },
+ {
+  "site": 45,
+  "website": "http://www.firma-0615.example/",
+  "run10_codes": [
+   "75.00.9"
+  ]
+ },
+ {
+  "site": 46,
+  "website": "http://www.firma-0572.example/",
+  "run10_codes": [
+   "46.87.0",
+   "38.11.0"
+  ]
+ },
+ {
+  "site": 47,
+  "website": "http://www.firma-0388.example",
+  "run10_codes": [
+   "47.76.1"
+  ]
+ },
+ {
+  "site": 48,
+  "website": "https://www.firma-0469.example/",
+  "run10_codes": [
+   "56.11.1"
+  ]
+ },
+ {
+  "site": 49,
+  "website": "http://www.firma-0402.example/",
+  "run10_codes": [
+   "96.30.1"
+  ]
+ },
+ {
+  "site": 50,
+  "website": "http://www.firma-0591.example",
+  "run10_codes": [
+   "56.11.4"
+  ]
+ },
+ {
+  "site": 51,
+  "website": "http://www.firma-0474.example",
+  "run10_codes": [
+   "62.20.1",
+   "63.10.2"
+  ]
+ },
+ {
+  "site": 52,
+  "website": "https://firma-0016.example/startseite.html",
+  "run10_codes": [
+   "93.11.0",
+   "85.51.0",
+   "79.12.0"
+  ]
+ },
+ {
+  "site": 53,
+  "website": "http://www.firma-0253.example/",
+  "run10_codes": [
+   "46.82.1"
+  ]
+ },
+ {
+  "site": 54,
+  "website": "http://firma-0012.example/",
+  "run10_codes": [
+   "81.30.1",
+   "43.12.0"
+  ]
+ },
+ {
+  "site": 55,
+  "website": "http://www.firma-0196.example",
+  "run10_codes": [
+   "85.20.0"
+  ]
+ },
+ {
+  "site": 56,
+  "website": "http://firma-0552.example/",
+  "run10_codes": [
+   "96.22.0",
+   "96.21.0"
+  ]
+ },
+ {
+  "site": 57,
+  "website": "http://www.firma-0475.example",
+  "run10_codes": [
+   "88.99.1",
+   "90.39.2"
+  ]
+ },
+ {
+  "site": 58,
+  "website": "http://www.firma-0526.example/",
+  "run10_codes": [
+   "85.59.9"
+  ]
+ },
+ {
+  "site": 59,
+  "website": "http://www.firma-0251.example/",
+  "run10_codes": [
+   "73.11.0",
+   "18.12.0"
+  ]
+ },
+ {
+  "site": 60,
+  "website": "http://www.firma-0412.example/",
+  "run10_codes": [
+   "93.19.0"
+  ]
+ },
+ {
+  "site": 61,
+  "website": "http://firma-0015.example",
+  "run10_codes": [
+   "82.99.9"
+  ]
+ },
+ {
+  "site": 62,
+  "website": "https://firma-0051.example/",
+  "run10_codes": [
+   "47.64.0",
+   "95.29.0"
+  ]
+ },
+ {
+  "site": 63,
+  "website": "http://firma-0289.example/",
+  "run10_codes": [
+   "27.90.0",
+   "27.32.0"
+  ]
+ },
+ {
+  "site": 64,
+  "website": "http://www.firma-0451.example",
+  "run10_codes": [
+   "86.23.0"
+  ]
+ },
+ {
+  "site": 65,
+  "website": "http://www.firma-0503.example/",
+  "run10_codes": [
+   "81.21.0",
+   "81.10.0",
+   "81.30.1"
+  ]
+ },
+ {
+  "site": 66,
+  "website": "https://firma-0165.example/hydra/",
+  "run10_codes": [
+   "47.76.2"
+  ]
+ },
+ {
+  "site": 67,
+  "website": "http://www.firma-0284.example/",
+  "run10_codes": [
+   "93.19.0",
+   "85.51.0"
+  ]
+ },
+ {
+  "site": 68,
+  "website": "http://www.firma-0556.example/",
+  "run10_codes": [
+   "85.51.0"
+  ]
+ },
+ {
+  "site": 69,
+  "website": "http://www.firma-0285.example/",
+  "run10_codes": [
+   "31.00.6",
+   "43.32.2"
+  ]
+ },
+ {
+  "site": 70,
+  "website": "http://www.firma-0232.example/",
+  "run10_codes": [
+   "47.71.0"
+  ]
+ },
+ {
+  "site": 71,
+  "website": "http://www.firma-0584.example/",
+  "run10_codes": [
+   "74.20.1"
+  ]
+ },
+ {
+  "site": 72,
+  "website": "http://www.firma-0317.example",
+  "run10_codes": [
+   "52.25.0",
+   "16.24.1"
+  ]
+ },
+ {
+  "site": 73,
+  "website": "https://firma-0438.example/",
+  "run10_codes": [
+   "96.99.2"
+  ]
+ },
+ {
+  "site": 74,
+  "website": "http://firma-0506.example/",
+  "run10_codes": [
+   "56.11.3",
+   "53.20.4"
+  ]
+ },
+ {
+  "site": 75,
+  "website": "https://firma-0135.example/",
+  "run10_codes": [
+   "81.30.1",
+   "81.23.9"
+  ]
+ },
+ {
+  "site": 76,
+  "website": "http://www.firma-0602.example/",
+  "run10_codes": [
+   "25.53.0",
+   "25.11.0"
+  ]
+ },
+ {
+  "site": 77,
+  "website": "http://www.firma-0411.example",
+  "run10_codes": [
+   "47.71.0"
+  ]
+ },
+ {
+  "site": 78,
+  "website": "http://www.firma-0565.example/",
+  "run10_codes": [
+   "56.11.1"
+  ]
+ },
+ {
+  "site": 79,
+  "website": "http://www.firma-0482.example/",
+  "run10_codes": [
+   "94.99.2",
+   "85.52.0"
+  ]
+ },
+ {
+  "site": 80,
+  "website": "https://www.firma-0621.example",
+  "run10_codes": [
+   "25.11.0"
+  ]
+ },
+ {
+  "site": 81,
+  "website": "https://www.firma-0499.example/",
+  "run10_codes": [
+   "47.78.9"
+  ]
+ },
+ {
+  "site": 82,
+  "website": "http://www.firma-0470.example/",
+  "run10_codes": [
+   "68.31.1",
+   "68.31.2"
+  ]
+ },
+ {
+  "site": 83,
+  "website": "https://firma-0596.example/",
+  "run10_codes": [
+   "69.20.2",
+   "69.20.1"
+  ]
+ },
+ {
+  "site": 84,
+  "website": "http://firma-0414.example",
+  "run10_codes": [
+   "86.23.0"
+  ]
+ },
+ {
+  "site": 85,
+  "website": "http://firma-0021.example/",
+  "run10_codes": [
+   "69.10.1"
+  ]
+ },
+ {
+  "site": 86,
+  "website": "http://www.firma-0589.example",
+  "run10_codes": [
+   "47.51.0",
+   "56.11.4"
+  ]
+ },
+ {
+  "site": 87,
+  "website": "https://www.firma-0185.example",
+  "run10_codes": [
+   "32.12.0",
+   "47.77.0"
+  ]
+ },
+ {
+  "site": 88,
+  "website": "http://firma-0557.example/",
+  "run10_codes": [
+   "93.12.0"
+  ]
+ },
+ {
+  "site": 89,
+  "website": "https://www.firma-0466.example/",
+  "run10_codes": [
+   "56.11.1",
+   "56.21.0"
+  ]
+ },
+ {
+  "site": 90,
+  "website": "http://www.firma-0415.example/",
+  "run10_codes": [
+   "43.32.2"
+  ]
+ },
+ {
+  "site": 91,
+  "website": "http://www.firma-0440.example/",
+  "run10_codes": [
+   "73.11.0",
+   "59.11.2",
+   "62.10.1"
+  ]
+ },
+ {
+  "site": 92,
+  "website": "http://www.firma-0191.example/",
+  "run10_codes": [
+   "74.13.0",
+   "95.24.0",
+   "43.33.0"
+  ]
+ },
+ {
+  "site": 93,
+  "website": "http://www.firma-0179.example/",
+  "run10_codes": [
+   "96.21.0",
+   "96.22.0"
+  ]
+ },
+ {
+  "site": 94,
+  "website": "http://www.firma-0359.example",
+  "run10_codes": [
+   "25.53.0"
+  ]
+ },
+ {
+  "site": 95,
+  "website": "http://www.firma-0314.example/",
+  "run10_codes": [
+   "43.33.0",
+   "47.52.0"
+  ]
+ },
+ {
+  "site": 96,
+  "website": "http://www.firma-0404.example/",
+  "run10_codes": [
+   "33.12.0",
+   "46.63.0",
+   "77.32.0"
+  ]
+ },
+ {
+  "site": 97,
+  "website": "https://firma-0511.example/",
+  "run10_codes": [
+   "62.20.1",
+   "63.10.2",
+   "62.10.3"
+  ]
+ },
+ {
+  "site": 98,
+  "website": "https://firma-0420.example",
+  "run10_codes": [
+   "70.20.0",
+   "85.59.2"
+  ]
+ },
+ {
+  "site": 99,
+  "website": "http://www.firma-0534.example/",
+  "run10_codes": [
+   "52.26.1",
+   "52.10.0",
+   "50.20.0"
+  ]
+ },
+ {
+  "site": 100,
+  "website": "http://www.firma-0533.example",
+  "run10_codes": [
+   "84.12.1"
+  ]
+ },
+ {
+  "site": 101,
+  "website": "http://firma-0539.example",
+  "run10_codes": [
+   "56.11.1"
+  ]
+ },
+ {
+  "site": 102,
+  "website": "http://www.firma-0573.example",
+  "run10_codes": [
+   "90.12.0"
+  ]
+ },
+ {
+  "site": 103,
+  "website": "http://www.firma-0581.example/",
+  "run10_codes": [
+   "01.61.0",
+   "01.43.0"
+  ]
+ },
+ {
+  "site": 104,
+  "website": "https://www.firma-0247.example/",
+  "run10_codes": [
+   "55.10.1"
+  ]
+ },
+ {
+  "site": 105,
+  "website": "http://firma-0047.example/",
+  "run10_codes": [
+   "86.99.0"
+  ]
+ },
+ {
+  "site": 106,
+  "website": "https://firma-0039.example/",
+  "run10_codes": [
+   "71.12.1",
+   "71.12.2",
+   "71.12.5"
+  ]
+ },
+ {
+  "site": 107,
+  "website": "http://www.firma-0279.example/",
+  "run10_codes": [
+   "81.10.0",
+   "81.21.0",
+   "81.30.1"
+  ]
+ },
+ {
+  "site": 108,
+  "website": "http://www.firma-0528.example",
+  "run10_codes": [
+   "52.21.9"
+  ]
+ },
+ {
+  "site": 109,
+  "website": "http://www.firma-0366.example/",
+  "run10_codes": [
+   "90.31.1"
+  ]
+ },
+ {
+  "site": 110,
+  "website": "http://www.firma-0569.example",
+  "run10_codes": [
+   "74.20.1"
+  ]
+ },
+ {
+  "site": 111,
+  "website": "http://www.firma-0050.example",
+  "run10_codes": [
+   "52.10.0"
+  ]
+ },
+ {
+  "site": 112,
+  "website": "http://firma-0004.example/",
+  "run10_codes": [
+   "25.11.0",
+   "25.51.0",
+   "33.12.0"
+  ]
+ },
+ {
+  "site": 113,
+  "website": "http://www.firma-0026.example/",
+  "run10_codes": [
+   "86.99.0"
+  ]
+ },
+ {
+  "site": 114,
+  "website": "http://www.firma-0308.example",
+  "run10_codes": [
+   "74.13.0",
+   "95.24.0",
+   "43.33.0"
+  ]
+ },
+ {
+  "site": 115,
+  "website": "https://www.firma-0352.example/",
+  "run10_codes": [
+   "81.30.1",
+   "47.76.1"
+  ]
+ },
+ {
+  "site": 116,
+  "website": "http://www.firma-0071.example",
+  "run10_codes": [
+   "85.53.1"
+  ]
+ },
+ {
+  "site": 117,
+  "website": "http://firma-0375.example",
+  "run10_codes": [
+   "63.91.0"
+  ]
+ },
+ {
+  "site": 118,
+  "website": "http://www.firma-0462.example",
+  "run10_codes": [
+   "86.23.0"
+  ]
+ },
+ {
+  "site": 119,
+  "website": "http://www.firma-0010.example/",
+  "run10_codes": [
+   "43.32.2",
+   "43.23.0"
+  ]
+ },
+ {
+  "site": 120,
+  "website": "https://www.firma-0313.example/",
+  "run10_codes": [
+   "43.21.0",
+   "43.22.0"
+  ]
+ },
+ {
+  "site": 121,
+  "website": "https://firma-0329.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 122,
+  "website": "https://www.firma-0090.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 123,
+  "website": "https://firma-0568.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 124,
+  "website": "https://firma-0550.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 125,
+  "website": "http://www.firma-0245.example",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 126,
+  "website": "https://firma-0293.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 127,
+  "website": "https://www.firma-0042.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 128,
+  "website": "http://www.firma-0244.example",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 129,
+  "website": "https://www.firma-0117.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 130,
+  "website": "https://www.firma-0009.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 131,
+  "website": "https://firma-0344.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 132,
+  "website": "https://firma-0522.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 133,
+  "website": "https://firma-0032.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 134,
+  "website": "https://firma-0067.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 135,
+  "website": "https://firma-0523.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 136,
+  "website": "https://firma-0496.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 137,
+  "website": "https://www.firma-0524.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 138,
+  "website": "https://www.firma-0575.example",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 139,
+  "website": "https://www.firma-0535.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 140,
+  "website": "https://www.firma-0263.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 141,
+  "website": "https://www.firma-0258.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 142,
+  "website": "https://www.firma-0309.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 143,
+  "website": "https://www.firma-0102.example",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 144,
+  "website": "https://firma-0073.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 145,
+  "website": "https://www.firma-0231.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 146,
+  "website": "https://www.firma-0062.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 147,
+  "website": "https://www.firma-0189.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 148,
+  "website": "https://firma-0488.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 149,
+  "website": "http://www.firma-0603.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 150,
+  "website": "https://firma-0122.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 151,
+  "website": "https://firma-0058.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 152,
+  "website": "https://www.firma-0094.example/",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 153,
+  "website": "https://firma-0606.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 154,
+  "website": "https://firma-0633.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 155,
+  "website": "https://firma-0027.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 156,
+  "website": "https://firma-0345.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 157,
+  "website": "https://firma-0495.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 158,
+  "website": "https://www.firma-0365.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 159,
+  "website": "https://www.firma-0597.example/filialen/21220-schulstrasse-36a/",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 160,
+  "website": "http://www.firma-0092.example",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 161,
+  "website": "https://firma-0580.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 162,
+  "website": "https://www.firma-0351.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 163,
+  "website": "https://www.firma-0220.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 164,
+  "website": "https://www.firma-0011.example/familie-bildung/kindereinrichtungen/kita-eimersleben",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 165,
+  "website": "https://www.firma-0378.example/",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 166,
+  "website": "https://firma-0182.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 167,
+  "website": "https://firma-0103.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 168,
+  "website": "https://www.firma-0373.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 169,
+  "website": "https://firma-0200.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 170,
+  "website": "https://firma-0221.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 171,
+  "website": "https://firma-0088.example/",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 172,
+  "website": "https://www.firma-0343.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 173,
+  "website": "https://firma-0271.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 174,
+  "website": "https://www.firma-0104.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 175,
+  "website": "http://firma-0280.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 176,
+  "website": "https://www.firma-0254.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 177,
+  "website": "https://firma-0040.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 178,
+  "website": "https://www.firma-0287.example/",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 179,
+  "website": "http://www.firma-0593.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 180,
+  "website": "https://firma-0370.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 181,
+  "website": "https://www.firma-0005.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 182,
+  "website": "https://firma-0188.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 183,
+  "website": "https://www.firma-0153.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 184,
+  "website": "https://firma-0065.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 185,
+  "website": "http://www.firma-0233.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 186,
+  "website": "https://firma-0235.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 187,
+  "website": "https://www.firma-0144.example/",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 188,
+  "website": "https://www.firma-0416.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 189,
+  "website": "https://www.firma-0457.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 190,
+  "website": "https://www.firma-0563.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 191,
+  "website": "http://firma-0447.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 192,
+  "website": "https://firma-0152.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 193,
+  "website": "https://www.firma-0399.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 194,
+  "website": "https://firma-0134.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 195,
+  "website": "https://firma-0278.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 196,
+  "website": "https://www.firma-0274.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 197,
+  "website": "https://firma-0493.example/",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 198,
+  "website": "https://firma-0487.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 199,
+  "website": "https://firma-0494.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 200,
+  "website": "https://firma-0381.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 201,
+  "website": "https://www.firma-0001.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 202,
+  "website": "https://firma-0583.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 203,
+  "website": "https://www.firma-0275.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 204,
+  "website": "https://www.firma-0161.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 205,
+  "website": "https://firma-0450.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 206,
+  "website": "https://www.firma-0527.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 207,
+  "website": "https://firma-0339.example/",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 208,
+  "website": "https://www.firma-0454.example/kinder-und-jugendliche/kindertagesstaetten/maerchenland-grabow/",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 209,
+  "website": "https://firma-0442.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 210,
+  "website": "https://www.firma-0129.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 211,
+  "website": "https://www.firma-0541.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 212,
+  "website": "https://www.firma-0172.example/de/dgbmt",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 213,
+  "website": "https://firma-0166.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 214,
+  "website": "https://firma-0169.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 215,
+  "website": "https://firma-0519.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 216,
+  "website": "https://firma-0038.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 217,
+  "website": "https://firma-0249.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 218,
+  "website": "https://www.firma-0106.example",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 219,
+  "website": "https://www.firma-0225.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 220,
+  "website": "http://www.firma-0625.example",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 221,
+  "website": "https://firma-0243.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 222,
+  "website": "https://firma-0445.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 223,
+  "website": "https://www.firma-0374.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 224,
+  "website": "https://www.firma-0323.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 225,
+  "website": "https://firma-0282.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 226,
+  "website": "https://www.firma-0336.example/juh/lv-sat/rv-altmark/unsere-standorte-einrichtungen-im-regionalverband-altmark/detailseite-einrichtung/kita-farbenspiel-1439/",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 227,
+  "website": "https://www.firma-0468.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 228,
+  "website": "https://firma-0364.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 229,
+  "website": "https://firma-0564.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 230,
+  "website": "https://www.firma-0504.example",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 231,
+  "website": "https://www.firma-0577.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 232,
+  "website": "https://www.firma-0549.example/",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 233,
+  "website": "https://firma-0515.example/",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 234,
+  "website": "https://firma-0107.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 235,
+  "website": "https://www.firma-0020.example",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 236,
+  "website": "https://firma-0111.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 237,
+  "website": "http://www.firma-0154.example",
+  "source": "verbaende",
+  "run10_codes": []
+ },
+ {
+  "site": 238,
+  "website": "https://firma-0078.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 239,
+  "website": "https://firma-0209.example",
+  "source": "osm",
+  "run10_codes": []
+ },
+ {
+  "site": 240,
+  "website": "https://firma-0283.example",
+  "source": "osm",
+  "run10_codes": []
+ }
+]

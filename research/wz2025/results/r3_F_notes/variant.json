@@ -1,0 +1,16 @@
+{
+ "name": "r3_F_notes",
+ "model": "gemini-3.1-flash-lite",
+ "template": "rounds/r3/F/r3_F_notes.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 13,
+ "detailed": 0,
+ "candidates": "r_snippool",
+ "thinking_budget": null,
+ "thinking_level": "minimal",
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "o_snippool_notes with fixed notes (rounds/r3/F/notes_f.json): 46/47 'auch Direktvertrieb' without the maker sentence; Wohlfahrt clause narrowed to Landes-/Dachverbaende whose members are Traeger; 94.12 persons only (institutions -> 94.11); E's 94.99.3/.4, 94.20, 93.19.0, 'not the members' trade code'. Prompt = r1_C_notes.txt. Runner rounds/r1/C/run_c.py --notes rounds/r3/F/notes_f.json",
+ "author": "r3-F"
+}

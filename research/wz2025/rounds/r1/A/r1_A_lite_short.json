@@ -1,0 +1,4 @@
+{"name": "r1_A_lite_short", "model": "gemini-2.5-flash-lite", "template": "rounds/r1/A/r1_A_lite_short.txt",
+ "max_secondary": 3, "schema": "areas_first", "top_k": 10, "candidates": "baseline",
+ "thinking_budget": 0, "author": "r1-A",
+ "notes": "lite25_v3 plus four short bullets in its own Kein-eigener-Geschäftsbereich list: no second code for the same activity, no code of the trade an association represents or of member services, no offers for own pupils or members, no add-ons to own selling or own-made parts a trade installs."}

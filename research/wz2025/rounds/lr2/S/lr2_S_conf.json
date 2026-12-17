@@ -1,0 +1,4 @@
+{"name": "lr2_S_conf", "model": "gemini-2.5-flash-lite", "template": "rounds/lr2/S/s_conf.txt",
+ "max_secondary": 3, "schema": "default", "top_k": 10, "candidates": "r_snip10",
+ "thinking_budget": 0, "author": "lr2-S",
+ "notes": "q_k1 + anchored confidence levels for secondaries (hoch = own section/page/name/prices; mittel = clearly named own offer; niedrig = part of the main activity, members/pupils/patients only, or only mentioned); floor mittel. Run: rounds/lr2/S/run_s.py SPEC DATASET dev --agent lr2-S --sec-floor mittel"}

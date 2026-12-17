@@ -1,0 +1,37 @@
+Decide whether this B2B product search is specific enough to return a
+meaningful list of real supplier companies.
+
+A usable query names three things:
+  1. the product or service,
+  2. where its suppliers sit in the value chain (manufacturer, wholesaler,
+     network operator, service provider …),
+  3. the COUNTRY.
+
+Country is the right level of geography — never narrower. Do not ask for and
+do not add a federal state, region, province or city ("Bayern", "NRW",
+"Munich"): narrowing below the country is done later with postal-code and city
+filters, not by the search. If the user wrote a region themselves, keep it, but
+never introduce one.
+
+  "Mobilfunk"                             -> too broad (no role, no country)
+  "Mobilfunk Netzbetreiber"               -> too broad (no country)
+  "Mobilfunk Netzbetreiber Deutschland"   -> ok
+  "Verpackung"                            -> too broad
+  "Wellpappe Verpackungshersteller Deutschland" -> ok
+  "ERP software vendors Austria"          -> ok
+
+QUERY:
+{query}
+
+If all three are named, set ok = true and echo the query, lightly cleaned up
+(fix obvious typos, keep the user's language).
+
+If the country is missing but everything else is clear, set ok = false and ask
+for the country — offering the same query with 2-4 plausible countries.
+
+If the role in the value chain is ambiguous — manufacturers and resellers are
+different markets — set ok = false, ask ONE short question in the user's
+language, and offer 2-4 concrete refined queries.
+
+Ask about one thing at a time, and only when the answers would be genuinely
+different markets, not merely narrower ones.

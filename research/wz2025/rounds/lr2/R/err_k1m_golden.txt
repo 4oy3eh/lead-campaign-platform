@@ -1,0 +1,193 @@
+http://www.firma-0266.example/                         gold 94.11.0 Wirtschafts- und Arbeitgeberverbände #-
+   ours 09.90.0 Erbringung von Dienstleistungen für de | lr1_Q_k1p=09.90.0 | ret25_sni=09.90.0
+   wer: Wirtschaftsverband, vertritt die Interessen von Bergbau- und Mineralgewinnungsbetrieben in Bayern
+   cands: 08.99.0 07.10.0 07.29.0 08.11.0 08.91.0 09.90.0 07.21.0 43.12.0 05.20.0 05.10.0
+http://www.firma-0297.example/                          gold 59.11.2 Herstellung von sonstigen Videofilmen, #-
+   ours 60.20.0 Fernsehveranstalter und Verbreitung vo | lr1_Q_k1p=60.20.0 | ret25_sni=60.20.0
+   wer: Verein, der Fernsehangebote für und über Menschen mit Behinderung erstellt und verbreitet.
+   cands: 88.10.2 88.10.4 60.10.0 87.30.2 60.20.0 94.99.3 88.99.9 60.39.2 59.13.0 63.10.9
+https://firma-0175.example                     gold 55.10.4 Pensionen #2
+   ours 55.20.2 Ferienzimmer, Ferienwohnungen, Ferienh | lr1_Q_k1p=55.20.2 | ret25_sni=55.10.4
+   wer: Pension und Ferienwohnungen, die Unterkünfte für Urlauber anbieten.
+   cands: 55.20.2 55.10.4 55.10.2 55.20.3 93.29.9 55.20.1 55.10.3 77.21.0 55.40.0 96.99.3
+https://firma-0150.example                                  gold 46.21.0 Großhandel mit Getreide, Rohtabak, Saa #3
+   ours 46.81.0 Großhandel mit Brennstoffen und Minera | lr1_Q_k1p=46.81.0 | ret25_sni=46.81.0
+   wer: Handels- und Dienstleistungsunternehmen im Agrarhandel, landwirtschaftlichen Dienstleistungen, Baustoff- und Brennstoffhandel sowie Betreiber von Haus
+   cands: 46.81.0 46.61.0 46.21.0 47.30.1 47.30.2 46.14.4 19.20.0 47.78.9 46.11.0 46.33.0
+https://firma-0007.example                          gold 90.12.0 Bildende Kunst #5
+   ours 23.41.0 Herstellung von keramischen Haushaltsw | lr1_Q_k1p=23.41.0 | ret25_sni=23.41.0
+   wer: Töpferei, die handgefertigte Keramik aus dem Holzofen verkauft
+   cands: 23.41.0 46.44.1 47.55.2 46.15.2 90.12.0 47.78.9 47.76.1 47.69.9 16.28.0 47.55.9
+https://firma-0110.example                     gold 55.10.2 Hotels garnis #3
+   ours 55.10.1 Hotels (ohne Hotels garnis) | lr1_Q_k1p=55.10.1 | ret25_sni=55.10.1
+   wer: Hotel, das Zimmer und Ferienwohnungen an Urlauber vermietet.
+   cands: 55.10.4 55.10.1 55.10.2 55.20.2 55.10.3 55.40.0 93.29.9 55.20.3 03.12.0 55.90.0
+https://firma-0212.example                      gold 71.11.4 Architekturbüros für Garten- und Lands #2
+   ours 81.30.1 Garten- und Landschaftsbau | lr1_Q_k1p=71.11.4 | ret25_sni=81.30.1
+   wer: Organisation für naturnahe Gartengestaltung, die Beratung, Planung und Ausführung von Gartenarbeiten anbietet.
+   cands: 81.30.1 71.11.4 91.41.0 91.42.0 47.76.1 81.30.2 47.76.2 02.30.0 01.30.1 01.30.2
+https://firma-0340.example                             gold 55.10.1 Hotels (ohne Hotels garnis) #8
+   ours 55.20.2 Ferienzimmer, Ferienwohnungen, Ferienh | lr1_Q_k1p=91.22.0 | ret25_sni=55.10.1
+   wer: Organisation, die historische Gutshäuser in Mecklenburg-Vorpommern bewirbt und touristisch vermarktet, indem sie Unterkünfte, regionale Produkte und k
+   cands: 91.22.0 55.10.4 55.20.2 55.20.1 55.10.3 55.20.3 55.40.0 55.10.1 93.21.0 01.48.9
+https://firma-0288.example                                     gold 62.10.3 Entwicklung und Programmierung von Anw #-
+   ours 62.20.1 Erbringung von Beratungsleistungen auf | lr1_Q_k1p=62.20.1 | ret25_sni=62.20.1
+   wer: Unternehmen, das Softwarelösungen für Zeiterfassung, Zutrittskontrolle und Personaleinsatzplanung anbietet.
+   cands: 78.20.1 62.20.1 80.09.0 46.50.1 47.40.1 26.20.0 62.20.2 63.10.1 27.90.0 82.99.9
+https://firma-0610.example                         gold 46.83.3 Großhandel mit sonstigen Baustoffen un #3
+   ours 47.52.0 Einzelhandel mit Metallwaren, Anstrich | lr1_Q_k1p=46.83.3 | ret25_sni=46.83.3
+   wer: Fachhandel für Trockenbau-Materialien, der Privat- und Geschäftskunden Baustoffe und Dienstleistungen anbietet
+   cands: 46.84.9 47.52.0 46.83.3 46.13.2 46.83.8 46.83.2 46.15.6 25.11.0 25.12.0 46.84.1
+https://firma-0498.example/                            gold 94.11.0 Wirtschafts- und Arbeitgeberverbände #-
+   ours 94.12.0 Berufsorganisationen | lr1_Q_k1p=94.12.0 | ret25_sni=None
+   wer: Bundesverband von Überwachungs- und Zertifizierungsverbänden für Bauprodukte.
+   cands: 23.64.0 46.13.2 46.83.3 23.61.1 23.63.0 08.12.1 23.52.0 23.61.2 71.12.6 94.12.0
+https://firma-0301.example                                   gold 47.81.1 Einzelhandel mit Kraftwagen mit einem  #2
+   ours 46.18.1 Tätigkeiten der Großhandelsvermittlung | lr1_Q_k1p=46.18.1 | ret25_sni=46.18.1
+   wer: Automakler und Fuhrparkmanagement-Dienstleister, der Autos kauft, verkauft, vermittelt und Fuhrparks für Unternehmen optimiert.
+   cands: 46.18.1 47.81.1 46.18.2 46.71.1 46.71.2 47.82.0 46.72.0 46.18.3 95.31.3 95.31.2
+https://firma-0248.example                                  gold 56.22.0 Sonstige Caterer und Erbringung sonsti #10
+   ours 10.13.9 Fleischverarbeitung a. n. g. | lr1_Q_k1p=10.13.9 | ret25_sni=10.13.9
+   wer: Familienbetrieb, der seit Generationen im Fleischerhandwerk tätig ist und sich auf die Herstellung von Speisen spezialisiert hat, täglich 350 Essen pr
+   cands: 10.13.9 47.22.0 10.13.1 10.11.9 10.72.0 46.36.0 56.21.0 46.32.1 47.24.0 56.22.0
+https://firma-0305.example                          gold 49.11.0 Personenbeförderung im Eisenbahnverkeh #2
+   ours 49.31.0 Personenbeförderung im Linienverkehr a | lr1_Q_k1p=49.11.0 | ret25_sni=49.31.0
+   wer: Öffentliches Dienstleistungsunternehmen, das Mobilität für Menschen und Güter im nördlichen Niedersachsen anbietet.
+   cands: 49.31.0 49.11.0 49.12.0 52.21.3 49.20.0 52.21.4 46.49.2 47.63.1 77.39.1 50.10.0
+https://firma-0574.example                              gold 55.10.3 Gasthöfe #3
+   ours 55.10.1 Hotels (ohne Hotels garnis) | lr1_Q_k1p=55.10.1 | ret25_sni=55.10.3
+   wer: Gasthaus und Pension, das Zimmer und Verpflegung anbietet.
+   cands: 55.10.4 55.20.1 55.10.3 55.20.2 55.10.2 55.10.1 55.20.3 56.30.1 56.11.1 93.29.9
+https://firma-0634.example                            gold 71.12.4 Ingenieurbüros für Fachplanung von son #7
+   ours 71.12.1 Ingenieurbüros für bautechnische Gesam | lr1_Q_k1p=71.12.1 | ret25_sni=71.12.1
+   wer: Ingenieurbüro für die Planung und Realisierung von wassertechnischen Anlagen, insbesondere Bewässerungssystemen.
+   cands: 71.12.1 81.30.1 36.00.3 71.11.4 71.12.6 42.21.0 71.12.4 71.12.2 71.12.3 28.30.0
+https://firma-0014.example                      gold 47.79.9 Einzelhandel mit sonstigen Gebrauchtwa #2
+   ours 47.78.9 Einzelhandel mit sonstigen Neuwaren a. | lr1_Q_k1p=47.12.2 | ret25_sni=47.78.9
+   wer: Kaufhaus, das Spenden, Käufe und Mitarbeit anbietet.
+   cands: 47.78.9 47.79.9 47.12.2 47.55.9 47.79.1 47.71.0 47.51.0 47.27.0 47.54.0 66.19.1
+https://firma-0164.example                              gold 96.99.3 Betreuungsdienste für Heimtiere #1
+   ours 85.59.9 Erbringung von allen anderen Unterrich | lr1_Q_k1p=85.59.9 | ret25_sni=85.59.9
+   wer: Hundeschule, die Training und Erziehung für Hunde anbietet.
+   cands: 96.99.3 85.59.9 85.53.1 85.51.0 88.10.1 75.00.9 85.59.2 85.59.1 88.10.2 75.00.1
+https://firma-0064.example/             gold 88.99.3 Sonstige soziale Beratungsdienste #-
+   ours 94.99.9 Alle anderen Interessenvertretungen un | lr1_Q_k1p=94.99.9 | ret25_sni=94.99.9
+   wer: Verein zur Information, Beratung und gegenseitigen Hilfe von Nierenkranken und ihren Angehörigen.
+   cands: 94.99.9 88.99.9 94.99.3 88.10.3 88.10.4 94.99.2 84.30.0 98.20.0 94.11.0 94.91.0
+https://firma-0576.example                 gold 10.13.9 Fleischverarbeitung a. n. g. #5
+   ours 10.11.9 Schlachten von Tieren a. n. g. | lr1_Q_k1p=10.11.9 | ret25_sni=10.11.9
+   wer: Schlachthof und Hofladen, der Tiere schlachtet, verarbeitet und Fleisch- sowie Wurstwaren verkauft.
+   cands: 10.11.9 10.11.1 10.11.2 47.22.0 10.13.9 10.12.0 10.13.1 46.32.1 01.62.0 10.13.2
+https://firma-0472.example/                                 gold 85.59.2 Berufliche Erwachsenenbildung #8
+   ours 85.59.9 Erbringung von allen anderen Unterrich | lr1_Q_k1p=85.59.9 | ret25_sni=85.59.2
+   wer: Verein, der sich der Bildung und dem lebenslangen Lernen verschrieben hat und Medienproduktion, Workshops, Teambuilding und Coaching anbietet.
+   cands: 85.59.9 59.11.2 85.52.0 85.40.9 84.12.9 59.13.0 59.12.0 85.59.2 84.12.2 85.59.1
+https://firma-0620.example                         gold 47.11.1 Einzelhandel mit Nahrungs- und Genussm #7
+   ours 47.27.0 Einzelhandel mit sonstigen Nahrungs- u | lr1_Q_k1p=47.23.0 | ret25_sni=47.27.0
+   wer: Lebensmittel-Supermarkt mit Fokus auf Fischdelikatessen, Kaviar und osteuropäische Spezialitäten.
+   cands: 47.21.0 47.23.0 47.27.0 47.24.0 47.22.0 46.38.9 47.11.1 10.20.0 10.89.0 46.32.2
+https://firma-0567.example            gold 68.20.2 Vermietung, Verpachtung von eigenen od #7
+   ours 47.78.9 Einzelhandel mit sonstigen Neuwaren a. | lr1_Q_k1p=47.78.9 | ret25_sni=47.78.9
+   wer: Einkaufszentrum mit verschiedenen Geschäften, Parkplätzen und Events
+   cands: 47.74.2 93.29.9 47.78.9 47.75.0 47.55.9 93.29.1 68.20.2 47.76.1 52.21.1 47.82.0
+https://firma-0048.example                       gold 55.10.2 Hotels garnis #1
+   ours 55.10.1 Hotels (ohne Hotels garnis) | lr1_Q_k1p=55.10.1 | ret25_sni=55.10.1
+   wer: Hotel mit digitalem Self-Check-in und einem Feinkost-Stübchen für Snacks und Getränke, das auch Events und Feiern ausrichtet.
+   cands: 55.10.2 55.10.4 55.10.1 55.10.3 55.20.3 55.20.2 56.11.2 93.29.9 55.30.1 47.76.1
+https://firma-0376.example                             gold 63.91.0 Web-Suchportale #-
+   ours 43.34.1 Malerei- und Lackiergewerbe | lr1_Q_k1p=43.34.1 | ret25_sni=43.34.1
+   wer: Website, die lokale Malerbetriebe und Raumgestalter vermittelt.
+   cands: 43.34.1 46.83.5 16.27.0 74.13.0 20.30.0 47.52.0 95.31.1 47.53.0 43.33.0 93.29.9
+https://firma-0507.example                               gold 01.21.0 Anbau von Wein- und Tafeltrauben #2
+   ours 11.02.0 Herstellung von Traubenwein | lr1_Q_k1p=11.02.0 | ret25_sni=01.21.0
+   wer: Weingut, das Wein herstellt und verkauft
+   cands: 11.02.0 01.21.0 84.13.0 11.04.0 11.03.0 01.50.0 46.17.1 64.19.5 28.30.0 47.21.0
+https://firma-0491.example                 gold 47.51.0 Einzelhandel mit Textilien #3
+   ours 47.12.2 Einzelhandel mit Waren verschiedener A | lr1_Q_k1p=47.12.2 | ret25_sni=47.51.0
+   wer: Handelsunternehmen, das Textilien, Wohnaccessoires und Haushaltswaren an Privatkunden verkauft.
+   cands: 47.78.9 46.49.5 47.51.0 46.16.3 47.12.2 46.18.7 46.15.2 46.11.0 46.15.6 46.16.1
+https://firma-0324.example                       gold 93.19.0 Erbringung von Dienstleistungen des Sp #7
+   ours 93.12.0 Sportvereine | lr1_Q_k1p=93.12.0 | ret25_sni=93.12.0
+   wer: Kreissportbund, der Mitgliedsvereine und den Sport im Landkreis unterstützt und fördert.
+   cands: 93.12.0 84.12.3 85.51.0 88.99.1 88.91.1 94.99.4 93.19.0 94.99.9 94.99.2 93.11.0
+https://firma-0195.example                         gold 55.20.2 Ferienzimmer, Ferienwohnungen, Ferienh #3
+   ours 55.10.4 Pensionen | lr1_Q_k1p=55.10.4 | ret25_sni=55.10.4
+   wer: Pension, die naturverbundenen Urlaub mit Ruhe und Entspannung anbietet.
+   cands: 55.10.4 91.42.0 55.20.2 55.20.1 01.48.9 55.10.2 81.30.1 96.99.3 55.90.0 91.41.0
+https://firma-0439.example/             gold 88.99.3 Sonstige soziale Beratungsdienste #10
+   ours 94.99.9 Alle anderen Interessenvertretungen un | lr1_Q_k1p=94.99.9 | ret25_sni=94.99.9
+   wer: Verein zur Unterstützung von Menschen mit Rheuma, bietet Information, Beratung und Aktivitäten.
+   cands: 94.99.9 86.10.3 84.30.0 88.10.3 88.10.4 88.10.1 88.10.2 86.99.0 88.99.9 88.99.3
+https://firma-0291.example                gold 47.51.0 Einzelhandel mit Textilien #1
+   ours 13.92.0 Herstellung von Heimtextilien und konf | lr1_Q_k1p=47.51.0 | ret25_sni=47.51.0
+   wer: firma-0291, das Gardinen, Dekostoffe, Bekleidungsstoffe, Kurzwaren und Wolle verkauft und Maßanfertigungen sowie Reinigungsdienste anbietet.
+   cands: 47.51.0 14.21.2 13.92.0 46.41.0 96.10.2 14.10.1 14.10.2 14.21.1 14.24.0 14.10.5
+https://firma-0022.example                     gold 01.13.1 Anbau von Gemüse und Melonen #2
+   ours 47.21.0 Einzelhandel mit Obst, Gemüse und Kart | lr1_Q_k1p=47.21.0 | ret25_sni=01.13.1
+   wer: Hofladen mit Restaurants und Erlebnissen, verkauft Produkte aus eigenem Anbau und bietet Gastronomie und Freizeitaktivitäten an.
+   cands: 47.21.0 01.13.1 01.25.9 46.31.0 01.25.1 47.76.1 47.27.0 01.24.0 93.29.9 56.11.1
+https://firma-0216.example                         gold 88.99.9 Sonstiges Sozialwesen a. n. g. (ohne J #4
+   ours 85.59.9 Erbringung von allen anderen Unterrich | lr1_Q_k1p=85.59.9 | ret25_sni=85.59.9
+   wer: Verein, der Entwicklungshilfe durch Bildungsförderung in Tansania leistet und Patenschaften für Schulkinder vermittelt, bietet auch Computerkurse für 
+   cands: 85.59.9 85.20.0 88.99.1 88.99.9 85.59.2 88.91.1 85.59.1 94.99.9 85.51.0 85.33.2
+https://firma-0033.example             gold 86.95.1 Erbringung von physiotherapeutischen D #2
+   ours 86.95.2 Erbringung von ergotherapeutischen Die | lr1_Q_k1p=86.95.1 | ret25_sni=86.95.1
+   wer: Therapiezentrum, das Physiotherapie und Ergotherapie für Erwachsene, Jugendliche und Kinder anbietet.
+   cands: 86.95.2 86.95.1 86.10.3 86.96.0 86.99.0 86.93.0 88.10.4 86.22.0 47.74.2 87.10.3
+https://firma-0611.example              gold 66.22.1 Tätigkeiten von Versicherungsmaklerinn #2
+   ours 66.22.2 Tätigkeiten von Versicherungsvertreter | lr1_Q_k1p=66.22.1 | ret25_sni=66.22.1
+   wer: Versicherungsmakler, der verschiedene Versicherungen für Privat- und Geschäftskunden, mit Spezialisierung auf Pferdeversicherungen, vermittelt.
+   cands: 65.12.2 66.22.1 66.22.2 65.12.1 65.11.0 01.62.0 46.11.0 66.21.0 75.00.9 46.14.4
+https://firma-0035.example                      gold 55.20.2 Ferienzimmer, Ferienwohnungen, Ferienh #2
+   ours 55.10.2 Hotels garnis | lr1_Q_k1p=55.10.1 | ret25_sni=55.20.2
+   wer: Gästehaus mit Ferienwohnungen und Zimmern, das Weinproben und Ausflüge anbietet.
+   cands: 55.10.4 55.20.2 55.10.3 55.10.2 55.20.3 55.10.1 55.20.1 11.02.0 55.90.0 01.21.0
+https://www.firma-0471.example/               gold 93.19.0 Erbringung von Dienstleistungen des Sp #1
+   ours 94.11.0 Wirtschafts- und Arbeitgeberverbände | lr1_Q_k1p=94.11.0 | ret25_sni=93.12.0
+   wer: Fachverband für Bergsport, der die Interessen seiner Mitglieder vertritt und sich um die Organisation von Wettkämpfen und die Talentförderung kümmert.
+   cands: 93.19.0 94.11.0 93.12.0 32.30.0 46.49.4 93.11.0 47.63.2 94.12.0 84.25.0 94.20.0
+https://www.firma-0410.example/                          gold 94.99.1 Organisationen der Bildung, Wissenscha #-
+   ours 94.12.0 Berufsorganisationen | lr1_Q_k1p=94.12.0 | ret25_sni=94.12.0
+   wer: Verein zur Förderung der Telemedizin in Deutschland
+   cands: 86.99.0 26.60.0 94.12.0 33.13.0 86.22.0 94.11.0 84.30.0 86.97.0 46.46.2 86.91.1
+https://www.firma-0303.example/                             gold 84.30.0 Sozialversicherung #1
+   ours 65.12.1 Krankenversicherungen | lr1_Q_k1p=84.30.0 | ret25_sni=84.30.0
+   wer: Krankenversicherung, die Zusatzleistungen und Bonusprogramme anbietet.
+   cands: 84.30.0 65.12.1 94.11.0 64.19.3 65.30.0 70.20.0 46.64.5 94.12.0 64.19.6 86.99.0
+https://www.firma-0211.example/                               gold 94.12.0 Berufsorganisationen #-
+   ours 94.99.1 Organisationen der Bildung, Wissenscha | lr1_Q_k1p=94.99.1 | ret25_sni=71.12.5
+   wer: Berufsverband, der sich für die Interessen der Hydrographie einsetzt und als Sprachrohr dient.
+   cands: 71.12.5 03.30.0 52.22.9 42.91.0 74.99.9 52.22.1 38.33.0 30.11.0 72.10.2 94.99.1
+https://www.firma-0403.example/                           gold 85.59.2 Berufliche Erwachsenenbildung #-
+   ours 94.12.0 Berufsorganisationen | lr1_Q_k1p=94.99.1 | ret25_sni=94.99.1
+   wer: Vereinigung von Pathologen zur Fort- und Weiterbildung, die Mitgliedsbeiträge, Veranstaltungs- und Leihgebühren erhebt.
+   cands: 94.99.1 94.12.0 86.91.2 86.22.0 75.00.9 94.99.9 69.10.2 94.11.0 86.99.0 93.12.0
+https://www.firma-0392.example               gold 94.99.2 Organisationen der Kultur #2
+   ours 94.11.0 Wirtschafts- und Arbeitgeberverbände | lr1_Q_k1p=94.11.0 | ret25_sni=94.11.0
+   wer: Dachverband von Amateurmusikverbänden, der deren Interessen vertritt und die Jugendarbeit im Bereich Musik fördert.
+   cands: 94.11.0 94.99.2 90.20.3 93.12.0 94.99.9 94.12.0 32.20.0 94.99.4 94.99.1 94.99.3
+https://www.firma-0363.example/                     gold 94.99.9 Alle anderen Interessenvertretungen un #9
+   ours 84.24.0 Öffentliche Sicherheit und Ordnung | lr1_Q_k1p=94.99.9 | ret25_sni=84.24.0
+   wer: Verein zur Förderung der Verkehrssicherheit und zur Vermeidung von Verkehrsunfällen für alle Altersgruppen.
+   cands: 85.53.1 84.25.0 52.21.2 84.24.0 65.12.2 52.21.3 85.59.9 84.12.9 94.99.9 52.21.9
+https://www.firma-0347.example/                            gold 94.99.9 Alle anderen Interessenvertretungen un #4
+   ours 94.11.0 Wirtschafts- und Arbeitgeberverbände | lr1_Q_k1p=94.11.0 | ret25_sni=94.11.0
+   wer: Verband der Kreise und Landschaftsverbände in NRW, vertritt deren Interessen
+   cands: 94.11.0 84.30.0 84.11.0 94.99.9 64.19.2 64.19.3 84.12.5 94.99.3 84.12.9 94.92.0
+https://www.firma-0467.example/                 gold 86.92.0 Rettungs- und Krankentransportdienste #-
+   ours 88.99.9 Sonstiges Sozialwesen a. n. g. (ohne J | lr1_Q_k1p=88.99.9 | ret25_sni=88.99.9
+   wer: Organisation, die vielfältige soziale Dienstleistungen für Menschen in Not anbietet, darunter Notfallhilfe, Pflege, Kinder- und Jugendarbeit, Flüchtli
+   cands: 88.99.9 94.99.9 88.10.2 88.10.3 88.10.1 88.99.3 87.99.1 88.10.4 84.25.0 88.99.1
+https://www.firma-0478.example/                    gold 94.99.9 Alle anderen Interessenvertretungen un #9
+   ours 94.20.0 Arbeitnehmervereinigungen | lr1_Q_k1p=94.20.0 | ret25_sni=94.20.0
+   wer: Seniorenverband, vertritt die Interessen von ehemaligen Beschäftigten im öffentlichen Dienst und deren Hinterbliebenen.
+   cands: 94.20.0 88.10.3 84.30.0 94.11.0 88.10.1 94.12.0 87.30.1 94.99.3 94.99.9 84.12.9
+https://www.firma-0159.example/                        gold 79.90.9 Erbringung sonstiger reisebezogener Di #-
+   ours 46.34.0 Großhandel mit Getränken | lr1_Q_k1p=84.13.0 | ret25_sni=01.21.0
+   wer: Tourismusorganisation, die für die Weinregion Rheinhessen wirbt und Erlebnisse rund um Wein, Radfahren und Wandern anbietet.
+   cands: 01.21.0 11.02.0 11.04.0 46.17.1 84.13.0 01.25.9 11.03.0 01.12.0 46.34.0 47.21.0
+https://www.firma-0268.example/                          gold 82.40.1 Erbringung von Reservierungsdienstleis #4
+   ours 94.99.2 Organisationen der Kultur | lr1_Q_k1p=94.99.2 | ret25_sni=82.40.1
+   wer: Verein, der kulturelle Veranstaltungen vermittelt und fördert.
+   cands: 94.99.2 59.14.0 90.39.9 82.40.1 90.31.1 94.12.0 90.20.1 90.31.3 90.20.6 90.20.2
+errors 48

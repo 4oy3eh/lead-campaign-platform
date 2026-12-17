@@ -1,0 +1,4 @@
+{"name": "lr2_S_ang", "model": "gemini-2.5-flash-lite", "template": "rounds/lr2/S/s_ang.txt",
+ "max_secondary": 3, "schema": "default", "top_k": 10, "candidates": "r_snip10",
+ "thinking_budget": 0, "author": "lr2-S",
+ "notes": "q_k1 + a free-text list weitere_angebote after the primary, each secondary names its offer; floor mittel, only secondaries whose offer is in the list, one code per offer. Run: rounds/lr2/S/run_s.py SPEC DATASET dev --agent lr2-S --offers --sec-floor mittel --require-offer"}

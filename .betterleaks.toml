@@ -1,0 +1,52 @@
+# Betterleaks secret-scan config: the default rules plus allowlists for known
+# fakes. Every allowlist names the rule it silences and why the match is not a
+# secret. Paths are matched with [/\\] so the same config works on Windows.
+# A real secret is never allowlisted here: rotate it and rewrite the history.
+
+[extend]
+useDefault = true
+
+# Translation files: UI labels of password fields ("Passwort", "IMAP-Passwort").
+[[allowlists]]
+description = "i18n labels of password fields, not passwords"
+targetRules = ["generic-password"]
+condition = "AND"
+paths = ['''^translations[/\\](?:de|en)\.json$''']
+regexes = ['''^(?:Passwort|Password|IMAP-Passwort \(Antworten\)|IMAP password \(replies\))$''']
+
+# Config template: a placeholder the user replaces with their own app password.
+[[allowlists]]
+description = "placeholder value in the config template"
+targetRules = ["generic-password"]
+condition = "AND"
+paths = ['''^config_template\.json$''']
+regexes = ['''^your-app-password$''']
+
+# Test fixtures: made-up SMTP/IMAP passwords. Only these exact values are
+# allowed, and only under test/, so a real password in a test still fails.
+[[allowlists]]
+description = "fake SMTP/IMAP passwords in test fixtures"
+targetRules = ["generic-password"]
+condition = "AND"
+paths = ['''^test[/\\]''']
+regexes = ['''^(?:secret|relay-pw|relay-password|own-pw|app-pw)$''']
+
+# PG-backed tests: local defaults (empty password) that config.json overrides;
+# the rule picks "localhost" from the tuple as the password value.
+[[allowlists]]
+description = "local PostgreSQL defaults in DB-backed tests"
+targetRules = ["generic-password"]
+condition = "AND"
+regexTarget = "line"
+paths = ['''^test[/\\]''']
+regexes = ['''^\s*host, port, user, password = "localhost", 5432, "postgres", ""\s*$''']
+
+# Generated translation-key constants: `smtp_password = "settings.smtp_password"`
+# names the label's key, the value is the dotted key itself, never a password.
+[[allowlists]]
+description = "translation-key constants generated from en.json"
+targetRules = ["generic-password"]
+condition = "AND"
+regexTarget = "line"
+paths = ['''^shared[/\\]i18n_keys\.py$''']
+regexes = ['''^\s+[a-z_]+ = "[a-z_]+\.[a-z_]+"\s*$''']

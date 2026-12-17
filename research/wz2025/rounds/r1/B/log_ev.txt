@@ -1,0 +1,2 @@
+r1_B_lite_evfirst multi/dev: answered 107, failed 0, $0.071; lab total $13.25 of $60.00
+r1_B_lite_evfirst golden/dev: answered 203, failed 0, $0.137; lab total $13.39 of $60.00

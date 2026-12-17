@@ -1,0 +1,114 @@
+# Lead Campaign Platform - Git Ignore
+
+# Secrets & environment
+.env
+*.env
+!.env.example
+config.json
+retired_ai_categories.json
+profiles/
+profiles_old/
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+.venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Data files (не коммитим БД и большие файлы данных)
+data/output/
+data/plz_lists/*.csv
+data/plz_lists/*.xlsx
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated PDFs
+*.pdf
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# PyQt generated files
+*.ui.py
+
+# Build artifacts
+*.spec
+*.rar
+
+# One-off scraper outputs
+scrape_*.csv
+
+# Local working files, never committed.
+backups/
+cache/
+wz_batch_results/
+# WZ prompt/retrieval lab: local experiment data, results, agents' work
+wz_lab/
+profiles_backup/
+companies_*.csv
+testsmtp
+schet.html
+*.eml
+
+# Hand-made config backups and copies (RU "копия")
+*.bak
+*копия*
+
+# Copies of damaged settings files; they hold the same secrets
+*.corrupt-*
+
+# Windows: a stray file left when a script redirects to "nul" from a POSIX shell
+/nul
+
+# Eval harness run artifacts: regenerable from the cache with the recorded seed
+# (eval/golden/ IS committed — the labels are the asset).
+eval/reports/
+
+# Local runtime data (never committed)
+profiles_backup/
+attachments/
+
+# Mutation testing (mutmut) working copy
+mutants/

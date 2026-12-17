@@ -1,0 +1,45 @@
+amends "hk:/Config.pkl"
+import "hk:/Builtins.pkl"
+
+// Git hooks. Install once per clone with `hk install --mise`, so the hooks
+// run the tools pinned in mise.toml.
+
+local linters = new Mapping<String, Step> {
+    // Same rules as `mise run lint` (pyproject.toml), on the files in the commit.
+    ["ruff"] = Builtins.ruff
+    // Default rules plus the documented allowlists in .betterleaks.toml.
+    ["betterleaks"] = (Builtins.betterleaks) {
+        env {
+            ["BETTERLEAKS_CONFIG"] = ".betterleaks.toml"
+        }
+        // Split long file lists across jobs: Windows caps a command line at 32k chars.
+        batch = true
+    }
+    // Same contracts as `mise run imports` (pyproject.toml). They hold for the
+    // whole import graph, so the step checks all of it whenever a Python file
+    // is in the commit; that takes about a second.
+    ["import-linter"] {
+        glob = List("**/*.py")
+        check = "mise run imports"
+    }
+}
+
+hooks {
+    ["pre-commit"] {
+        steps = linters
+    }
+    // `hk check --all` scans every tracked and untracked-but-not-ignored file;
+    // `mise run secrets` uses it for the betterleaks step.
+    ["check"] {
+        steps = linters
+    }
+    ["pre-push"] {
+        steps {
+            // The whole suite, timing tests included, without coverage: the
+            // coverage and diff-cover gate runs in `mise run check` and in CI.
+            ["pytest"] {
+                check = "mise run test-fast"
+            }
+        }
+    }
+}

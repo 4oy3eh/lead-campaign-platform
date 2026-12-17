@@ -1,0 +1,962 @@
+[
+ {
+  "key": "https://www.firma-0118.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0186.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0592.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0595.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0383.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0099.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0082.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0397.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0205.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0029.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0193.example/referenzen/projekte_li.php",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0272.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0198.example/",
+  "language": "pl"
+ },
+ {
+  "key": "http://firma-0115.example/",
+  "language": "pl"
+ },
+ {
+  "key": "http://www.firma-0473.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0079.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0296.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0479.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0241.example",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0516.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0578.example/",
+  "language": "nl"
+ },
+ {
+  "key": "http://www.firma-0538.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0458.example/",
+  "language": "de"
+ },
+ {
+  "key": "www.firma-0224.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0551.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0037.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0173.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0281.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0238.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0502.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0246.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0084.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0387.example",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0085.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0599.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0536.example/",
+  "language": "fr"
+ },
+ {
+  "key": "http://www.firma-0425.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0203.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0052.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0619.example/",
+  "language": "ru"
+ },
+ {
+  "key": "https://www.firma-0390.example/global-network/",
+  "language": "en"
+ },
+ {
+  "key": "https://www.firma-0477.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0132.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0490.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0615.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0572.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0388.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0469.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0402.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0591.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0474.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0016.example/startseite.html",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0253.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0012.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0196.example",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0552.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0475.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0526.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0251.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0412.example/",
+  "language": "cs"
+ },
+ {
+  "key": "http://firma-0015.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0051.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0289.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0451.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0503.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0165.example/hydra/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0284.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0556.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0285.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0232.example/",
+  "language": "nl"
+ },
+ {
+  "key": "http://www.firma-0584.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0317.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0438.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0506.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0135.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0602.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0411.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0565.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0482.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0621.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0499.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0470.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0596.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0414.example",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0021.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0589.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0185.example",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0557.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0466.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0415.example/",
+  "language": "nl"
+ },
+ {
+  "key": "http://www.firma-0440.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0191.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0179.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0359.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0314.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0404.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0511.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0420.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0534.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0533.example",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0539.example",
+  "language": "it"
+ },
+ {
+  "key": "http://www.firma-0573.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0581.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0247.example/",
+  "language": "cs"
+ },
+ {
+  "key": "http://firma-0047.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0039.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0279.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0528.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0366.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0569.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0050.example",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0004.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0026.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0308.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0352.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0071.example",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0375.example",
+  "language": "en"
+ },
+ {
+  "key": "http://www.firma-0462.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0010.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0313.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0329.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0090.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0568.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0550.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0245.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0293.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0042.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0244.example",
+  "language": "en"
+ },
+ {
+  "key": "https://www.firma-0117.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0009.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0344.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0522.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0032.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0067.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0523.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0496.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0524.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0575.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0535.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0263.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0258.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0309.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0102.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0073.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0231.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0062.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0189.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0488.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0603.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0122.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0058.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0094.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0606.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0633.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0027.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0345.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0495.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0365.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0597.example/filialen/21220-schulstrasse-36a/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0092.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0580.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0351.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0220.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0011.example/familie-bildung/kindereinrichtungen/kita-eimersleben",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0378.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0182.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0103.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0373.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0200.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0221.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0088.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0343.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0271.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0104.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0280.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0254.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0040.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0287.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0593.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0370.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0005.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0188.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0153.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0065.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0233.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0235.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0144.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0416.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0457.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0563.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://firma-0447.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0152.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0399.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0134.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0278.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0274.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0493.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0487.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0494.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0381.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0001.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0583.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0275.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0161.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0450.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0527.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0339.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0454.example/kinder-und-jugendliche/kindertagesstaetten/maerchenland-grabow/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0442.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0129.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0541.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0172.example/de/dgbmt",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0166.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0169.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0519.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0038.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0249.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0106.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0225.example/",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0625.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0243.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0445.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0374.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0323.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0282.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0336.example/juh/lv-sat/rv-altmark/unsere-standorte-einrichtungen-im-regionalverband-altmark/detailseite-einrichtung/kita-farbenspiel-1439/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0468.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0364.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0564.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0504.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0577.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0549.example/",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0515.example/",
+  "language": "en"
+ },
+ {
+  "key": "https://firma-0107.example",
+  "language": "de"
+ },
+ {
+  "key": "https://www.firma-0020.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0111.example",
+  "language": "de"
+ },
+ {
+  "key": "http://www.firma-0154.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0078.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0209.example",
+  "language": "de"
+ },
+ {
+  "key": "https://firma-0283.example",
+  "language": "de"
+ }
+]

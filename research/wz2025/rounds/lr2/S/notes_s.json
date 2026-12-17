@@ -1,0 +1,9 @@
+{
+ "85.51": "Als Zweitcode nicht für AGs, Training oder Kurse nur für die eigenen Schüler oder Mitglieder.",
+ "43.32": "Als Zweitcode nicht für Schlosser-, Tischler- oder Montagearbeiten, die ein Metallbau-, Stahlbau-, Zimmerei- oder Bauunternehmen als Teil seines Handwerks ausführt.",
+ "43.91": "Als Zweitcode nicht bei einem Bauunternehmen, das Gebäude errichtet (41.00): die Maurerarbeiten gehören dazu.",
+ "74.12": "Als Zweitcode nicht bei einer Werbeagentur (73.11): Grafik- und Kommunikationsdesign gehört zu ihrer Arbeit.",
+ "69.10": "Nicht für Rechtsberatung, die ein Verband, eine Gewerkschaft oder ein Verein nur seinen Mitgliedern bietet.",
+ "47.74": "Nicht in einer Apotheke: Bandagen, Kompressionsstrümpfe und Hilfsmittel gehören zu ihrem Sortiment (47.73.0).",
+ "31.00.5": "Neu beziehen und Aufpolstern vorhandener Möbel ist Reparatur (95.24.0), keine Herstellung."
+}

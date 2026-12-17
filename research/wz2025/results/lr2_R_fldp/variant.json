@@ -1,0 +1,16 @@
+{
+ "name": "lr2_R_fldp",
+ "model": "gemini-2.5-flash-lite",
+ "template": "rounds/lr1/Q/q_k1.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 10,
+ "detailed": 0,
+ "candidates": "r_snip10",
+ "thinking_budget": 0,
+ "thinking_level": null,
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "Paraphrase of lr2_R_fld: the same routed blocks and fields, reworded and reordered (blocks_v1p.json, fields_v1p.json). Run: rounds/lr2/R/run_r.py SPEC DATASET dev --agent lr2-R --sec-floor mittel --blocks rounds/lr2/R/blocks_v1p.json --fields rounds/lr2/R/fields_v1p.json --prefill lr1_Q_k1m",
+ "author": "lr2-R"
+}

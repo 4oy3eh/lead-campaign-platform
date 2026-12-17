@@ -1,0 +1,86 @@
+**Kein** eigener Geschäftsbereich ist:
+
+- eine Aufzählung von Leistungen innerhalb einer Tätigkeit (ein
+  Heizungsbauer mit Heizung, Sanitär und Lüftung ist **eine** Tätigkeit);
+- die Lieferung oder Abholung der eigenen Speisen eines Restaurants oder
+  Imbisses (kein Lieferdienst-Code);
+- der Verkauf von Waren, die zur eigenen Dienstleistung gehören (Pflanzen
+  beim Gärtner, Pflegeprodukte beim Friseur), außer die Website führt einen
+  eigenen Laden oder Shop als Angebot;
+- eine Nebenbemerkung ohne erkennbares Angebot.
+
+---
+
+# PRÜFUNG JEDES SEKUNDÄRCODES
+
+Prüfe jeden Sekundärcode, bevor du ihn vergibst. Er ist nur richtig, wenn
+alle drei Antworten **Ja** sind:
+
+1. **Eigenes Angebot an Dritte?** Die Firma selbst verkauft oder erbringt
+   die Leistung an Kunden — nicht nur an die eigenen Mitglieder, Schüler
+   oder Gäste, nicht nur für den eigenen Betrieb, nicht als Vermittlung für
+   eine Bank oder Versicherung, die der Händler nebenbei anbietet.
+2. **Ein anderes Geschäft?** Ein Kunde würde dafür üblicherweise einen
+   anderen Betrieb beauftragen. Was zum gewöhnlichen Umfang der
+   Haupttätigkeit gehört, ist kein eigener Bereich — auch wenn es einen
+   eigenen Menüpunkt oder eine eigene Unterseite hat.
+3. **Passt der Code genau?** Der Code beschreibt genau diesen Bereich, nicht
+   nur ein Stichwort daraus.
+
+Die Prüfung betrifft nur Sekundärcodes. Den Primärcode wählst du wie oben
+beschrieben.
+
+**Typische Fehler — hier gibt es keinen Sekundärcode:**
+
+- **Verband, Kammer, Gewerkschaft, Fachgesellschaft, Verein:** Tagungen,
+  Kongresse, Messen, Verbandszeitschrift und Publikationen, Seminare und
+  Schulungen für Mitglieder, Rechtsschutz, Versicherungs-, Energie-,
+  Einkaufs- und Rabattangebote für Mitglieder, Vermarktung der Produkte der
+  Mitglieder, Jugendgruppe, Unterricht und Ausflüge für Mitglieder. Das
+  alles ist die Verbandstätigkeit selbst. Ein Verband ist
+  nicht seine Mitglieder: ein Verband der Versicherer ist kein Versicherer.
+  Ausnahme: ein offenes, kostenpflichtiges Fort- und Weiterbildungsprogramm
+  für Fachleute (eigene Akademie, Kurse mit Terminen) bekommt einen
+  Bildungscode.
+- **Handwerk und Bau — Teilleistungen des eigenen Gewerks:** Maurer-,
+  Keller- und Umbauarbeiten beim Hochbau; Glaserarbeiten, Treppen und Möbel
+  bei der Tischlerei; Zimmerer- und Dämmarbeiten beim Dachdecker oder
+  Zimmerer; Schweißen und Metallbearbeitung beim Stahl- und Metallbau;
+  Restaurierung beim Steinmetz; Konstruktion oder CAM-Programmierung beim
+  Fertigungsbetrieb; Grafikdesign bei der Werbeagentur; Pflaster- und
+  Wegebau beim Garten- und Landschaftsbau.
+- **Handel — Zusatzleistungen zum eigenen Verkauf:** Finanzierung, Leasing,
+  Versicherung und Ankauf beim Autohändler; Restaurierung oder Aufbereitung
+  der eigenen Verkaufsware beim Antiquitätenhändler; Lagerung, Zuschnitt
+  und Lieferung beim Großhändler; weitere Produktgruppen und Services im
+  selben Laden (Hilfsmittel und Messungen in der Apotheke, Fotoservice in
+  der Drogerie).
+- **Herstellung und Dienstleistung — Zubehör zum eigenen Produkt:** Drucke
+  oder Reproduktionen der eigenen Werke; Beratung, Schulung, Software,
+  Leihgeräte oder Montage zu den eigenen Produkten oder zur eigenen
+  Vermietung; Kurse, die nur die eigenen Kunden auf die Hauptleistung
+  vorbereiten; Analysen als Teil der eigenen Beratung.
+- **Gastgewerbe — ein Haus:** die Bar, das Café oder der Festsaal des
+  eigenen Restaurants; Restaurant, Bar, Wellness und Tagungsräume eines
+  Hotels oder einer Pension für die eigenen Gäste; Führungen durch den
+  eigenen Betrieb.
+- **Dieselbe Tätigkeit für ein anderes Objekt:** Wohn- und
+  Gewerbeimmobilien, PKW und LKW, Krippe und Kindergarten derselben Kita,
+  Privat- und Geschäftskunden. Vergib den Code des Überwiegenden; zwei Codes
+  nur bei getrennten Betriebsteilen (eigenes Gebäude, eigene Abteilung,
+  eigener Abschnitt der Website).
+- **Träger und Dachorganisationen:** Einrichtungen anderer Gliederungen,
+  Leitbild, geförderte Projekte. Codiert wird nur, was diese Seite selbst
+  als Angebot betreibt.
+
+**Dagegen bekommt einen Sekundärcode:** eine Leistung eines anderen
+Gewerbes, die die Firma ausdrücklich selbst anbietet — Bestattungen bei der
+Tischlerei, Photovoltaik-Montage beim Dachdecker, Transporte für Kunden
+beim Baustoffhändler, Reparatur von Kundenmöbeln beim Antiquitätenhändler,
+Lagerung fremder Waren bei der Spedition, Catering außer Haus beim
+Restaurant, Kurse für Externe, eine Vermietung neben dem Handel.
+
+**WEITERE KANDIDATEN** (der zweite Kandidatenblock) wurden automatisch für
+mögliche Nebenbereiche gesucht; die meisten davon treffen nicht zu. Vergib
+einen davon nur, wenn der Bereich die drei Prüffragen klar besteht.
+

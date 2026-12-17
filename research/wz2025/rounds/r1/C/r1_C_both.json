@@ -1,0 +1,4 @@
+{"name": "r1_C_both", "model": "gemini-3.1-flash-lite", "template": "rounds/r1/C/r1_C_both.txt",
+ "max_secondary": 3, "schema": "default", "top_k": 13, "candidates": "r_pool10p3v2",
+ "thinking_level": "minimal", "author": "r1-C",
+ "notes": "r1_C_shots (r1_A_pool2 + ten invented examples) plus the per-candidate Abgrenzung notes: runner rounds/r1/C/run_c.py --notes rounds/r1/C/notes.json."}

@@ -1,0 +1,185 @@
+# Lead Campaign Platform - Requirements
+# Core dependencies for template system and Desktop App
+
+altgraph==0.17.5
+annotated-types==0.7.0
+# The OpenAI and Anthropic Claude entries of the AI list
+# (shared/llm/openai_adapter.py, shared/llm/anthropic_adapter.py). anthropic 2.x:
+# its typed spend-cap error (EnforcedSpendLimitReachedError, error_code) arrived
+# in 2.5.0. Both SDKs are Apache-2.0 and run on httpx2 (BSD-3-Clause); the rest
+# are their own dependencies (MIT, BSD-3-Clause, Apache-2.0).
+anthropic==2.18.0
+openai==3.66.0
+httpx2==2.18.1
+httpcore2==2.18.1
+truststore==0.10.5
+jiter==0.19.0
+docstring_parser==0.18.0
+opentelemetry-api==1.46.1
+anyio==4.14.2
+beautifulsoup4==4.14.3
+# Amazon SES v2 sending backend (shared/ses_sender.py), the alternative to
+# SMTP selected by delivery.backend. boto3 is imported lazily inside that
+# module, so a machine where this install has not run yet still starts and
+# sends over SMTP. jmespath and s3transfer are boto3's own hard
+# dependencies, pinned here so an install from this file is reproducible;
+# nothing in this app touches S3.
+boto3==1.43.106
+botocore==1.43.106
+jmespath==1.1.0
+s3transfer==0.19.2
+certifi==2026.10.18
+# >=3.4.9 required by trafilatura; requests 2.32.5 accepts <4 so both agree.
+charset-normalizer>=3.4.9
+colorama==0.4.6
+# Third and last pass of the WAF bypass in shared/http_fetcher.py: impersonates
+# a real Chrome TLS handshake. WAFs that fingerprint the handshake itself
+# (Cloudflare and friends) cannot be passed by changing headers, so without
+# this package those sites are simply unreachable — the fetcher imports it
+# defensively and logs a hint when it is missing. cffi/pycparser are its own.
+curl_cffi==0.16.0
+cffi==2.1.1
+pycparser==3.0
+distro==1.9.0
+dnspython==2.9.2
+email-validator==2.3.0
+google-ai-generativelanguage==0.6.15
+google-api-core==2.29.0
+google-api-python-client==2.188.0
+google-auth==2.47.0
+google-auth-httplib2==0.3.0
+google-genai==1.59.0
+google-generativeai==0.8.6
+googleapis-common-protos==1.72.0
+grpcio==1.76.0
+grpcio-status==1.71.2
+h11==0.16.0
+httpcore==1.0.9
+httplib2==0.32.0
+httpx==0.28.1
+idna==3.20
+numpy>=2.0
+openpyxl==3.1.5
+# OpenStreetMap import and OSM-ID backfill in DB Tools (Overpass API client).
+overpy==0.7
+packaging==25.0
+pefile==2024.8.26
+pillow==13.0.0
+proto-plus==1.27.0
+protobuf==5.29.6
+psycopg2-binary==2.9.11
+# Schema migrations (migrations/versions/, run by database/migrate.py on app
+# start). Revisions are hand-written SQL; SQLAlchemy is only Alembic's engine
+# over psycopg2, the app itself never uses it. Mako renders new revision
+# files, MarkupSafe is Mako's own dependency.
+alembic==1.20.1
+SQLAlchemy==2.1.9
+Mako==1.4.3
+MarkupSafe==3.0.4
+pyasn1==0.6.5
+pyasn1_modules==0.4.2
+pydantic==2.12.5
+pydantic_core==2.41.5
+pyinstaller==6.17.0
+pyinstaller-hooks-contrib==2025.11
+pyparsing==3.3.1
+# The code imports `pymupdf`, a module name that exists only from 1.24.3 on;
+# with an older install the address-zone check in workers/pdf_generator.py
+# would switch itself off without an error.
+pymupdf>=1.24.3
+pypdf==6.21.4
+pyphen==0.17.2
+PyQt6==6.10.1
+PyQt6-Qt6==6.10.1
+PyQt6_sip==13.10.3
+python-dateutil==2.9.0.post0
+pywin32-ctypes==0.2.3
+PyYAML==6.0.3
+reportlab==4.4.7
+playwright>=1.58.0
+playwright-stealth>=2.0.3
+requests==2.33.0
+rsa==4.9.1
+six==1.17.0
+sniffio==1.3.1
+soupsieve==4.0.0
+# Retries of the LLM client (shared/llm/retry.py). google-genai 1.59.0 requires
+# <9.2; renovate.json holds it there until google-genai moves.
+tenacity==9.1.2
+# Public-suffix-aware domain parsing for the discovery module. Always
+# constructed with suffix_list_urls=() so the bundled PSL snapshot is used and
+# the app never fetches the suffix list at runtime.
+tldextract==5.3.2
+tqdm==4.67.1
+# IANA time zones for zoneinfo, which Windows does not ship. The LLM client
+# puts the daily Gemini quota reset at midnight America/Los_Angeles.
+tzdata==2026.6
+
+# --- enrichment/site_extractor: compact site-text extraction ---------------
+# selectolax parses page structure (title/meta/JSON-LD/links); trafilatura
+# extracts the main body text. The rest are trafilatura's own runtime
+# dependencies, pinned here so an install from this file is reproducible.
+# babel is the heavy one (~31 MB) and cannot be dropped — courlan/filters.py
+# imports it at module level.
+selectolax==0.4.11
+trafilatura==2.2.0
+# py3langid records the document's language on CompactSiteDoc. Pure Python,
+# no model download, ~0.5 ms per document. The language is metadata for the
+# classifier and never a junk verdict: measured over 1,803 documents, the 30
+# that read as neither German nor English are almost all real companies,
+# while two of the six hijacked domains serve their spam in fluent German.
+py3langid==0.3.0
+babel==2.18.0
+courlan==1.4.0
+dateparser==1.4.2
+htmldate==1.10.0
+justext==3.0.2
+lxml==6.1.1
+lxml_html_clean==0.4.7
+pytz==2026.3.post1
+tld==0.13.2
+typing-inspection==0.4.2
+typing_extensions==4.15.0
+uritemplate==4.2.0
+urllib3==2.8.0
+websockets==15.0.1
+
+# --- shared/llm/pii.py: the privacy filter ----------------------------------
+# Removes names of people, email addresses and phone numbers from website text
+# before an AI request. presidio-analyzer (MIT) runs the recognizers; spaCy
+# (MIT) with the German model de_core_news_md (MIT, ~60 MB installed) finds
+# the names. presidio-anonymizer is not used: it pins cryptography<51, and the
+# placeholder replacement is our own. Imported lazily, so the app starts
+# without loading them. The rest are their own dependencies: phonenumbers
+# (Apache-2.0), blis, Jinja2 (BSD-3-Clause), wrapt (BSD-2-Clause), shellingham
+# (ISC), regex (Apache-2.0 AND CNRI-Python), click (BSD-3-Clause), all others
+# MIT. click is needed at runtime: presidio-analyzer, spaCy and typer import
+# it. regex is presidio's (and dateparser's) own dependency.
+presidio_analyzer==2.2.366
+spacy==3.8.18
+# spaCy models are not on PyPI: the wheel comes from the spaCy GitHub release,
+# pinned by URL and checked by its sha256 (the #sha256 fragment). Renovate and
+# OSV-Scanner do not track it; a new model version is a manual update here.
+de_core_news_md @ https://github.com/explosion/spacy-models/releases/download/de_core_news_md-3.8.0/de_core_news_md-3.8.0-py3-none-any.whl#sha256=b903f59220f1e76dd672acdaa7fa454d6703fe056c5ccd6457820e70874116d0
+annotated-doc==0.0.7
+blis==1.3.4
+catalogue==2.0.10
+click==8.5.1
+cloudpathlib==0.26.0
+confection==1.3.4
+cymem==2.0.16
+Jinja2==3.1.6
+murmurhash==1.0.16
+phonenumbers==9.0.45
+preshed==3.0.13
+regex==2026.12.8
+shellingham==1.5.4
+smart_open==10.0.3
+spacy-legacy==3.0.12
+spacy-loggers==1.0.5
+srsly==2.5.6
+thinc==8.3.14
+typer==0.29.3
+wasabi==1.1.3
+weasel==1.0.1
+wrapt==2.5.2

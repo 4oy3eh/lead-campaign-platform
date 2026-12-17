@@ -1,0 +1,16 @@
+{
+ "name": "r3_F_shop",
+ "model": "gemini-3.1-flash-lite",
+ "template": "rounds/r3/F/r3_F_shop.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 13,
+ "detailed": 0,
+ "candidates": "r_snippool",
+ "thinking_budget": null,
+ "thinking_level": "minimal",
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "r3_F_notes plus A's bullet on goods sold with the own service softened: consumables of the service are not coded, goods the site explicitly offers for sale on their own (shop, products in the salon) are retail. Runner rounds/r1/C/run_c.py --notes rounds/r3/F/notes_f.json",
+ "author": "r3-F"
+}

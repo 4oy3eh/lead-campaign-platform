@@ -1,0 +1,16 @@
+{
+ "name": "lr1_Q_k2",
+ "model": "gemini-2.5-flash-lite",
+ "template": "rounds/lr1/Q/q_k2.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 10,
+ "detailed": 0,
+ "candidates": "r_snip10",
+ "thinking_budget": 0,
+ "thinking_level": null,
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "lr1_Q_k1 + three edits: Verband topics/member services get no code; own production + own sale = production code; offers for own pupils/members get no code. Run: rounds/lr1/Q/run_q.py SPEC DATASET dev --agent lr1-Q",
+ "author": "lr1-Q"
+}

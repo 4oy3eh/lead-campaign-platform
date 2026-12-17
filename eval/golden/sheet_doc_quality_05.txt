@@ -1,0 +1,87 @@
+# Labelling sheet — task doc_quality v1
+# Fill in the value after each colon. Leave a block unanswered to skip
+# that document. Do not reorder or delete the ### header lines.
+#
+# is_real_business (yes | no | unsure)
+#     Does this text come from the website of a real, operating business or
+#     organisation? Answer no for a parked domain, a hosting placeholder, a
+#     hijacked or spam page, an error page, or a page with no content at all.
+#     Answer unsure only when the text genuinely could be either.
+# has_classifiable_signal (yes | no)
+#     Does the text say what the business actually does, well enough to place
+#     it in an industry taxonomy? A single trade word is enough -
+#     'Tanzschule', 'CNC Drehtechnik' - while a company name and a welcome
+#     greeting are not. This is a separate question from the one above: a real
+#     business can have a document that identifies it without saying what it
+#     sells, and that document is useless to a classifier.
+# correct_status (ok | empty | junk | dead)
+#     The status this document should carry. ok: usable text from a real site.
+#     empty: a real site whose text says nothing usable, or no text at all.
+#     junk: not a real company's page - parked, hijacked, blocked, an error
+#     dump, a cookie wall or an unrendered template. dead: the site could not
+#     be reached at all, so there is no text to read.
+# junk_kind (parked | hijacked | blocked | error_dump | consent_banner | unrendered_template | other)
+#     Which kind of junk. parked: a domain-for-sale or registrar holding page.
+#     hijacked: a real domain now serving unrelated spam, usually gambling or
+#     pharma. blocked: a bot wall or captcha. error_dump: a server error or
+#     stack trace. consent_banner: nothing but a cookie dialog.
+#     unrendered_template: raw template placeholders such as {{title}}. other:
+#     junk that fits none of these.
+# note (free text)
+#     Why this was a hard call. One line, free text.
+
+### 0001 https://www.gartenbau-muster.example/  [language: ?]
+--- document ---
+TITLE: gartenbau-muster.example steht zum Verkauf
+HOME: Diese Domain kann gekauft werden. Jetzt Preisvorschlag senden. Sponsored Links: Gartenbau, Rasen, Zaun
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 
+
+### 0002 https://www.elektro-beispiel.example/  [language: ?]
+--- document ---
+TITLE: Just a moment...
+HOME: Checking if the site connection is secure. Enable JavaScript and cookies to continue. Verify you are human.
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 
+
+### 0003 https://www.metallbau-exempel.example/  [language: ?]
+--- document ---
+TITLE: Fatal error
+HOME: Fatal error: Uncaught Error: Call to undefined function mysql_connect() in /var/www/html/wp-includes/wp-db.php:1570 Stack trace: #0 /var/www/html/wp-includes/load.php(404): wpdb->db_connect() #1 {main} thrown
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 
+
+### 0004 https://www.physio-musterfrau.example/  [language: ?]
+--- document ---
+TITLE: Cookie-Einstellungen
+HOME: Wir verwenden Cookies, um Inhalte zu personalisieren und Zugriffe zu analysieren. Alle akzeptieren | Nur notwendige | Einstellungen
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 
+
+### 0005 https://www.druckerei-beispiel.example/  [language: ?]
+--- document ---
+TITLE: {{ page.title }}
+META: {{ site.description }}
+HOME: {{#each products}} {{name}} – {{price}} {{/each}} {{ footer.text }}
+--- labels ---
+is_real_business: 
+has_classifiable_signal: 
+correct_status: 
+junk_kind: -
+note: 

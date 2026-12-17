@@ -1,0 +1,4 @@
+{"name": "r2_E_n94b_zw", "model": "gemini-2.5-flash-lite", "template": "rounds/r2/E/r2_E_zw.txt",
+ "max_secondary": 3, "schema": "areas_first", "top_k": 10, "candidates": "baseline",
+ "thinking_budget": 0, "author": "r2-E",
+ "notes": "r2_E_n94b + V3's 'im Zweifel einen Code' rule scoped to the primary: for secondaries 'im Zweifel keinen'. Run: rounds/r2/E/run_e.py SPEC DATASET dev --notes rounds/r2/E/n94b.json (raw logged)."}

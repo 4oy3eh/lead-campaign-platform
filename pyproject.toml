@@ -1,0 +1,117 @@
+# Tool configuration only: the app is not packaged, so there is no [project].
+
+[tool.ruff]
+target-version = "py311"
+
+[tool.ruff.lint]
+# Explicit list, so a ruff upgrade never changes the gate silently.
+# E4/E7/E9/F are ruff's classic defaults; the rest catch real bugs or
+# enforce the noqa policy and pass on the current code without exceptions.
+select = [
+    "E4",     # import placement
+    "E7",     # statement errors (bare except, lambda assignment, ...)
+    "E9",     # syntax and IO errors
+    "F",      # pyflakes: undefined names, unused imports and variables
+    "W6",     # invalid escape sequences
+    "PLE",    # pylint errors
+    "PGH",    # blanket `noqa` / `type: ignore` without a rule code
+    "T10",    # leftover debugger calls
+    "YTT",    # broken sys.version checks
+    "ASYNC",  # blocking calls inside async code
+    "A",      # shadowed builtins
+    "INT",    # gettext misuse
+    "TID",    # banned and relative imports
+]
+
+[tool.pytest.ini_options]
+# A test that returns a value instead of asserting passes whatever it
+# returns, and a class pytest cannot collect is silently not run: both are
+# errors. Third-party warnings stay visible in the summary.
+filterwarnings = [
+    "error::pytest.PytestReturnNotNoneWarning",
+    "error::pytest.PytestCollectionWarning",
+]
+# A misspelt marker would silently move a test out of its run.
+addopts = "--strict-markers"
+markers = [
+    "timing: a wall-clock budget; runs in `mise run timing`, without coverage",
+]
+
+# Line coverage of `mise run test` (coverage.xml), read by `mise run diff-cover`.
+# Only the app is measured: the layer packages, config_manager and main, not
+# the tests or the tooling folders.
+[tool.coverage.run]
+source_pkgs = ["ui", "controllers", "workers", "enrichment", "discovery", "validators", "database", "shared", "config_manager", "main"]
+relative_files = true
+
+# Type checking, run by `mise run types` (part of `mise run check`). The
+# include list only grows: a package joins once it has no diagnostics, and
+# from then on it stays clean. No baseline, no rule downgraded, no
+# suppression without a rule code and a reason.
+[tool.ty.environment]
+python-version = "3.11"
+
+[tool.ty.src]
+include = ["controllers", "database", "discovery", "shared", "validators", "workers"]
+
+# Package layers, checked by `mise run imports` (part of `mise run check`).
+# A higher layer may import a lower one, never the reverse. The contracts are
+# never loosened: no ignore_imports, no baseline; a violation is fixed by
+# moving code to the layer it belongs to.
+[tool.importlinter]
+root_packages = ["ui", "controllers", "workers", "enrichment", "discovery", "validators", "database", "shared"]
+# config_manager, main and the tooling folders are not root packages; this
+# puts them into the graph so the forbidden contracts can name them.
+include_external_packages = true
+
+[[tool.importlinter.contracts]]
+name = "App layers"
+type = "layers"
+# enrichment and discovery share a layer and are independent of each other.
+layers = ["ui", "controllers", "workers", "enrichment | discovery", "validators", "database", "shared"]
+
+[[tool.importlinter.contracts]]
+# The path helpers live in shared/paths.py; config_manager imports shared.
+name = "The bottom layers do not read the app config"
+type = "forbidden"
+source_modules = ["database", "shared"]
+forbidden_modules = ["config_manager"]
+
+[[tool.importlinter.contracts]]
+name = "The app does not import its tooling"
+type = "forbidden"
+source_modules = ["ui", "controllers", "workers", "enrichment", "discovery", "validators", "database", "shared"]
+forbidden_modules = ["main", "eval", "research", "scripts", "test"]
+
+# Mutation testing (mutmut 3.10.0), a one-off run reported in
+# docs/mutation_2026-12.md, not a gate: mutmut is installed by hand
+# (`pip install mutmut==3.10.0`), not pinned in requirements-dev.txt.
+# Run it with QT_QPA_PLATFORM=offscreen and the compose PostgreSQL up.
+[tool.mutmut]
+source_paths = [
+    "controllers/ses_account_guard.py",
+    "shared/ses_sender.py",
+    "shared/smtp_sender.py",
+    "database/filter_engine.py",
+    "workers/worker_base.py",
+    "workers/email_worker.py",
+]
+# Everything the tests import or read, copied unmutated into mutants/.
+also_copy = [
+    "ui", "controllers", "workers", "enrichment", "discovery", "validators", "database", "shared",
+    "config_manager.py", "main.py", "diagnose_smtp.py", "alembic.ini", "config_template.json",
+    "translations", "prompts", "templates", "migrations", "config", "assets", "data",
+    "eval", "research", "scripts", "test",
+]
+# test_translation_calls_take_key_constants scans the source for tr("...")
+# calls; in the mutated copy the generated mutant functions trip it, so it
+# is deselected here (it checks the source text, not behaviour).
+pytest_add_cli_args = [
+    "-m", "not timing", "-p", "no:cacheprovider",
+    "--deselect", "test/test_translations.py::test_translation_calls_take_key_constants",
+]
+pytest_add_cli_args_test_selection = ["test/"]
+# Windows has no fork: every mutant runs in a spawned worker that needs about
+# 15 s to import and collect, so with the default timeout nearly every
+# mutant reads as a timeout.
+timeout_constant = 40

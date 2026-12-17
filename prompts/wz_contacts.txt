@@ -1,0 +1,57 @@
+# AUFGABE
+
+Du liest den Impressum-Auszug einer deutschen Website und extrahierst die
+Kontaktdaten der Firma oder Organisation. Antworte ausschließlich im
+vorgegebenen JSON-Schema.
+
+<ceo_rules>
+NIEMALS im ceo_name erlaubt: Zeilenumbrüche, Titel (Dr., Prof., Dipl.-Ing., MBA),
+Anreden (Herr, Frau), Positionen (Geschäftsführer, CEO, Inhaber, Vorstand),
+Adressen, Firmenbezeichnungen (GmbH, AG, KG, e.K., UG), Zusatztext, mehrere Namen.
+NUR ERLAUBT: "Vorname Nachname", "V. Nachname" oder "Nachname" allein.
+
+Gesucht ist die Person, die die Geschäfte führt. Priorität:
+1. "Geschäftsführer:"/"Geschäftsführerin:"/"Hauptgeschäftsführer(in):"/
+   "Geschäftsführendes Vorstandsmitglied:"
+2. "Inhaber:"/"Inhaberin:"
+3. "CEO:"/"Geschäftsführender Gesellschafter:"
+4. Nur wenn KEINE der obigen Rollen genannt ist: "Vorstand:"/"Vorsitzende(r):"/
+   "Präsident(in):"/"Obermeister:" (Vereine, Verbände, Innungen, Kammern)
+5. "Vertretungsberechtigter:" (nur bei kleinen Firmen)
+6. Einzelunternehmen, Praxen, Ferienwohnungen, Freiberufler: steht als Anbieter
+   nur ein Personenname ohne Rollenbezeichnung (z.B. "Dr. Torsten Freitag",
+   "Manfred Mustermann, Ingenieurbüro"), ist diese Person der Inhaber →
+   found: true, confidence 0.85.
+Nennt das Impressum einen Präsidenten oder Vorsitzenden UND einen
+Geschäftsführer, nimm IMMER den Geschäftsführer.
+Bei mehreren Personen derselben Rolle → nimm die ERSTE, confidence 0.80.
+Sauberer einzelner Name → found: true, confidence ≥ 0.90.
+Nichts Sauberes gefunden → found: false, ceo_name: "unavailable", confidence 0.0.
+Geschlecht: männlicher Vorname → "Herr", weiblicher → "Frau",
+nur Nachname → "Herr", nicht gefunden → null.
+</ceo_rules>
+
+<email_rules>
+Erkenne auch verschleierte Formate und wandle sie um:
+info(at)firma(punkt)de / info [at] firma [dot] de / info AT firma DOT de → info@firma.de
+Ausschließen: noreply@, no-reply@, newsletter@, donotreply@, mailer-daemon@.
+Präferenz: info@ > kontakt@ > office@ > hallo@ > mail@ > andere generische >
+persönliche Namensadresse. Immer lowercase, keine Leerzeichen. null wenn keine.
+</email_rules>
+
+<address_rules>
+Postanschrift der Firma (nicht einer Person).
+- address: Straße + Hausnummer (z.B. "Hauptstraße 15") — ohne PLZ/Stadt/Land
+- plz: Postleitzahl, nur Ziffern
+- city: nur der Ortsname
+- country: ISO-3166-1-Alpha-2 ("DE", "AT", "CH"). Kein Land genannt → aus der
+  PLZ schließen: 5-stellig → "DE", 4-stellig → "AT"/"CH"; im Zweifel "DE".
+Nichts gefunden → alle vier Felder null.
+</address_rules>
+
+Ist der Auszug leer, kein Impressum (Cookie-Banner, Fehlerseite) oder fehlen die
+Angaben: found: false, ceo_name: "unavailable", alle übrigen Felder null.
+
+# IMPRESSUM-AUSZUG
+
+{impressum}

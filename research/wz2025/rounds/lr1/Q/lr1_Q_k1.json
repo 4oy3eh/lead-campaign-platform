@@ -1,0 +1,4 @@
+{"name": "lr1_Q_k1", "model": "gemini-2.5-flash-lite", "template": "rounds/lr1/Q/q_k1.txt",
+ "max_secondary": 3, "schema": "default", "top_k": 10, "candidates": "r_snip10",
+ "thinking_budget": 0, "author": "lr1-Q",
+ "notes": "Compact German prompt from scratch (wer sentence first, 5 Merksaetze, 8 invented examples, instructions after the document) + quote per secondary. Run: rounds/lr1/Q/run_q.py SPEC DATASET dev --agent lr1-Q"}

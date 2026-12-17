@@ -1,0 +1,2 @@
+r1_B_lite_tb512 multi/dev: answered 107, failed 0, $0.089; lab total $9.79 of $60.00
+r1_B_lite_tb512 golden/dev: answered 203, failed 0, $0.169; lab total $10.31 of $60.00

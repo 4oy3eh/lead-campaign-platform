@@ -1,0 +1,4 @@
+{"name": "r1_B_lite_conf2", "model": "gemini-2.5-flash-lite", "template": "rounds/r1/B/r1_B_conf2.txt",
+ "max_secondary": 3, "schema": "areas_first", "top_k": 10, "candidates": "baseline",
+ "thinking_budget": 0, "author": "r1-B",
+ "notes": "V3 + one closing line defining the secondaries' confidence (hoch = explicit own offer) + post-filter --sec-floor hoch."}

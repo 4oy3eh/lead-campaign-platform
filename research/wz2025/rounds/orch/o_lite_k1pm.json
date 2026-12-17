@@ -1,0 +1,1 @@
+{"name": "o_lite_k1pm", "model": "gemini-2.5-flash-lite", "template": "rounds/lr1/Q/q_k1p.txt", "max_secondary": 3, "schema": "default", "top_k": 10, "candidates": "r_snip10", "thinking_budget": 0, "author": "orchestrator", "notes": "lr1_Q_k1p + --sec-floor mittel (paraphrase replicate of lr1_Q_k1m)"}

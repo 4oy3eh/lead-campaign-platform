@@ -1,0 +1,49 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended",
+    "helpers:pinGitHubActionDigests",
+    "schedule:monthly"
+  ],
+  "timezone": "Europe/Berlin",
+  "enabledManagers": ["pip_requirements", "mise", "github-actions", "docker-compose"],
+  "pip_requirements": {
+    "managerFilePatterns": ["/(^|/)requirements(-dev)?\\.txt$/"]
+  },
+  "minimumReleaseAge": "7 days",
+  "internalChecksFilter": "strict",
+  "packageRules": [
+    {
+      "description": "One pull request per ecosystem per month.",
+      "matchManagers": ["pip_requirements"],
+      "groupName": "Python dependencies"
+    },
+    {
+      "matchManagers": ["mise"],
+      "groupName": "mise tools"
+    },
+    {
+      "description": "The project targets Python 3.11 (pyproject.toml); a new minor is a deliberate change.",
+      "matchManagers": ["mise"],
+      "matchPackageNames": ["python"],
+      "allowedVersions": "/^3\\.11\\./"
+    },
+    {
+      "description": "google-genai 1.59.0 requires tenacity <9.2; lift this when google-genai allows a newer tenacity.",
+      "matchManagers": ["pip_requirements"],
+      "matchPackageNames": ["tenacity"],
+      "allowedVersions": "<9.2"
+    },
+    {
+      "matchManagers": ["github-actions"],
+      "groupName": "GitHub Actions"
+    },
+    {
+      "description": "The test server image in compose.yaml and in CI move together, within the production server's major (17); a new major is a deliberate change.",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["postgres"],
+      "groupName": "PostgreSQL test server",
+      "allowedVersions": "/^17\\./"
+    }
+  ]
+}

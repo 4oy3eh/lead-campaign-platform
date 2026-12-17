@@ -1,0 +1,16 @@
+{
+ "name": "r1_B_lite_snip_conf",
+ "model": "gemini-2.5-flash-lite",
+ "template": "prompts/v3.txt",
+ "max_secondary": 3,
+ "schema": "areas_first",
+ "top_k": 10,
+ "detailed": 0,
+ "candidates": "r_snip10",
+ "thinking_budget": 0,
+ "thinking_level": null,
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "ret25_snip10 (candidates r_snip10) + post-filter --sec-floor hoch.",
+ "author": "r1-B"
+}

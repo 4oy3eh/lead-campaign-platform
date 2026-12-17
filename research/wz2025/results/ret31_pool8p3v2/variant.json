@@ -1,0 +1,16 @@
+{
+ "name": "ret31_pool8p3v2",
+ "model": "gemini-3.1-flash-lite",
+ "template": "prompts/v4.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 11,
+ "detailed": 0,
+ "candidates": "r_pool8p3v2",
+ "thinking_budget": null,
+ "thinking_level": "minimal",
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "ref31_v4 with retrieval candidates r_pool8p3v2 (two pools, run_pools.py).",
+ "author": "retrieval"
+}

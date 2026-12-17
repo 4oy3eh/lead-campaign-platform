@@ -1,0 +1,545 @@
+{"at": "2026-10-11T23:29:39+00:00", "agent": "orchestrator", "variant": "ref31_v4", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.28936, "failures": 0}
+{"at": "2026-10-11T23:30:16+00:00", "agent": "orchestrator", "variant": "ref31_v4", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.27626, "failures": 0}
+{"at": "2026-10-11T23:30:29+00:00", "agent": "orchestrator", "variant": "ref31_v4", "dataset": "multi", "split": "dev", "documents": 51, "usd": 0.06805, "failures": 0}
+{"at": "2026-10-11T23:30:45+00:00", "agent": "orchestrator", "variant": "ref31_v4", "dataset": "multi", "split": "test", "documents": 69, "usd": 0.09468, "failures": 0}
+{"at": "2026-10-11T23:31:32+00:00", "agent": "orchestrator", "variant": "lite25_v3", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.13686, "failures": 0}
+{"at": "2026-10-11T23:32:15+00:00", "agent": "orchestrator", "variant": "lite25_v3", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.12968, "failures": 0}
+{"at": "2026-10-11T23:32:29+00:00", "agent": "orchestrator", "variant": "lite25_v3", "dataset": "multi", "split": "dev", "documents": 51, "usd": 0.03206, "failures": 0}
+{"at": "2026-10-11T23:32:45+00:00", "agent": "orchestrator", "variant": "lite25_v3", "dataset": "multi", "split": "test", "documents": 69, "usd": 0.04461, "failures": 0}
+{"at": "2026-10-11T23:36:03+00:00", "agent": "orchestrator", "variant": "ref31_v4", "dataset": "multi", "split": "dev", "documents": 56, "usd": 0.08375, "failures": 0}
+{"at": "2026-10-11T23:36:18+00:00", "agent": "orchestrator", "variant": "ref31_v4", "dataset": "multi", "split": "test", "documents": 64, "usd": 0.09347, "failures": 0}
+{"at": "2026-10-11T23:36:34+00:00", "agent": "orchestrator", "variant": "lite25_v3", "dataset": "multi", "split": "dev", "documents": 56, "usd": 0.03957, "failures": 0}
+{"at": "2026-10-11T23:36:52+00:00", "agent": "orchestrator", "variant": "lite25_v3", "dataset": "multi", "split": "test", "documents": 64, "usd": 0.04428, "failures": 0}
+{"at": "2026-10-12T04:33:10+00:00", "agent": "retrieval", "variant": "embed multi_docs (multi_queries_001.npz)", "dataset": "multi", "split": "dev", "documents": 240, "usd": 0.03766}
+{"at": "2026-10-12T04:35:14+00:00", "agent": "retrieval", "variant": "gen snippets gemini-3.1-flash-lite", "dataset": "-", "split": "dev", "documents": 3, "usd": 0.00294}
+{"at": "2026-10-12T04:36:01+00:00", "agent": "retrieval", "variant": "extract areas gemini-2.5-flash-lite", "dataset": "multi", "split": "dev", "documents": 4, "usd": 0.00073}
+{"at": "2026-10-12T04:36:14+00:00", "agent": "retrieval", "variant": "extract areas gemini-2.5-flash-lite", "dataset": "multi", "split": "dev", "documents": 4, "usd": 0.00075}
+{"at": "2026-10-12T04:36:28+00:00", "agent": "retrieval", "variant": "extract areas gemini-2.5-flash-lite", "dataset": "multi", "split": "dev", "documents": 6, "usd": 0.00134}
+{"at": "2026-10-12T04:36:33+00:00", "agent": "retrieval", "variant": "extract areas gemini-3.1-flash-lite", "dataset": "multi", "split": "dev", "documents": 6, "usd": 0.00349}
+{"at": "2026-10-12T04:37:54+00:00", "agent": "retrieval", "variant": "extract areas gemini-2.5-flash-lite", "dataset": "multi", "split": "dev", "documents": 234, "usd": 0.04985}
+{"at": "2026-10-12T04:39:58+00:00", "agent": "retrieval", "variant": "extract areas gemini-2.5-flash-lite", "dataset": "golden", "split": "dev", "documents": 397, "usd": 0.08494}
+{"at": "2026-10-12T04:46:16+00:00", "agent": "retrieval", "variant": "gen snippets gemini-3.1-flash-lite", "dataset": "-", "split": "dev", "documents": 980, "usd": 0.99744}
+{"at": "2026-10-12T07:39:05+00:00", "agent": "retrieval", "variant": "embed snippets 983x4 (RETRIEVAL_DOCUMENT)", "dataset": "-", "split": "dev", "documents": 3932, "usd": 0.08726}
+{"at": "2026-10-12T07:40:25+00:00", "agent": "retrieval", "variant": "embed areas title golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1117, "usd": 0.00146}
+{"at": "2026-10-12T07:40:43+00:00", "agent": "retrieval", "variant": "embed areas title multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 691, "usd": 0.00086}
+{"at": "2026-10-12T07:41:25+00:00", "agent": "retrieval", "variant": "embed areas title_kw golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1312, "usd": 0.00551}
+{"at": "2026-10-12T07:41:47+00:00", "agent": "retrieval", "variant": "embed areas title_kw multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 813, "usd": 0.00341}
+{"at": "2026-10-12T07:44:45+00:00", "agent": "retrieval", "variant": "ret31_rr10", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.28403, "failures": 0}
+{"at": "2026-10-12T07:45:17+00:00", "agent": "retrieval", "variant": "ret31_rr10", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.15038, "failures": 0}
+{"at": "2026-10-12T07:46:25+00:00", "agent": "retrieval", "variant": "ret25_rr10", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.13391, "failures": 0}
+{"at": "2026-10-12T07:46:49+00:00", "agent": "retrieval", "variant": "extract areas gemini-2.5-flash-lite v2", "dataset": "multi", "split": "dev", "documents": 4, "usd": 0.00088}
+{"at": "2026-10-12T07:47:03+00:00", "agent": "retrieval", "variant": "ret25_rr10", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.07061, "failures": 0}
+{"at": "2026-10-12T07:48:02+00:00", "agent": "retrieval", "variant": "ret31_snip10", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.28081, "failures": 0}
+{"at": "2026-10-12T07:48:35+00:00", "agent": "retrieval", "variant": "ret31_snip10", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.149, "failures": 0}
+{"at": "2026-10-12T07:48:47+00:00", "agent": "retrieval", "variant": "extract areas gemini-2.5-flash-lite v2", "dataset": "multi", "split": "dev", "documents": 236, "usd": 0.05265}
+{"at": "2026-10-12T07:49:42+00:00", "agent": "retrieval", "variant": "ret25_snip10", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.13149, "failures": 0}
+{"at": "2026-10-12T07:49:46+00:00", "agent": "retrieval", "variant": "embed areas title_kw v2 multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 596, "usd": 0.00301}
+{"at": "2026-10-12T07:50:18+00:00", "agent": "retrieval", "variant": "ret25_snip10", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.06974, "failures": 0}
+{"at": "2026-10-12T07:51:19+00:00", "agent": "retrieval", "variant": "ret31_a2d15", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.34741, "failures": 0}
+{"at": "2026-10-12T07:51:47+00:00", "agent": "retrieval", "variant": "extract areas gemini-2.5-flash-lite v2", "dataset": "golden", "split": "dev", "documents": 397, "usd": 0.0881}
+{"at": "2026-10-12T07:51:54+00:00", "agent": "retrieval", "variant": "ret31_a2d15", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.1821, "failures": 0}
+{"at": "2026-10-12T07:52:27+00:00", "agent": "retrieval", "variant": "embed areas title_kw v2 golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 961, "usd": 0.00465}
+{"at": "2026-10-12T07:53:54+00:00", "agent": "retrieval", "variant": "ret31_rr10v2", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.28325, "failures": 0}
+{"at": "2026-10-12T07:54:08+00:00", "agent": "retrieval", "variant": "extract areas gemini-3.1-flash-lite v2", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.06292}
+{"at": "2026-10-12T07:54:26+00:00", "agent": "retrieval", "variant": "ret31_rr10v2", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.14883, "failures": 0}
+{"at": "2026-10-12T07:55:27+00:00", "agent": "retrieval", "variant": "ret31_pool10p3v2", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.29748, "failures": 0}
+{"at": "2026-10-12T07:56:00+00:00", "agent": "retrieval", "variant": "ret31_pool10p3v2", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.15743, "failures": 0}
+{"at": "2026-10-12T07:56:04+00:00", "agent": "retrieval", "variant": "extract areas gemini-3.1-flash-lite v2", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.11267}
+{"at": "2026-10-12T07:56:44+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:56:45+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:56:45+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:56:46+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:56:47+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:56:48+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:56:49+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 1e-05}
+{"at": "2026-10-12T07:56:50+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:56:51+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:56:52+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:56:52+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:56:53+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:56:54+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:56:55+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:56:56+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:56:57+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:56:58+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:56:59+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:57:00+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T07:57:00+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:57:01+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:57:02+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T07:57:03+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:04+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 1e-05}
+{"at": "2026-10-12T07:57:05+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:57:06+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:57:07+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:08+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:09+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:09+00:00", "agent": "retrieval", "variant": "ret25_rr10v2", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.13356, "failures": 0}
+{"at": "2026-10-12T07:57:10+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:11+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:57:12+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:57:12+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:57:13+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:14+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:57:15+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T07:57:16+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:57:17+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:57:18+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:19+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:57:20+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:57:21+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:22+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T07:57:23+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:57:24+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 5, "usd": 2e-05}
+{"at": "2026-10-12T07:57:25+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:57:26+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:26+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:57:27+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:57:28+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:29+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:30+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:57:31+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 1e-05}
+{"at": "2026-10-12T07:57:32+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:33+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T07:57:34+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:57:34+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:57:35+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:36+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:57:37+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 5, "usd": 2e-05}
+{"at": "2026-10-12T07:57:38+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:57:39+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:40+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:57:41+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:57:42+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:57:42+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:43+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:57:44+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:57:45+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:46+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 1e-05}
+{"at": "2026-10-12T07:57:47+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:48+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:48+00:00", "agent": "retrieval", "variant": "ret25_rr10v2", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.06973, "failures": 0}
+{"at": "2026-10-12T07:57:49+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:57:50+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:57:51+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:51+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:57:52+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:57:53+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:57:54+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:57:55+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:57:56+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T07:57:57+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 1e-05}
+{"at": "2026-10-12T07:57:58+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 2e-05}
+{"at": "2026-10-12T07:57:59+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:58:00+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:00+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:01+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T07:58:02+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:03+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:58:04+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:05+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 1e-05}
+{"at": "2026-10-12T07:58:06+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 1e-05}
+{"at": "2026-10-12T07:58:07+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:08+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 1e-05}
+{"at": "2026-10-12T07:58:08+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T07:58:09+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:10+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:11+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:58:12+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:13+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:15+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:58:15+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:16+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:17+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:18+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:19+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 1e-05}
+{"at": "2026-10-12T07:58:20+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:58:21+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:22+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:23+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:24+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:24+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:25+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:58:26+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:27+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:28+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:29+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:30+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:30+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:58:31+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:58:32+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:33+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:34+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:35+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:36+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T07:58:37+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:38+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T07:58:39+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:39+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:40+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 1e-05}
+{"at": "2026-10-12T07:58:41+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:42+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 1e-05}
+{"at": "2026-10-12T07:58:43+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:58:44+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 1e-05}
+{"at": "2026-10-12T07:58:45+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:46+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:58:47+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:47+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:58:48+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:58:49+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T07:58:50+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:58:51+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T07:58:52+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:53+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:54+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:58:55+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:58:55+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:56+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:57+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:58+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:58:59+00:00", "agent": "retrieval", "variant": "ret25_pool8p3v2", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.13602, "failures": 0}
+{"at": "2026-10-12T07:58:59+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:00+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:01+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:02+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:03+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:59:03+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:04+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:05+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:59:06+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:59:07+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:08+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:09+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:10+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:10+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:11+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T07:59:12+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:59:13+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:14+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:59:15+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:16+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:17+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:18+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:18+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 2e-05}
+{"at": "2026-10-12T07:59:19+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:20+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:21+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:59:22+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:59:23+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:24+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:59:25+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:26+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:26+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:27+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:28+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 1e-05}
+{"at": "2026-10-12T07:59:29+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:30+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:31+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:32+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:32+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:33+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:59:34+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:35+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:36+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:36+00:00", "agent": "retrieval", "variant": "ret25_pool8p3v2", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.0716, "failures": 0}
+{"at": "2026-10-12T07:59:37+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:38+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite golden (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:39+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:59:39+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:40+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:41+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:42+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:43+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T07:59:44+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:59:45+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:46+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 5, "usd": 1e-05}
+{"at": "2026-10-12T07:59:47+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:47+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:48+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:59:49+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:50+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 1e-05}
+{"at": "2026-10-12T07:59:51+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:52+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:53+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T07:59:54+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:54+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T07:59:55+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:59:56+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T07:59:57+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:58+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T07:59:59+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:00+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T08:00:01+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T08:00:01+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:02+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T08:00:03+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:00:04+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T08:00:05+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:00:06+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:07+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:00:08+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:09+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:09+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T08:00:10+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:00:11+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:12+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T08:00:13+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:00:14+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T08:00:15+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:00:16+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T08:00:17+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:18+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:00:18+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 2e-05}
+{"at": "2026-10-12T08:00:19+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:00:20+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 1e-05}
+{"at": "2026-10-12T08:00:21+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T08:00:22+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T08:00:23+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T08:00:24+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T08:00:26+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T08:00:27+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:28+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T08:00:29+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:00:30+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:30+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T08:00:31+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:32+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:00:33+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:00:34+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T08:00:35+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:00:36+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T08:00:37+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:37+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:38+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T08:00:39+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T08:00:40+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:00:41+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T08:00:42+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:43+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T08:00:44+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T08:00:45+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:45+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:46+00:00", "agent": "retrieval", "variant": "ret25_rr8v2", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.10691, "failures": 0}
+{"at": "2026-10-12T08:00:46+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T08:00:47+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:00:48+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 2e-05}
+{"at": "2026-10-12T08:00:49+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T08:00:50+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T08:00:51+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:52+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 1e-05}
+{"at": "2026-10-12T08:00:53+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:54+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T08:00:55+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T08:00:55+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T08:00:56+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:00:57+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 2e-05}
+{"at": "2026-10-12T08:00:58+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 5, "usd": 2e-05}
+{"at": "2026-10-12T08:00:59+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:01:00+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:01:01+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T08:01:02+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 1e-05}
+{"at": "2026-10-12T08:01:03+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T08:01:04+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T08:01:05+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:01:06+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 1e-05}
+{"at": "2026-10-12T08:01:06+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:01:07+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:01:08+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 3, "usd": 2e-05}
+{"at": "2026-10-12T08:01:09+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 4, "usd": 2e-05}
+{"at": "2026-10-12T08:01:10+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 2, "usd": 1e-05}
+{"at": "2026-10-12T08:01:11+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:01:12+00:00", "agent": "retrieval", "variant": "embed areas v2 gemini-3.1-flash-lite multi (RETRIEVAL_QUERY)", "dataset": "-", "split": "dev", "documents": 1, "usd": 0.0}
+{"at": "2026-10-12T08:01:26+00:00", "agent": "retrieval", "variant": "ret25_rr8v2", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.05842, "failures": 0}
+{"at": "2026-10-12T08:03:40+00:00", "agent": "retrieval", "variant": "ret31_pool8p3v2", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.28941, "failures": 0}
+{"at": "2026-10-12T08:04:13+00:00", "agent": "retrieval", "variant": "ret31_pool8p3v2", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.15302, "failures": 0}
+{"at": "2026-10-12T08:05:14+00:00", "agent": "retrieval", "variant": "ret31_pool10p3v2_rep", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.31542, "failures": 0}
+{"at": "2026-10-12T08:05:48+00:00", "agent": "retrieval", "variant": "ret31_pool10p3v2_rep", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.16573, "failures": 0}
+{"at": "2026-10-12T08:06:57+00:00", "agent": "retrieval", "variant": "ret25_snip8", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.12256, "failures": 0}
+{"at": "2026-10-12T08:07:37+00:00", "agent": "retrieval", "variant": "ret25_snip8", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.06518, "failures": 0}
+{"at": "2026-10-12T08:13:19+00:00", "agent": "orchestrator", "variant": "ret31_pool10p3v2", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.29939, "failures": 0}
+{"at": "2026-10-12T08:13:48+00:00", "agent": "orchestrator", "variant": "ret31_pool10p3v2", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.20333, "failures": 0}
+{"at": "2026-10-12T08:14:29+00:00", "agent": "orchestrator", "variant": "ret31_pool10p3v2_rep", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.18846, "failures": 0}
+{"at": "2026-10-12T08:14:58+00:00", "agent": "orchestrator", "variant": "ret31_pool10p3v2_rep", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.13705, "failures": 0}
+{"at": "2026-10-12T08:15:42+00:00", "agent": "orchestrator", "variant": "ret31_rr10v2", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.25194, "failures": 0}
+{"at": "2026-10-12T08:16:10+00:00", "agent": "orchestrator", "variant": "ret31_rr10v2", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.17162, "failures": 0}
+{"at": "2026-10-12T08:16:50+00:00", "agent": "orchestrator", "variant": "ret31_snip10", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.2693, "failures": 0}
+{"at": "2026-10-12T08:17:19+00:00", "agent": "orchestrator", "variant": "ret31_snip10", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.1814, "failures": 0}
+{"at": "2026-10-12T08:18:08+00:00", "agent": "orchestrator", "variant": "ret25_snip8", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.11745, "failures": 0}
+{"at": "2026-10-12T08:18:44+00:00", "agent": "orchestrator", "variant": "ret25_snip8", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.08037, "failures": 0}
+{"at": "2026-10-12T08:19:31+00:00", "agent": "orchestrator", "variant": "ret25_snip10", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.12876, "failures": 0}
+{"at": "2026-10-12T08:20:09+00:00", "agent": "orchestrator", "variant": "ret25_snip10", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.0877, "failures": 0}
+{"at": "2026-10-12T09:25:08+00:00", "agent": "r1-B", "variant": "r1_B_lite_gate", "dataset": "multi", "split": "dev", "documents": 5, "usd": 0.00337, "failures": 0}
+{"at": "2026-10-12T09:26:11+00:00", "agent": "r1-B", "variant": "r1_B_lite_gate", "dataset": "multi", "split": "dev", "documents": 102, "usd": 0.07855, "failures": 0}
+{"at": "2026-10-12T09:26:46+00:00", "agent": "r1-A", "variant": "r1_A_rules", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.19053, "failures": 0}
+{"at": "2026-10-12T09:26:47+00:00", "agent": "r1-B", "variant": "r1_B_lite_tb512", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.08864, "failures": 0}
+{"at": "2026-10-12T09:27:53+00:00", "agent": "r1-B", "variant": "r1_B_lite_gate", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.15376, "failures": 0}
+{"at": "2026-10-12T09:28:24+00:00", "agent": "r1-A", "variant": "r1_A_rules2", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.19405, "failures": 0}
+{"at": "2026-10-12T09:29:31+00:00", "agent": "r1-B", "variant": "r1_B_lite_tb512", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.16868, "failures": 0}
+{"at": "2026-10-12T09:29:59+00:00", "agent": "r1-A", "variant": "r1_A_pool2", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.17997, "failures": 0}
+{"at": "2026-10-12T09:31:22+00:00", "agent": "r1-A", "variant": "r1_A_p2min", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.1726, "failures": 0}
+{"at": "2026-10-12T09:32:10+00:00", "agent": "r1-B", "variant": "r1_B_lite_conf", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.07162, "failures": 0}
+{"at": "2026-10-12T09:33:03+00:00", "agent": "r1-A", "variant": "r1_A_p2head", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.16919, "failures": 0}
+{"at": "2026-10-12T09:33:50+00:00", "agent": "r1-B", "variant": "r1_B_lite_conf", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.13686, "failures": 0}
+{"at": "2026-10-12T09:34:52+00:00", "agent": "r1-A", "variant": "r1_A_pool2", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.3425, "failures": 0}
+{"at": "2026-10-12T09:35:19+00:00", "agent": "r1-B", "variant": "r1_B_lite_conf2", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.06744, "failures": 0}
+{"at": "2026-10-12T09:35:21+00:00", "agent": "r1-A", "variant": "r1_A_lite_rules", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.08132, "failures": 0}
+{"at": "2026-10-12T09:35:50+00:00", "agent": "r1-B", "variant": "r1_B_pool_low", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.2276, "failures": 0}
+{"at": "2026-10-12T09:36:25+00:00", "agent": "r1-A", "variant": "r1_A_pool2_rep", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.17886, "failures": 0}
+{"at": "2026-10-12T09:36:45+00:00", "agent": "r1-B", "variant": "r1_B_pool_min", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.12412, "failures": 0}
+{"at": "2026-10-12T09:36:50+00:00", "agent": "r1-A", "variant": "r1_A_lite_end", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.0694, "failures": 0}
+{"at": "2026-10-12T09:37:44+00:00", "agent": "r1-A", "variant": "r1_A_pool2_rep", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.20295, "failures": 0}
+{"at": "2026-10-12T09:38:18+00:00", "agent": "r1-B", "variant": "r1_B_pool_low", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.41376, "failures": 0}
+{"at": "2026-10-12T09:38:32+00:00", "agent": "r1-A", "variant": "r1_A_lite_rules", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.15624, "failures": 0}
+{"at": "2026-10-12T09:39:41+00:00", "agent": "r1-B", "variant": "r1_B_lite_snip_conf", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.07011, "failures": 0}
+{"at": "2026-10-12T09:39:41+00:00", "agent": "r1-B", "variant": "r1_B_lite_pool_conf", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.0716, "failures": 0}
+{"at": "2026-10-12T09:40:03+00:00", "agent": "r1-A", "variant": "r1_A_lite_short", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.07313, "failures": 0}
+{"at": "2026-10-12T09:41:02+00:00", "agent": "r1-B", "variant": "r1_B_lite_k8_conf", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.06585, "failures": 0}
+{"at": "2026-10-12T09:41:02+00:00", "agent": "r1-B", "variant": "r1_B_lite_evfirst", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.07137, "failures": 0}
+{"at": "2026-10-12T09:42:30+00:00", "agent": "r1-B", "variant": "r1_B_lite_evfirst", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.13654, "failures": 0}
+{"at": "2026-10-12T09:42:30+00:00", "agent": "r1-B", "variant": "r1_B_lite_k8_conf", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.12547, "failures": 0}
+{"at": "2026-10-12T09:43:15+00:00", "agent": "orchestrator", "variant": "r1_A_pool2", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.32626, "failures": 0}
+{"at": "2026-10-12T09:43:54+00:00", "agent": "orchestrator", "variant": "r1_A_pool2", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.22187, "failures": 0}
+{"at": "2026-10-12T09:43:58+00:00", "agent": "r1-B", "variant": "r1_B_lite_secq", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.07525, "failures": 0}
+{"at": "2026-10-12T09:44:54+00:00", "agent": "orchestrator", "variant": "r1_A_pool2_rep", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.19335, "failures": 0}
+{"at": "2026-10-12T09:45:33+00:00", "agent": "orchestrator", "variant": "r1_A_pool2_rep", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.13332, "failures": 0}
+{"at": "2026-10-12T09:45:34+00:00", "agent": "r1-B", "variant": "r1_B_lite_secq", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.14212, "failures": 0}
+{"at": "2026-10-12T09:47:03+00:00", "agent": "r1-B", "variant": "r1_B_lite_secq_m", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.02917, "failures": 0}
+{"at": "2026-10-12T09:47:59+00:00", "agent": "r1-C", "variant": "r1_C_defs", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.22456, "failures": 0}
+{"at": "2026-10-12T09:48:34+00:00", "agent": "r1-C", "variant": "r1_C_defs", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.42721, "failures": 0}
+{"at": "2026-10-12T09:48:40+00:00", "agent": "r1-B", "variant": "r1_B_lite_secq_m", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.0562, "failures": 0}
+{"at": "2026-10-12T09:51:26+00:00", "agent": "orchestrator", "variant": "r1_B_lite_secq_m", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.13737, "failures": 0}
+{"at": "2026-10-12T09:52:05+00:00", "agent": "r1-C", "variant": "r1_C_notes", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.18511, "failures": 0}
+{"at": "2026-10-12T09:52:07+00:00", "agent": "r1-C", "variant": "r1_C_shots", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.19639, "failures": 0}
+{"at": "2026-10-12T09:52:34+00:00", "agent": "orchestrator", "variant": "r1_B_lite_conf", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.13015, "failures": 0}
+{"at": "2026-10-12T09:53:21+00:00", "agent": "r1-C", "variant": "r1_C_both", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.20064, "failures": 0}
+{"at": "2026-10-12T09:53:26+00:00", "agent": "orchestrator", "variant": "r1_B_lite_secq_m", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.0929, "failures": 0}
+{"at": "2026-10-12T09:53:57+00:00", "agent": "r1-C", "variant": "r1_C_notes", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.35323, "failures": 0}
+{"at": "2026-10-12T09:54:15+00:00", "agent": "orchestrator", "variant": "r1_B_lite_conf", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.08889, "failures": 0}
+{"at": "2026-10-12T09:55:06+00:00", "agent": "r1-C", "variant": "r1_C_notes_rep", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.10814, "failures": 0}
+{"at": "2026-10-12T09:55:15+00:00", "agent": "r1-C", "variant": "r1_C_lite_notes", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.07358, "failures": 0}
+{"at": "2026-10-12T09:55:42+00:00", "agent": "r1-C", "variant": "r1_C_both", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.38418, "failures": 0}
+{"at": "2026-10-12T09:57:01+00:00", "agent": "r1-C", "variant": "r1_C_both_rep", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.14605, "failures": 0}
+{"at": "2026-10-12T09:57:36+00:00", "agent": "r1-C", "variant": "r1_C_shots", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.37327, "failures": 0}
+{"at": "2026-10-12T09:57:50+00:00", "agent": "r1-C", "variant": "r1_C_lite_notes", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.14052, "failures": 0}
+{"at": "2026-10-12T10:00:10+00:00", "agent": "r1-C", "variant": "r1_C_lite_n94", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.11311, "failures": 0}
+{"at": "2026-10-12T10:02:26+00:00", "agent": "orchestrator", "variant": "r1_C_both", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.36496, "failures": 0}
+{"at": "2026-10-12T10:03:07+00:00", "agent": "orchestrator", "variant": "r1_C_both", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.24814, "failures": 0}
+{"at": "2026-10-12T10:04:03+00:00", "agent": "orchestrator", "variant": "r1_C_both_rep", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.21479, "failures": 0}
+{"at": "2026-10-12T10:04:42+00:00", "agent": "orchestrator", "variant": "r1_C_both_rep", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.14144, "failures": 0}
+{"at": "2026-10-12T10:05:42+00:00", "agent": "orchestrator", "variant": "r1_C_notes", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.33533, "failures": 0}
+{"at": "2026-10-12T10:06:24+00:00", "agent": "orchestrator", "variant": "r1_C_notes", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.2275, "failures": 0}
+{"at": "2026-10-12T10:07:19+00:00", "agent": "orchestrator", "variant": "r1_C_notes_rep", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.19139, "failures": 0}
+{"at": "2026-10-12T10:08:00+00:00", "agent": "orchestrator", "variant": "r1_C_notes_rep", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.13813, "failures": 0}
+{"at": "2026-10-12T10:12:26+00:00", "agent": "r2-D", "variant": "r2_D_trim", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.18314, "failures": 0}
+{"at": "2026-10-12T10:12:26+00:00", "agent": "r2-D", "variant": "r2_D_snip", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.16583, "failures": 0}
+{"at": "2026-10-12T10:13:17+00:00", "agent": "r2-D", "variant": "r2_D_snipb", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.16279, "failures": 0}
+{"at": "2026-10-12T10:13:17+00:00", "agent": "r2-D", "variant": "r2_D_cap4", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.18385, "failures": 0}
+{"at": "2026-10-12T10:13:23+00:00", "agent": "r2-E", "variant": "r2_E_n94", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.13855, "failures": 0}
+{"at": "2026-10-12T10:14:13+00:00", "agent": "r2-E", "variant": "r2_E_n94", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.07239, "failures": 0}
+{"at": "2026-10-12T10:15:09+00:00", "agent": "r2-D", "variant": "r2_D_snipb", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.30835, "failures": 0}
+{"at": "2026-10-12T10:15:09+00:00", "agent": "r2-D", "variant": "r2_D_snip", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.3151, "failures": 0}
+{"at": "2026-10-12T10:15:10+00:00", "agent": "r2-D", "variant": "r2_D_trim", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.35004, "failures": 0}
+{"at": "2026-10-12T10:16:33+00:00", "agent": "r2-D", "variant": "r2_D_trim_rep", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.14811, "failures": 0}
+{"at": "2026-10-12T10:16:33+00:00", "agent": "r2-D", "variant": "r2_D_snip_rep", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.13683, "failures": 0}
+{"at": "2026-10-12T10:16:34+00:00", "agent": "r2-D", "variant": "r2_D_snipb_rep", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.11199, "failures": 0}
+{"at": "2026-10-12T10:16:38+00:00", "agent": "r2-E", "variant": "r2_E_n94_secq_m", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.14383, "failures": 0}
+{"at": "2026-10-12T10:17:35+00:00", "agent": "r2-E", "variant": "r2_E_n94_secq_m", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.07534, "failures": 0}
+{"at": "2026-10-12T10:17:49+00:00", "agent": "r2-D", "variant": "r2_D_snip_rep", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.21339, "failures": 0}
+{"at": "2026-10-12T10:17:49+00:00", "agent": "r2-D", "variant": "r2_D_trim_rep", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.21455, "failures": 0}
+{"at": "2026-10-12T10:17:51+00:00", "agent": "r2-D", "variant": "r2_D_snipb_rep", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.21357, "failures": 0}
+{"at": "2026-10-12T10:19:03+00:00", "agent": "r2-D", "variant": "r2_D_snip10ref_rep", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.14903, "failures": 0}
+{"at": "2026-10-12T10:19:40+00:00", "agent": "r2-D", "variant": "r2_D_snip10ref_rep", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.28214, "failures": 0}
+{"at": "2026-10-12T10:20:32+00:00", "agent": "r2-E", "variant": "r2_E_n94b", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.13966, "failures": 0}
+{"at": "2026-10-12T10:21:23+00:00", "agent": "r2-E", "variant": "r2_E_n94b", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.0728, "failures": 0}
+{"at": "2026-10-12T10:21:58+00:00", "agent": "orchestrator", "variant": "r2_D_snipb", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.29536, "failures": 0}
+{"at": "2026-10-12T10:22:36+00:00", "agent": "orchestrator", "variant": "r2_D_snipb", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.19955, "failures": 0}
+{"at": "2026-10-12T10:23:17+00:00", "agent": "r2-E", "variant": "r2_E_n94b_zw", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.13905, "failures": 0}
+{"at": "2026-10-12T10:23:32+00:00", "agent": "orchestrator", "variant": "r2_D_snipb_rep", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.18461, "failures": 0}
+{"at": "2026-10-12T10:24:06+00:00", "agent": "r2-E", "variant": "r2_E_n94b_zw", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.07269, "failures": 0}
+{"at": "2026-10-12T10:24:12+00:00", "agent": "orchestrator", "variant": "r2_D_snipb_rep", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.13756, "failures": 0}
+{"at": "2026-10-12T10:26:00+00:00", "agent": "orchestrator", "variant": "o_snippool_notes", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.35093, "failures": 0}
+{"at": "2026-10-12T10:26:33+00:00", "agent": "orchestrator", "variant": "o_snippool_notes", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.18402, "failures": 0}
+{"at": "2026-10-12T10:27:31+00:00", "agent": "orchestrator", "variant": "o_snippool_notes", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.33336, "failures": 0}
+{"at": "2026-10-12T10:28:12+00:00", "agent": "orchestrator", "variant": "o_snippool_notes", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.22613, "failures": 0}
+{"at": "2026-10-12T10:29:14+00:00", "agent": "orchestrator", "variant": "o_snippool_notes_rep", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.21388, "failures": 0}
+{"at": "2026-10-12T10:29:47+00:00", "agent": "orchestrator", "variant": "o_snippool_notes_rep", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.1177, "failures": 0}
+{"at": "2026-10-12T10:30:46+00:00", "agent": "orchestrator", "variant": "o_snippool_notes_rep", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.21131, "failures": 0}
+{"at": "2026-10-12T10:31:28+00:00", "agent": "orchestrator", "variant": "o_snippool_notes_rep", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.14311, "failures": 0}
+{"at": "2026-10-12T10:32:58+00:00", "agent": "orchestrator", "variant": "r2_E_n94b", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.13253, "failures": 0}
+{"at": "2026-10-12T10:34:04+00:00", "agent": "orchestrator", "variant": "r2_E_n94", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.0735, "failures": 0}
+{"at": "2026-10-12T10:34:55+00:00", "agent": "orchestrator", "variant": "r2_E_n94b", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.09145, "failures": 0}
+{"at": "2026-10-12T10:35:46+00:00", "agent": "orchestrator", "variant": "r2_E_n94", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.04886, "failures": 0}
+{"at": "2026-10-12T10:41:57+00:00", "agent": "r3-F", "variant": "r3_F_notes", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.18507, "failures": 0}
+{"at": "2026-10-12T10:43:19+00:00", "agent": "r3-F", "variant": "r3_F_notes", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.35421, "failures": 0}
+{"at": "2026-10-12T10:45:31+00:00", "agent": "r3-F", "variant": "r3_F_shop", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.18614, "failures": 0}
+{"at": "2026-10-12T10:47:13+00:00", "agent": "r3-F", "variant": "r3_F_final", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.1229, "failures": 0}
+{"at": "2026-10-12T10:48:31+00:00", "agent": "r3-F", "variant": "r3_F_final", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.35715, "failures": 0}
+{"at": "2026-10-12T10:50:12+00:00", "agent": "r3-F", "variant": "r3_F_final_rep", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.20473, "failures": 0}
+{"at": "2026-10-12T10:50:55+00:00", "agent": "r3-F", "variant": "r3_F_final_rep", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.12925, "failures": 0}
+{"at": "2026-10-12T10:53:22+00:00", "agent": "r3-F", "variant": "r3_F_notes_rep", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.35418, "failures": 0}
+{"at": "2026-10-12T10:54:05+00:00", "agent": "r3-F", "variant": "r3_F_notes_rep", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.18527, "failures": 0}
+{"at": "2026-10-12T10:56:51+00:00", "agent": "orchestrator", "variant": "o_final", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.2572, "failures": 0}
+{"at": "2026-10-12T10:57:22+00:00", "agent": "orchestrator", "variant": "o_final", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.12494, "failures": 0}
+{"at": "2026-10-12T10:58:16+00:00", "agent": "orchestrator", "variant": "o_final", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.33658, "failures": 0}
+{"at": "2026-10-12T10:58:53+00:00", "agent": "orchestrator", "variant": "o_final", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.2283, "failures": 0}
+{"at": "2026-10-12T10:59:49+00:00", "agent": "orchestrator", "variant": "o_final_rep", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.21971, "failures": 0}
+{"at": "2026-10-12T11:00:18+00:00", "agent": "orchestrator", "variant": "o_final_rep", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.11213, "failures": 0}
+{"at": "2026-10-12T11:01:09+00:00", "agent": "orchestrator", "variant": "o_final_rep", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.20762, "failures": 0}
+{"at": "2026-10-12T11:01:46+00:00", "agent": "orchestrator", "variant": "o_final_rep", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.13831, "failures": 0}
+{"at": "2026-10-12T11:22:38+00:00", "agent": "lr1-Q", "variant": "lr1_Q_k1", "dataset": "golden", "split": "dev", "documents": 3, "usd": 0.00168, "failures": 0}
+{"at": "2026-10-12T11:23:28+00:00", "agent": "lr1-P", "variant": "lr1_P_sec", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.07393, "failures": 0}
+{"at": "2026-10-12T11:23:30+00:00", "agent": "lr1-Q", "variant": "lr1_Q_k1", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.06151, "failures": 0}
+{"at": "2026-10-12T11:24:04+00:00", "agent": "lr1-Q", "variant": "lr1_Q_k1", "dataset": "golden", "split": "dev", "documents": 200, "usd": 0.1135, "failures": 0}
+{"at": "2026-10-12T11:24:11+00:00", "agent": "lr1-P", "variant": "lr1_P_sec", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.14109, "failures": 0}
+{"at": "2026-10-12T11:26:26+00:00", "agent": "lr1-Q", "variant": "lr1_Q_k1nw", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.06025, "failures": 0}
+{"at": "2026-10-12T11:26:57+00:00", "agent": "lr1-Q", "variant": "lr1_Q_k1nw", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.1126, "failures": 0}
+{"at": "2026-10-12T11:27:34+00:00", "agent": "lr1-P", "variant": "lr1_P_org", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.07594, "failures": 0}
+{"at": "2026-10-12T11:28:15+00:00", "agent": "lr1-Q", "variant": "lr1_Q_k2", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.06222, "failures": 0}
+{"at": "2026-10-12T11:28:17+00:00", "agent": "lr1-P", "variant": "lr1_P_org", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.14446, "failures": 0}
+{"at": "2026-10-12T11:28:50+00:00", "agent": "lr1-Q", "variant": "lr1_Q_k2", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.11738, "failures": 0}
+{"at": "2026-10-12T11:30:26+00:00", "agent": "lr1-P", "variant": "lr1_P_first", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.07335, "failures": 0}
+{"at": "2026-10-12T11:30:52+00:00", "agent": "lr1-Q", "variant": "lr1_Q_k1p", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.06087, "failures": 0}
+{"at": "2026-10-12T11:31:07+00:00", "agent": "lr1-P", "variant": "lr1_P_first", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.13888, "failures": 0}
+{"at": "2026-10-12T11:31:29+00:00", "agent": "lr1-Q", "variant": "lr1_Q_k1p", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.116, "failures": 0}
+{"at": "2026-10-12T11:32:39+00:00", "agent": "lr1-Q", "variant": "lr1_Q_k1m", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.06151, "failures": 0}
+{"at": "2026-10-12T11:33:08+00:00", "agent": "lr1-P", "variant": "lr1_P_grp", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.07453, "failures": 0}
+{"at": "2026-10-12T11:33:12+00:00", "agent": "lr1-Q", "variant": "lr1_Q_k1m", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.11518, "failures": 0}
+{"at": "2026-10-12T11:33:49+00:00", "agent": "lr1-P", "variant": "lr1_P_grp", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.14098, "failures": 0}
+{"at": "2026-10-12T11:36:02+00:00", "agent": "orchestrator", "variant": "lr1_Q_k1m", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.11119, "failures": 0}
+{"at": "2026-10-12T11:36:32+00:00", "agent": "lr1-P", "variant": "lr1_P_r94", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.071, "failures": 0}
+{"at": "2026-10-12T11:36:58+00:00", "agent": "orchestrator", "variant": "lr1_Q_k1", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.03727, "failures": 0}
+{"at": "2026-10-12T11:37:14+00:00", "agent": "lr1-P", "variant": "lr1_P_r94", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.13478, "failures": 0}
+{"at": "2026-10-12T11:37:55+00:00", "agent": "orchestrator", "variant": "o_lite_k1pm", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.11078, "failures": 0}
+{"at": "2026-10-12T11:38:36+00:00", "agent": "orchestrator", "variant": "lr1_Q_k1m", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.07455, "failures": 0}
+{"at": "2026-10-12T11:39:16+00:00", "agent": "orchestrator", "variant": "lr1_Q_k1", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.02526, "failures": 0}
+{"at": "2026-10-12T11:39:56+00:00", "agent": "orchestrator", "variant": "o_lite_k1pm", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.07432, "failures": 0}
+{"at": "2026-10-12T11:41:18+00:00", "agent": "orchestrator", "variant": "lr1_P_r94", "dataset": "golden", "split": "test", "documents": 194, "usd": 0.13089, "failures": 0}
+{"at": "2026-10-12T11:42:10+00:00", "agent": "orchestrator", "variant": "lr1_P_r94", "dataset": "multi", "split": "test", "documents": 133, "usd": 0.08884, "failures": 0}
+{"at": "2026-10-12T12:38:31+00:00", "agent": "lr2-S", "variant": "lr2_S_ang", "dataset": "multi", "split": "dev", "documents": 3, "usd": 0.00163, "failures": 0}
+{"at": "2026-10-12T12:39:26+00:00", "agent": "lr2-S", "variant": "lr2_S_ang", "dataset": "multi", "split": "dev", "documents": 104, "usd": 0.06419, "failures": 0}
+{"at": "2026-10-12T12:39:27+00:00", "agent": "lr2-S", "variant": "lr2_S_angp", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.06564, "failures": 0}
+{"at": "2026-10-12T12:39:35+00:00", "agent": "lr2-R", "variant": "lr2_R_det", "dataset": "golden", "split": "dev", "documents": 20, "usd": 0.01115, "failures": 0}
+{"at": "2026-10-12T12:40:16+00:00", "agent": "lr2-R", "variant": "lr2_R_blk", "dataset": "golden", "split": "dev", "documents": 86, "usd": 0.05268, "failures": 0}
+{"at": "2026-10-12T12:40:30+00:00", "agent": "lr2-R", "variant": "lr2_R_blk", "dataset": "multi", "split": "dev", "documents": 33, "usd": 0.02014, "failures": 0}
+{"at": "2026-10-12T12:42:50+00:00", "agent": "lr2-R", "variant": "lr2_R_fld", "dataset": "golden", "split": "dev", "documents": 86, "usd": 0.0518, "failures": 0}
+{"at": "2026-10-12T12:43:04+00:00", "agent": "lr2-S", "variant": "lr2_S_conf", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.06032, "failures": 0}
+{"at": "2026-10-12T12:43:05+00:00", "agent": "lr2-S", "variant": "lr2_S_confp", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.0631, "failures": 0}
+{"at": "2026-10-12T12:43:07+00:00", "agent": "lr2-R", "variant": "lr2_R_fld", "dataset": "multi", "split": "dev", "documents": 33, "usd": 0.02076, "failures": 0}
+{"at": "2026-10-12T12:45:48+00:00", "agent": "lr2-R", "variant": "lr2_R_fldp", "dataset": "golden", "split": "dev", "documents": 86, "usd": 0.05411, "failures": 0}
+{"at": "2026-10-12T12:46:04+00:00", "agent": "lr2-S", "variant": "lr2_S_ntp", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.06026, "failures": 0}
+{"at": "2026-10-12T12:46:04+00:00", "agent": "lr2-R", "variant": "lr2_R_fldp", "dataset": "multi", "split": "dev", "documents": 33, "usd": 0.02102, "failures": 0}
+{"at": "2026-10-12T12:46:05+00:00", "agent": "lr2-S", "variant": "lr2_S_nt", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.05971, "failures": 0}
+{"at": "2026-10-12T12:48:19+00:00", "agent": "lr2-R", "variant": "lr2_R_sec", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.11995, "failures": 0}
+{"at": "2026-10-12T12:48:32+00:00", "agent": "lr2-S", "variant": "lr2_S_ppp", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.0311, "failures": 0}
+{"at": "2026-10-12T12:48:33+00:00", "agent": "lr2-S", "variant": "lr2_S_pp", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.03092, "failures": 0}
+{"at": "2026-10-12T12:49:17+00:00", "agent": "lr2-R", "variant": "lr2_R_sec", "dataset": "multi", "split": "dev", "documents": 107, "usd": 0.06315, "failures": 0}
+{"at": "2026-10-12T12:50:30+00:00", "agent": "lr2-R", "variant": "lr2_R_fo", "dataset": "golden", "split": "dev", "documents": 86, "usd": 0.05125, "failures": 0}
+{"at": "2026-10-12T12:50:46+00:00", "agent": "lr2-R", "variant": "lr2_R_fo", "dataset": "multi", "split": "dev", "documents": 33, "usd": 0.01996, "failures": 0}
+{"at": "2026-10-12T12:50:55+00:00", "agent": "lr2-S", "variant": "lr2_S_pp", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.11518, "failures": 0}
+{"at": "2026-10-12T12:50:57+00:00", "agent": "lr2-S", "variant": "lr2_S_ppp", "dataset": "golden", "split": "dev", "documents": 203, "usd": 0.116, "failures": 0}
+{"at": "2026-10-12T12:52:37+00:00", "agent": "orchestrator", "variant": "lr2_R_fld", "dataset": "golden", "split": "test", "documents": 83, "usd": 0.05125, "failures": 0}
+{"at": "2026-10-12T12:53:07+00:00", "agent": "orchestrator", "variant": "lr2_R_fldp", "dataset": "golden", "split": "test", "documents": 83, "usd": 0.0514, "failures": 0}
+{"at": "2026-10-12T12:53:26+00:00", "agent": "orchestrator", "variant": "lr2_R_fld", "dataset": "multi", "split": "test", "documents": 46, "usd": 0.0285, "failures": 0}
+{"at": "2026-10-12T12:53:43+00:00", "agent": "orchestrator", "variant": "lr2_R_fldp", "dataset": "multi", "split": "test", "documents": 46, "usd": 0.02844, "failures": 0}
+{"at": "2026-10-17T22:20:45+00:00", "agent": "retrieval", "variant": "embed gemini-001 at 3072 dims (codes+snippets+637 docs)", "dataset": "-", "split": "dev", "documents": 637, "usd": 0.25883}
+{"at": "2026-10-17T22:57:53+00:00", "agent": "retrieval", "variant": "embed 637 cleaned docs (gemini-001 1536)", "dataset": "-", "split": "dev", "documents": 637, "usd": 0.08647}

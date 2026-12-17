@@ -1,0 +1,16 @@
+{
+ "name": "lr2_S_ntp",
+ "model": "gemini-2.5-flash-lite",
+ "template": "rounds/lr1/Q/q_k1p.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 10,
+ "detailed": 0,
+ "candidates": "r_snip10",
+ "thinking_budget": 0,
+ "thinking_level": null,
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "Q's prompt (rounds/lr1/Q/q_k1p.txt) unchanged + seven per-candidate notes against over-coded secondaries (rounds/lr2/S/notes_s.json); floor mittel. Run: rounds/lr2/S/run_s.py SPEC DATASET dev --agent lr2-S --sec-floor mittel --notes research/wz2025/rounds/lr2/S/notes_s.json",
+ "author": "lr2-S"
+}

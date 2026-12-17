@@ -1,0 +1,4 @@
+{"name": "r1_A_p2head", "model": "gemini-3.1-flash-lite", "template": "rounds/r1/A/r1_A_p2head.txt",
+ "max_secondary": 3, "schema": "default", "top_k": 13, "candidates": "r_pool10p3v2",
+ "thinking_level": "minimal", "author": "r1-A",
+ "notes": "Prompt = V4 verbatim; run with rounds/r1/A/run_a.py --header strict: the pool-2 heading carries the three-question test (own offer to third parties incl. association members, another business, exact code)."}

@@ -1,0 +1,12 @@
+{
+ "name": "r2_D_trim_rep",
+ "model": "gemini-3.1-flash-lite",
+ "template": "rounds/r2/D/r2_D_trim.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 13,
+ "candidates": "r_pool10p3v2",
+ "thinking_level": "minimal",
+ "author": "r2-D",
+ "notes": "Second run of r2_D_trim. r1_C_notes with trimmed notes (no generic 46/47 notes, no maker sentence, no Wohlfahrt clause; 93.19.0 note for sports associations); runner rounds/r1/C/run_c.py --notes rounds/r2/D/notes_trim.json"
+}

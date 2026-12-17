@@ -1,0 +1,6 @@
+{
+ "94.11.0": "Mitglieder sind Unternehmen, Betriebe, Einrichtungen oder Arbeitgeber (Branchen- und Arbeitgeberverband, IHK, Handwerkskammer, Innung, Kreishandwerkerschaft). Nicht: Verbände einzelner Berufsangehöriger (94.12.0); Dachverbände von Wohlfahrt, Kirchen oder Kommunen (94.99.9).",
+ "94.12.0": "Mitglieder sind einzelne Berufsangehörige oder Fachleute (Ärzte, Juristen, Notare, Ingenieure, Architekten; Kammern freier Berufe; wissenschaftliche Fachgesellschaften). Nicht: Verbände von Unternehmen oder Einrichtungen (94.11.0).",
+ "94.20.0": "Gewerkschaften und Vertretungen von Arbeitnehmern oder Beamten gegenüber Arbeitgebern.",
+ "94.99": "Nur Vereinigungen, deren Mitglieder nicht als Unternehmen oder Berufsangehörige organisiert sind: 94.99.1 Förderung von Bildung und Wissenschaft; 94.99.2 Kultur, Musik, Heimat, Hobby; 94.99.9 Selbsthilfe, Umwelt, Verbraucher, Senioren, Dachverbände von Wohlfahrt, Kirchen und Kommunen. Ein Verband bekommt nur einen Code aus 94."
+}

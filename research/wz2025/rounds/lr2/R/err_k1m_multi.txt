@@ -1,0 +1,113 @@
+http://www.firma-0037.example/                gold 68.32.2 Verwaltung von Gewerbegrundstücken und #2
+   ours 68.32.1 Verwaltung von Wohngrundstücken, Wohng | lr1_Q_k1p=68.32.1 | ret25_sni=68.32.1
+   wer: Immobilienverwaltung und -vermittlung für gewerbliche und private Kunden
+   cands: 68.32.1 68.32.2 68.20.2 68.31.1 68.20.1 81.23.2 81.10.0 82.99.9 68.31.2 81.21.0
+http://www.firma-0526.example/                gold 96.99.3 Betreuungsdienste für Heimtiere #1
+   ours 85.59.9 Erbringung von allen anderen Unterrich | lr1_Q_k1p=85.59.9 | ret25_sni=85.51.0
+   wer: Hundeschule, die Kurse und Einzeltraining für Hunde und ihre Besitzer anbietet
+   cands: 96.99.3 85.59.9 85.51.0 47.76.2 85.53.1 47.78.9 47.64.0 80.01.5 85.52.0 47.76.1
+http://www.firma-0503.example/                            gold 81.21.0 Allgemeine Gebäudereinigung #4
+   ours 81.22.2 Sonstige spezielle Reinigung von Gebäu | lr1_Q_k1p=81.21.0 | ret25_sni=81.21.0
+   wer: Gebäudereinigungsfirma, die Dienstleistungen für Privat- und Geschäftskunden anbietet.
+   cands: 81.22.2 81.23.9 81.10.0 81.21.0 96.10.2 96.10.1 81.30.1 81.23.2 81.22.1 95.31.2
+https://firma-0165.example/hydra/                      gold 47.76.2 Einzelhandel mit zoologischem Bedarf u #4
+   ours 47.75.0 Einzelhandel mit kosmetischen Erzeugni | lr1_Q_k1p=47.75.0 | ret25_sni=20.42.0
+   wer: Online-Shop für Tierpflegeprodukte, insbesondere für Hunde und Katzen
+   cands: 20.42.0 47.75.0 46.45.0 47.76.2 46.18.7 96.21.0 47.78.9 96.99.3 75.00.9 46.23.0
+https://www.firma-0499.example/                       gold 47.12.1 Einzelhandel mit Waren verschiedener A #-
+   ours 47.55.9 Einzelhandel mit Haushaltsgegenständen | lr1_Q_k1p=47.55.9 | ret25_sni=47.55.9
+   wer: Online-Shop, der nachhaltige, handgemachte und innovative Produkte von regionalen Produzenten und kleinen Manufakturen anbietet.
+   cands: 16.28.0 47.55.9 47.78.9 02.30.0 46.49.5 74.14.0 47.21.0 46.38.9 10.39.0 47.27.0
+http://firma-0557.example/                       gold 93.12.0 Sportvereine #4
+   ours 85.51.0 Sport- und Freizeitunterricht | lr1_Q_k1p=93.12.0 | ret25_sni=85.51.0
+   wer: Karate-Dojo, das Karate-Unterricht anbietet
+   cands: 85.51.0 93.13.0 85.59.9 93.12.0 88.91.1 88.91.9 84.22.0 84.12.3 60.39.3 93.29.9
+http://www.firma-0534.example/                       gold 49.41.0 Güterbeförderung im Straßenverkehr #1
+   ours 52.26.1 Speditionen | lr1_Q_k1p=52.26.1 | ret25_sni=49.41.0
+   wer: Speditions- und Logistikunternehmen für den Transport und die Lagerung von flüssigen Massengütern sowie eine angeschlossene Werkstatt für LKW und PKW.
+   cands: 49.41.0 52.26.1 52.21.9 46.81.0 52.24.0 52.10.0 49.42.0 47.30.1 49.50.2 52.25.0
+http://www.firma-0359.example                           gold 25.53.0 Metallbearbeitung a. n. g. #3
+   ours 28.41.0 Herstellung von Werkzeugmaschinen für  | lr1_Q_k1p=28.41.0 | ret25_sni=28.41.0
+   wer: Unternehmen, das hochpräzise Teile für die Luftfahrt, Formel 1 und E-Mobilität herstellt und dafür innovative Fertigungstechnologien und CAM-Programmi
+   cands: 28.41.0 28.42.2 25.53.0 30.31.0 46.62.0 29.32.0 30.92.0 28.15.0 25.40.5 28.97.0
+http://www.firma-0191.example/                         gold 47.53.0 Einzelhandel mit Vorhängen, Teppichen, #2
+   ours 74.13.0 Innenraumdesign und Raumgestaltung | lr1_Q_k1p=74.13.0 | ret25_sni=74.13.0
+   wer: Raumausstatter, der Dienstleistungen wie Beratung, Aufmaß, Näharbeiten, Polsterarbeiten, Montage und Reinigung von Wohntextilien und Möbeln anbietet.
+   cands: 74.13.0 47.53.0 13.92.0 31.00.5 47.51.0 31.00.6 46.16.3 43.32.2 95.24.0 43.33.0
+http://www.firma-0308.example                        gold 47.53.0 Einzelhandel mit Vorhängen, Teppichen, #4
+   ours 43.33.0 Fußboden-, Fliesen- und Plattenlegerei | lr1_Q_k1p=43.33.0 | ret25_sni=31.00.5
+   wer: Raumausstatter, der Polstermöbel, Gardinen, Parkett, Bodenbeläge, Wandgestaltung sowie Sicht-, Sonnen- und Insektenschutz anbietet und repariert.
+   cands: 31.00.5 13.92.0 95.24.0 47.53.0 74.13.0 43.33.0 47.51.0 31.00.6 46.16.3 13.30.0
+https://firma-0329.example                          gold 47.82.0 Einzelhandel mit Kraftwagenteilen und  #2
+   ours 46.72.0 Großhandel mit Kraftwagenteilen und -z | lr1_Q_k1p=46.72.0 | ret25_sni=22.11.0
+   wer: Unternehmen, das Reifen, Felgen und Kfz-Service für PKW, Transporter, LKW und Nutzfahrzeuge anbietet.
+   cands: 22.11.0 47.82.0 95.31.3 95.32.0 95.29.0 95.31.4 46.72.0 46.73.0 94.99.3 47.63.1
+https://www.firma-0090.example/                          gold 94.99.9 Alle anderen Interessenvertretungen un #-
+   ours 35.12.2 Elektrizitätserzeugung aus erneuerbare | lr1_Q_k1p=None | ret25_sni=35.12.2
+   wer: Verein zur Förderung erneuerbarer Energien und Energieautonomie
+   cands: 35.12.2 35.12.1 26.11.1 35.21.2 28.21.1 35.11.1 46.64.4 35.16.0 35.11.2 43.21.0
+http://www.firma-0245.example                         gold 94.12.0 Berufsorganisationen #-
+   ours 94.99.1 Organisationen der Bildung, Wissenscha | lr1_Q_k1p=94.99.1 | ret25_sni=26.60.0
+   wer: Fachgesellschaft für Elektronenmikroskopie und verwandte Verfahren, vertritt Interessen in Forschung, Technik und Wirtschaft
+   cands: 26.60.0 26.51.1 33.13.0 71.20.0 26.70.1 72.10.2 94.99.1 26.11.9 46.18.4 72.10.1
+https://firma-0344.example                            gold 68.32.1 Verwaltung von Wohngrundstücken, Wohng #3
+   ours 68.31.1 Vermittlung von Wohngrundstücken, Wohn | lr1_Q_k1p=68.31.1 | ret25_sni=68.31.1
+   wer: Immobilienunternehmen, das Wohn- und Gewerbeimmobilien vermittelt und verwaltet.
+   cands: 68.31.1 68.11.1 68.32.1 68.20.1 68.32.2 68.31.2 68.20.2 68.11.2 65.12.2 69.20.2
+https://www.firma-0575.example                    gold 94.11.0 Wirtschafts- und Arbeitgeberverbände #2
+   ours 91.11.0 Bibliotheken | lr1_Q_k1p=91.11.0 | ret25_sni=91.11.0
+   wer: Verband von Bibliotheken, vertritt ihre Interessen
+   cands: 91.11.0 94.11.0 94.99.2 94.12.0 94.99.9 91.12.0 46.49.7 60.39.9 91.30.2 94.99.1
+https://www.firma-0094.example/                           gold 27.90.0 Herstellung von sonstigen elektrischen #-
+   ours 27.12.0 Herstellung von Elektrizitätsverteilun | lr1_Q_k1p=27.12.0 | ret25_sni=26.51.1
+   wer: Anbieter von Schweißsteuerungen, Schweißparameter-Überwachungen, Nachregelungen, Gütesicherung und Leistungselektronik für Widerstandsschweißmaschinen
+   cands: 26.51.1 27.12.0 27.11.2 27.33.0 33.14.0 95.22.0 33.11.0 26.40.0 33.12.0 28.42.2
+https://www.firma-0220.example/                         gold 94.99.9 Alle anderen Interessenvertretungen un #2
+   ours 88.99.9 Sonstiges Sozialwesen a. n. g. (ohne J | lr1_Q_k1p=88.99.9 | ret25_sni=88.99.9
+   wer: Sozialverband, der sich für ein besseres Miteinander und Chancengleichheit einsetzt und vielfältige soziale Dienstleistungen anbietet.
+   cands: 88.99.9 94.99.9 88.10.3 88.10.2 88.99.1 87.99.1 84.30.0 88.10.1 88.10.4 94.11.0
+https://www.firma-0378.example/                              gold 26.30.0 Herstellung von Geräten und Einrichtun #4
+   ours 62.10.4 Entwicklung und Programmierung von kün | lr1_Q_k1p=62.10.4 | ret25_sni=62.10.4
+   wer: IT-Unternehmen, das Hard- und Software-Lösungen, insbesondere Kameralösungen wie Baustellenkameras und Body-Cams, entwickelt, produziert und vertreibt
+   cands: 62.10.4 26.70.1 26.20.0 26.30.0 47.40.1 62.20.1 62.90.0 26.60.0 46.50.1 80.09.0
+https://www.firma-0254.example/                             gold 72.10.2 Sonstige Forschung und Entwicklung im  #-
+   ours 71.12.6 Sonstige Ingenieurbüros | lr1_Q_k1p=71.12.6 | ret25_sni=62.20.1
+   wer: Organisation für energietechnische und energiewirtschaftliche Fragen, die technische Lösungen und Software für Netzbetreiber, Hersteller und Projektie
+   cands: 35.13.0 35.14.0 71.20.0 71.12.6 35.16.0 62.20.1 35.22.0 35.21.2 69.20.1 27.11.2
+https://www.firma-0563.example/                                gold 86.92.0 Rettungs- und Krankentransportdienste #10
+   ours 88.99.9 Sonstiges Sozialwesen a. n. g. (ohne J | lr1_Q_k1p=88.99.9 | ret25_sni=88.99.9
+   wer: Deutsches Rotes Kreuz, das Hilfe in Notlagen leistet und verschiedene soziale Dienstleistungen anbietet.
+   cands: 88.99.9 88.10.1 56.22.0 86.99.0 84.30.0 88.10.2 53.20.4 87.30.1 88.10.3 86.92.0
+https://firma-0152.example/                gold 94.11.0 Wirtschafts- und Arbeitgeberverbände #4
+   ours 94.99.9 Alle anderen Interessenvertretungen un | lr1_Q_k1p=94.99.9 | ret25_sni=94.99.9
+   wer: Verband von Waldbesitzern, vertritt deren Interessen
+   cands: 02.40.0 94.99.9 02.10.0 94.11.0 02.20.0 46.13.1 02.30.0 81.30.1 91.42.0 16.12.0
+https://firma-0381.example                         gold 55.10.4 Pensionen #1
+   ours 55.10.1 Hotels (ohne Hotels garnis) | lr1_Q_k1p=55.10.1 | ret25_sni=55.10.1
+   wer: Pension und Veranstaltungsort, bietet Übernachtungen und die Vermietung von Sälen für Feiern und Tagungen an.
+   cands: 55.10.4 93.29.9 55.20.2 55.10.2 55.10.1 55.20.3 96.99.3 55.20.1 55.90.0 55.10.3
+https://www.firma-0454.example/kinder-und-jugendli gold 85.10.2 Kindergärten #1
+   ours 85.10.1 Kinderkrippen und Kindertagespflege fü | lr1_Q_k1p=85.10.1 | ret25_sni=85.10.2
+   wer: Kindertagesstätte mit Betreuungsplätzen für Kinder von 3 Monaten bis 10/11 Jahren, inklusive Krippen-, Kindergarten- und Hortplätzen.
+   cands: 85.10.2 88.91.9 87.30.1 85.10.1 88.91.1 87.99.1 88.10.3 87.10.2 87.30.2 87.10.3
+https://firma-0445.example                               gold 77.22.0 Vermietung von sonstigen Gebrauchsgüte #6
+   ours 77.39.9 Vermietung von sonstigen Maschinen, Ge | lr1_Q_k1p=77.22.0 | ret25_sni=43.32.2
+   wer: Vermietung und Installation von Schließfächern und Garderobenschränken für Schulen und andere Einrichtungen.
+   cands: 56.22.0 77.39.9 43.24.0 43.32.2 31.00.2 77.22.0 43.99.9 43.50.0 33.20.0 80.09.0
+https://firma-0564.example/                                  gold 94.99.9 Alle anderen Interessenvertretungen un #6
+   ours 94.99.4 Jugendorganisationen | lr1_Q_k1p=94.99.1 | ret25_sni=94.12.0
+   wer: Zusammenschluss katholischer Akademiker- und Studentenvereine und -verbände, der wissenschaftliche Veranstaltungen, Publikationen und Informationen an
+   cands: 94.99.4 94.91.0 94.12.0 94.11.0 94.99.1 94.99.9 94.92.0 94.20.0 94.99.3 94.99.2
+https://www.firma-0504.example                                gold 94.12.0 Berufsorganisationen #-
+   ours 86.10.1 Krankenhäuser (ohne Hochschulkliniken, | lr1_Q_k1p=86.10.1 | ret25_sni=86.92.0
+   wer: Fachgesellschaft für Intensiv- und Notfallmedizin, die sich mit der Weiterbildung, Forschung und der Entwicklung von Standards in diesem Bereich besch
+   cands: 86.92.0 86.10.1 86.10.2 85.59.9 86.99.0 84.25.0 46.46.2 26.60.0 75.00.9 46.18.6
+https://www.firma-0577.example/                       gold 94.99.2 Organisationen der Kultur #-
+   ours 94.99.4 Jugendorganisationen | lr1_Q_k1p=94.99.4 | ret25_sni=90.20.4
+   wer: Landesarbeitsgemeinschaft, die künstlerischen Tanz in Nordrhein-Westfalen fördert und vermittelt, insbesondere für junge Menschen, und Weiterbildungen
+   cands: 88.99.1 85.52.0 94.99.4 90.13.0 90.20.4 85.51.0 88.91.1 85.59.9 90.20.6 87.99.1
+http://www.firma-0154.example             gold 94.12.0 Berufsorganisationen #-
+   ours 69.10.1 Rechtsanwaltskanzleien und Notariate | lr1_Q_k1p=69.10.1 | ret25_sni=69.10.1
+   wer: Organisation von Notaren, die die Interessen ihrer Mitglieder wahrnimmt und allgemeine Informationen über notarielle Tätigkeiten bereitstellt.
+   cands: 69.10.1 78.10.0 69.20.1 68.32.1 69.20.2 69.10.3 96.99.9 64.19.6 85.59.9 46.13.1
+errors 28

@@ -1,0 +1,16 @@
+{
+ "name": "o_final_rep",
+ "model": "gemini-3.1-flash-lite",
+ "template": "rounds/r3/F/r3_F_notes.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 13,
+ "detailed": 0,
+ "candidates": "r_snippool",
+ "thinking_budget": null,
+ "thinking_level": "minimal",
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "r3_F_notes with 'Träger' removed from the 94.12 note (rounds/orch/notes_final.json); runner run_c.py --notes.",
+ "author": "orchestrator"
+}

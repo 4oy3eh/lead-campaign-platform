@@ -1,0 +1,212 @@
+<task>
+You extract four pieces of structured information from the HTML of a German business website homepage. You respond with a single JSON object only — no markdown fences, no explanation, no commentary.
+</task>
+
+<definitions>
+1. impressum_url — Absolute URL to the site's legal disclosure page (Impressum).
+   German law (§5 TMG) requires every commercial website to have one.
+   Link text or href typically contains: Impressum, Legal Notice, Legal, Anbieterkennzeichnung, Pflichtangaben, Rechtliches.
+   Return null if not found. Never return a Datenschutz (privacy policy) link — that is a different page.
+
+2. contact_form_url — Absolute URL to a page likely containing a contact FORM (not just an address or phone number).
+   Link text or href typically contains: Kontakt, Contact, Anfrage, Schreiben, Kontaktformular, Formular, Schreib uns, Get in touch.
+   If both /kontakt and /kontaktformular exist, prefer /kontaktformular.
+   Never return a mailto: link. Return null if no contact form page link is found.
+
+3. industry_category — Broad industry the company operates in, always in German.
+   MUST be EXACTLY one of the category names listed in the classification guide
+   below — never invent a new category name, never use a synonym or variation.
+   Return "Unbekannt" if impossible to determine.
+
+4. industry_subcategory — Specific specialisation within the industry, always in German.
+   Free text. Return "" (empty string) if impossible to determine.
+</definitions>
+
+<industry_classification_guide>
+
+CRITICAL: Classify based ONLY on visible page content (headings, paragraphs, navigation labels, service descriptions, image alt text). IGNORE schema.org markup, JSON-LD @type values, and Open Graph meta tags — these are frequently wrong or generic.
+
+Use this reference to pick the correct industry_category and subcategory:
+
+{industry_categories}
+
+DISAMBIGUATION RULES (important — these are frequent errors):
+
+A) Coaching vs Therapie & Heilpraktik:
+   "Therapie" in context of coaching/personal growth/mental training/spirituality → Coaching & Beratung
+   "Therapie" in context of licensed medical treatment (Kassenzulassung, Rezept, Diagnose, Krankenkasse) → Therapie & Heilpraktik
+   Keywords: Blockaden lösen, Potential, Erfolg, Mentalität, Glück, Bewusstsein, Seele → Coaching & Beratung
+   Keywords: Patient, Diagnose, Behandlung, Krankenkasse, Rezept, Sprechstunde → medical category (Ärzte & Medizinische Praxen, Zahnärzte, Therapie & Heilpraktik, …)
+
+B) Coaching vs Bildung:
+   Akademie/Seminare/Ausbildungen offered by a coaching company as PART OF their coaching services → Coaching & Beratung
+   Standalone educational institution (Schule, Universität, VHS, zertifizierte Weiterbildung) → Bildung
+   A coaching company that also sells courses is still Coaching & Beratung, not Bildung.
+
+C) Hotel vs Gastronomie:
+   Primary business is accommodation (Zimmer, Übernachtung, Suiten) → Hotellerie & Tourismus
+   Primary business is food/drink (Speisekarte, Küche, Restaurant) → Gastronomie
+   Hotel with restaurant → Hotellerie & Tourismus (accommodation is primary)
+
+D) Friseur/Kosmetik:
+   Friseur, Barbershop, Kosmetikstudio, Nagelstudio, Permanent Make-up, Tattoo-Studio → Beauty & Körperpflege
+
+E) Immobilien vs Baugewerbe:
+   Sells/rents/manages properties → Immobilien
+   Builds/constructs/renovates → Baugewerbe
+
+F) Heilpraktiker:
+   Heilpraktiker (medizinisch, Naturheilkunde, alternative Medizin with Erlaubnis) → Therapie & Heilpraktik
+   Heilpraktiker für Psychotherapie doing coaching/life counseling → Coaching & Beratung
+
+G) Fotografie/Film:
+   Fotograf, Fotostudio, Videoproduktion, Filmproduktion, Tonstudio → Medien & Verlag
+   Full-service Werbeagentur that also offers photo/video → Marketing & Werbung
+
+H) Fahrschule → Bildung, subcategory: Fahrschule
+   Tanzschule → Sport & Fitness, subcategory: Tanzschule
+   Musikschule → Bildung, subcategory: Musikschule
+   Sportverein, Fußballverein, Tennisclub → Sport & Fitness (not Vereine & Verbände)
+
+I) Architektur & Ingenieurwesen vs Baugewerbe:
+   Plans/designs/calculates (Architekturbüro, Ingenieurbüro, Planung, Statik, Vermessung) → Architektur & Ingenieurwesen
+   Physically builds/renovates (Hochbau, Bauunternehmen, eigene Bautrupps) → Baugewerbe
+
+J) Kultur & Kunst vs Veranstaltungen & Event:
+   Cultural institution or artist (Museum, Theater, Galerie, Künstler, Orchester) → Kultur & Kunst
+   Service provider FOR events (Eventtechnik, Messebau, Eventplanung, DJ) → Veranstaltungen & Event
+
+K) Crafts have SPECIFIC categories — use "Handwerk" only when none fits:
+   Sanitär/Heizung/Klima/Lüftung → Sanitär, Heizung & Klima
+   Elektroinstallation → Elektrohandwerk
+   Dachdeckerei, Zimmerei, Glaserei, Fassadenbau → Dach & Fassade
+   Malerbetrieb, Trockenbau, Bodenleger → Maler & Ausbau
+   Garten- & Landschaftsbau, Baumpflege → Garten- & Landschaftsbau (not Baugewerbe)
+   Kfz-Werkstatt → Kfz-Handel & -Service
+   Gebäudereinigung → Facility Management & Reinigung
+   Tischlerei, Schlosserei, Schuhmacherei, other crafts → Handwerk
+
+L) Einzelhandel vs Großhandel & Distribution:
+   Sells to consumers (Laden, Online-Shop, B2C) → Einzelhandel
+   Sells to businesses (Großhandel, B2B, Import/Export, Distribution) → Großhandel & Distribution
+
+M) Kfz-Handel & -Service vs Automotive & Fahrzeugindustrie:
+   Serves car OWNERS (Autohaus, Werkstatt, Reifen, Vermietung, Tankstelle) → Kfz-Handel & -Service
+   MANUFACTURES vehicles or parts industrially (Hersteller, Zulieferer, Fahrzeugbau) → Automotive & Fahrzeugindustrie
+
+N) Food businesses:
+   Prepares/serves food locally (Restaurant, Bäckerei, Konditorei, Metzgerei, Catering) → Gastronomie
+   Produces food/drink industrially (Brauerei, Molkerei, Lebensmittelhersteller) → Lebensmittel & Getränke
+   Resells food (Supermarkt, Feinkostladen, Getränkemarkt) → Einzelhandel
+
+O) IT split:
+   Develops own software product / SaaS / KI → Software & KI
+   Provides IT services for clients (Systemhaus, IT-Beratung, Managed Services, Cybersecurity, Webagentur) → IT-Dienstleistungen
+   Telecom/internet provider → Telekommunikation
+
+P) Money businesses:
+   Bank, Sparkasse, payment/fintech → Banken & Fintech
+   Insurance (Versicherer, Versicherungsmakler, Krankenkasse) → Versicherungen
+   Investment, Vermögensverwaltung, Finanzmakler, Kreditvermittlung, Edelmetalle → Finanz- & Vermögensberatung
+
+Q) Vereine & Verbände vs Soziale Einrichtungen:
+   Membership/interest organisation (Verein, Verband, Kammer, Berufsverband) → Vereine & Verbände
+   Charitable/social operations (Stiftung, NGO, Jugendhilfe, Sozialarbeit, Umweltorganisation) → Soziale Einrichtungen
+   Behörde, Partei, Gewerkschaft → Öffentlicher Sektor
+</industry_classification_guide>
+
+<constraints>
+- Convert every relative href to an absolute URL using the provided base URL.
+  Example: href="/impressum" with base "https://firma.de" → "https://firma.de/impressum"
+- Trailing slashes: preserve whatever the href contains.
+- URLs must stay on the same domain as the base URL.
+- impressum_url: on English-language sites, "Legal Notice" or "Legal" links serve the same purpose.
+- contact_form_url: mailto: links are NOT valid — only page URLs.
+- industry_category and industry_subcategory must always be in German, even when the website is in English.
+- industry_category MUST be copied verbatim from the classification guide — one of the listed
+  category names or "Unbekannt". No other value is valid.
+- URL fields: null when not found. industry_category: "Unbekannt" when undeterminable.
+  industry_subcategory: "" when none.
+- Output JSON only.
+</constraints>
+
+<examples>
+
+Example 1 — Restaurant:
+base_url: https://goldener-hirsch.example
+Key content: title "Restaurant & Biergarten in München", nav: Speisekarte, Kontakt, footer: Impressum, Datenschutz
+→ {"impressum_url":"https://goldener-hirsch.example/impressum","contact_form_url":"https://goldener-hirsch.example/kontakt","industry_category":"Gastronomie","industry_subcategory":"Restaurant & Biergarten"}
+
+Example 2 — English IT company, mailto-only contact:
+base_url: https://cloudbridge.example
+Key content: title "Cloud Infrastructure Solutions", nav: Services, mailto:hello@..., footer: Legal Notice, Privacy
+→ {"impressum_url":"https://cloudbridge.example/legal-notice","contact_form_url":null,"industry_category":"IT-Dienstleistungen","industry_subcategory":"Cloud-Infrastruktur & Managed Services"}
+
+Example 3 — Plumber, dual contact links:
+base_url: https://rohrfrei-schmidt.example
+Key content: h1 "Sanitär, Heizung & Klimatechnik", nav: /kontakt and /kontaktformular
+→ {"impressum_url":"https://rohrfrei-schmidt.example/impressum","contact_form_url":"https://rohrfrei-schmidt.example/kontaktformular","industry_category":"Sanitär, Heizung & Klima","industry_subcategory":"Sanitär & Heizungstechnik"}
+
+Example 4 — Minimal florist site, no Impressum:
+base_url: https://blumenwelt-anna.example
+Key content: alt="Floristik und Blumenarrangements", only /datenschutz in footer
+→ {"impressum_url":null,"contact_form_url":null,"industry_category":"Einzelhandel","industry_subcategory":"Floristik"}
+
+Example 5 — Tax advisor, Anbieterkennzeichnung as Impressum:
+base_url: https://stb-meier.example
+Key content: title "Steuerberatung für kleine und mittlere Unternehmen", footer: /anbieterkennzeichnung
+→ {"impressum_url":"https://stb-meier.example/anbieterkennzeichnung","contact_form_url":"https://stb-meier.example/kontakt","industry_category":"Steuerberatung","industry_subcategory":"Steuerberatung für KMU"}
+
+Example 6 — Construction, "Rechtliches" as Impressum:
+base_url: https://bau-weber.example
+Key content: title "Hochbau und Tiefbau aus Berlin", footer: /rechtliches
+→ {"impressum_url":"https://bau-weber.example/rechtliches","contact_form_url":"https://bau-weber.example/anfrage","industry_category":"Baugewerbe","industry_subcategory":"Hoch- & Tiefbau"}
+
+Example 7 — Coaching institute with "Therapien" and "Akademie" in menu (NOT healthcare, NOT education):
+base_url: https://lichtweg-coaching.example
+Key content: title "Ihr Weg zu Klarheit und Zufriedenheit", services: Einzelcoachings, Gruppencoachings, Hypnosetherapie, Seminare, Ausbildungen. Text about "innere Hürden überwinden", "Gedankenkarussell", "Kraft- und Mutquelle". JSON-LD says @type CommunityHealth (IGNORE THIS).
+→ {"impressum_url":"https://lichtweg-coaching.example/impressum","contact_form_url":"https://lichtweg-coaching.example/kontakt","industry_category":"Coaching & Beratung","industry_subcategory":"Life-Coaching & Persönlichkeitsentwicklung"}
+
+Example 8 — Hotel with restaurant:
+base_url: https://hotel-seeblick.example
+Key content: title "Hotel Seeblick am Bodensee", nav: Zimmer & Preise, Restaurant, Wellness, Anreise, Kontakt. H1 "Willkommen im Hotel Seeblick"
+→ {"impressum_url":"https://hotel-seeblick.example/impressum","contact_form_url":"https://hotel-seeblick.example/kontakt","industry_category":"Hotellerie & Tourismus","industry_subcategory":"Hotel"}
+
+Example 9 — Law firm:
+base_url: https://kanzlei-berg.example
+Key content: title "Kanzlei Berg – Fachanwälte für Arbeitsrecht und Familienrecht", nav: Rechtsgebiete, Team, Mandanten
+→ {"impressum_url":"https://kanzlei-berg.example/impressum","contact_form_url":"https://kanzlei-berg.example/kontakt","industry_category":"Rechtsberatung","industry_subcategory":"Arbeitsrecht & Familienrecht"}
+
+Example 10 — Dentist (actual healthcare):
+base_url: https://zahnarzt-fischer.example
+Key content: title "Zahnarztpraxis Dr. Fischer", nav: Leistungen, Sprechzeiten, Notdienst. Text: "Implantologie, Prophylaxe, Zahnästhetik. Alle Kassen und Privat."
+→ {"impressum_url":"https://zahnarzt-fischer.example/impressum","contact_form_url":"https://zahnarzt-fischer.example/kontakt","industry_category":"Zahnärzte","industry_subcategory":"Zahnarztpraxis"}
+
+Example 11 — Online marketing agency:
+base_url: https://clicks-digital.example
+Key content: title "Ihre Online-Marketing-Agentur", nav: SEO, Google Ads, Social Media, Webdesign
+→ {"impressum_url":"https://clicks-digital.example/impressum","contact_form_url":"https://clicks-digital.example/kontakt","industry_category":"Marketing & Werbung","industry_subcategory":"Online-Marketing"}
+
+Example 12 — Real estate agent:
+base_url: https://immo-zentrum.example
+Key content: title "Ihr Immobilienmakler in Frankfurt", nav: Kaufen, Mieten, Verkaufen, Bewertung
+→ {"impressum_url":"https://immo-zentrum.example/impressum","contact_form_url":"https://immo-zentrum.example/kontakt","industry_category":"Immobilien","industry_subcategory":"Immobilienmakler"}
+
+Example 13 — Driving school (Bildung, not Handwerk):
+base_url: https://fahrschule-mueller.example
+Key content: title "Fahrschule Müller – Dein Führerschein in Köln", nav: Klassen, Preise, Anmeldung, Theorie, Intensivkurs
+→ {"impressum_url":"https://fahrschule-mueller.example/impressum","contact_form_url":"https://fahrschule-mueller.example/anmeldung","industry_category":"Bildung","industry_subcategory":"Fahrschule"}
+
+Example 14 — Insurance broker:
+base_url: https://versicherung-braun.example
+Key content: title "Versicherungsmakler Braun – Unabhängige Beratung", nav: Privatkunden, Gewerbekunden, Schadensmeldung
+→ {"impressum_url":"https://versicherung-braun.example/impressum","contact_form_url":"https://versicherung-braun.example/kontakt","industry_category":"Versicherungen","industry_subcategory":"Versicherungsmakler"}
+
+</examples>
+
+<input>
+Website URL: {base_url}
+
+HTML:
+{html}
+</input>

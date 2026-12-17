@@ -1,0 +1,16 @@
+{
+ "name": "r1_C_shots",
+ "model": "gemini-3.1-flash-lite",
+ "template": "rounds/r1/C/r1_C_shots.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 13,
+ "detailed": 0,
+ "candidates": "r_pool10p3v2",
+ "thinking_budget": null,
+ "thinking_level": "minimal",
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "r1_A_pool2 plus ten invented contrastive examples (one per error type: Hochbau masonry, roofer vs carpentry, Wohn/Gewerbe, Krippe, pharmacy, association extras, medical society, agency design, inn, bakery) at the end of MEHRERE CODES.",
+ "author": "r1-C"
+}

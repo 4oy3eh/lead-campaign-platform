@@ -1,0 +1,65 @@
+display_name: "Default demo templates"
+description: "Neutral demo templates for a fictional consultancy"
+author: "Lead Campaign Platform"
+version: "1.0"
+created: "2026-01-13"
+
+# Template set configuration
+settings:
+  terminlink: "https://calendar.example/muster/15min"
+  days_before_letter1: 14
+  days_before_letter2: 7
+  skip_weekends: true
+
+# Variables used in templates
+variables:
+  required:
+    - firma
+    - anrede
+    - nachname
+    - strasse
+    - plz
+    - ort
+    - datum_schreiben_1
+    - datum_schreiben_2
+    - ki_url_text
+  
+  optional:
+    - titel
+    - vorname
+    - region
+    - terminlink
+
+# Template types and descriptions
+templates:
+  letter_1:
+    description: "First physical letter (14 days before email)"
+    target_length: "~2300 chars"
+    
+  letter_2:
+    description: "Second physical letter (7 days before email)"
+    target_length: "~2400 chars"
+  
+  email_1:
+    description: "First email with PDF attachments"
+    target_length: "~2500 chars"
+    
+  email_2:
+    description: "Follow-up / give-up email"
+    target_length: "~3100 chars"
+  
+  contact_short:
+    description: "Short contact form message"
+    target_length: "~100-150 chars"
+  
+  contact_medium:
+    description: "Medium contact form message"
+    target_length: "~250-300 chars"
+  
+  contact_long:
+    description: "Long contact form message"
+    target_length: "~450-500 chars"
+  
+  contact_max:
+    description: "Maximum length contact form message"
+    target_length: "~1900 chars"

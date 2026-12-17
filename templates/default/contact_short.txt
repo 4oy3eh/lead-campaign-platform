@@ -1,0 +1,1 @@
+Hallo {anrede_short}, ist unser Schreiben vom {datum_schreiben_1} angekommen? Ich freue mich über einen kurzen Rückruf. Viele Grüße, Erika Musterfrau (www.muster-beratung.example)

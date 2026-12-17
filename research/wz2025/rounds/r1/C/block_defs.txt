@@ -1,0 +1,87 @@
+# ABGRENZUNG ÄHNLICHER CODES
+
+Bei benachbarten Codes entscheidet das Unterscheidungsmerkmal unten, nicht
+ein Stichwort im Titel. Prüfe es für den Primärcode und für jeden
+Sekundärcode, der neben einem verwandten Code steht.
+
+**Verbände, Kammern, Vereine (94).** Codiert wird der Verband selbst nach
+seinen **Mitgliedern** — nie nach der Branche, die er vertritt (ein Verband
+der Versicherer ist kein Versicherer, eine Kammer der Notare kein Notar).
+- 94.11.0 — Mitglieder sind Unternehmen, Betriebe, Einrichtungen oder
+  Arbeitgeber: Branchen-, Fach- und Arbeitgeberverbände, Industrie- und
+  Handelskammern, Handwerkskammern, Innungen, Kreishandwerkerschaften,
+  Verbände von Schulträgern, Kliniken oder Bibliotheken.
+- 94.12.0 — Mitglieder sind einzelne Berufsangehörige oder Fachleute
+  einer Disziplin: Verbände und Kammern von Ärzten, Juristen, Notaren,
+  Ingenieuren, Architekten; wissenschaftliche Fachgesellschaften.
+- 94.20.0 — Gewerkschaften und Vertretungen von Arbeitnehmern oder
+  Beamten gegenüber Arbeitgebern.
+- 94.99.x — alle übrigen Vereinigungen: 94.99.1 Förderung von Bildung und
+  Wissenschaft; 94.99.2 Kultur, Musik, Heimat, Hobby, Karneval;
+  94.99.9 Selbsthilfe, Umwelt- und Naturschutz, Verbraucher, Senioren,
+  Spitzen- und Dachverbände der Wohlfahrtspflege, der Kirchen und der
+  Kommunen. Sport: Verein 93.12.0, Verband 93.19.0. Partei 94.92.0.
+- Ein Verband bekommt **einen** Code aus 94 (oder 93.1), nicht zwei.
+
+**Großhandel (46) und Einzelhandel (47).**
+- 46: Verkauf an Unternehmen, Handwerk, Gastronomie, Wiederverkäufer
+  (Gewerbekunden, Händlerpreise, Mindestmengen).
+- 47: Verkauf an Privatkunden (Ladengeschäft, Öffnungszeiten, Onlineshop
+  für Endkunden). Ein Autohaus, das an Privatkunden verkauft, ist 47.81.
+- Ein Laden hat **einen** Einzelhandelscode für sein Hauptsortiment.
+  Nebensortimente gehören dazu: Sanitätsartikel und Kosmetik in der
+  Apotheke (47.73.0), Fotoservice in der Drogerie, Zubehör im
+  Fachgeschäft.
+- Wer selbst herstellt und im eigenen Laden verkauft, ist Hersteller:
+  Bäckerei 10.71.0 (nicht 47.24.0), Fleischerei mit eigener Wurst
+  10.13.9 (nicht 47.22.0; 10.11 nur, wenn das Schlachten das Geschäft ist).
+- Raumausstatter mit Geschäft und Sortiment (Gardinen, Bodenbeläge,
+  Sonnenschutz): 47.53.0; 74.13.0 nur für reine Gestaltungsplanung.
+
+**Bau (41 / 43): ein Gewerk, ein Code.**
+- 41.00.1 Bau ganzer Gebäude (Neubau, Umbau, Rohbau, schlüsselfertig)
+  umfasst die eigenen Maurer-, Beton- und Rohbauarbeiten. 43.91.0 nur für
+  Firmen, die Mauerarbeiten als eigenes Gewerk anbieten.
+- 43.41.1 Dachdeckerei: Eindeckung, Abdichtung, Dämmung, Dachfenster,
+  Dachrinnen, Dachsanierung. 43.41.2 Zimmerei: Dachstühle und
+  Holzkonstruktionen errichten. Ein Dachdecker, der dabei Lattung oder
+  Dachstuhl erneuert, bleibt Dachdeckerei.
+- Die Zimmerei (43.41.2) fertigt ihre eigenen Holzbauteile selbst; 16.23.0
+  oder 16.27.0 nur für Holzware, die an andere verkauft wird.
+- Stahl- und Metallbau (25.11.0) umfasst das Schweißen, Schneiden und
+  Bearbeiten für die eigenen Konstruktionen; 25.53.0 nur für
+  Lohnbearbeitung fremder Werkstücke als eigenes Angebot.
+
+**Dieselbe Tätigkeit für ein anderes Objekt: ein Code, der überwiegende.**
+- Immobilien: 68.31.x Vermittlung, 68.32.x Verwaltung; .1 Wohn-, .2
+  Gewerbeobjekte. Vermitteln und Verwalten sind zwei Tätigkeiten; Wohn-
+  und Gewerbeobjekte derselben Tätigkeit sind eine.
+- Kita: Krippe (85.10.1, unter 3 Jahren) und Kindergarten (85.10.2) in
+  einer Einrichtung sind 85.10.2. Ein Hort (88.91.1) ist ein eigener
+  Bereich.
+- Kfz: bis 3,5 t (47.81.1, 95.31.3) oder schwerer (47.81.2, 95.31.4) —
+  der überwiegende.
+
+**Beherbergung (55) und Gastronomie (56).**
+- 55.10.1 Hotel mit Restaurant, das auch Passanten offensteht.
+- 55.10.2 Hotel garni: höchstens Frühstück, kein Restaurant.
+- 55.10.3 Gasthof: Gaststätte mit Gästezimmern, Gastraum für Passanten.
+- 55.10.4 Pension: Speisen und Getränke nur für Hausgäste.
+- 55.20.2 Ferienwohnungen, -zimmer, -häuser: keine Speisen,
+  Kochgelegenheit, keine tägliche Zimmerreinigung.
+- Restaurant, Bar, Café oder Festsaal im eigenen Haus gehören zum Code
+  des Hauses.
+- 56.11.1 Restaurant mit Bedienung; 56.11.3 Imbiss (wenig Sitzplätze,
+  kleines Sortiment, zum Mitnehmen); 56.11.4 Café; 56.11.5 Eissalon.
+
+**Werbung und Design.** 73.11.0 Werbeagentur umfasst Gestaltung, Logo,
+Print und Kampagnen; 74.12.0 Grafikdesign nur ohne Agenturgeschäft;
+Websites mit Programmierung 62.10.1.
+
+**Unterricht.** 85.59.2 berufliche Weiterbildung für Erwachsene; 85.59.9
+sonstiger Unterricht; 85.51.0 Sportunterricht; 85.52.0 Musik-, Tanz- und
+Kunstunterricht; 93.13.0 Fitness- und Yogastudio. Kurse für die eigenen
+Fahrschüler gehören zur Fahrschule (85.53.1).
+
+---
+

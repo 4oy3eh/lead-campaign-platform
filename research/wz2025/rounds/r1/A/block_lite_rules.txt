@@ -1,0 +1,66 @@
+
+---
+
+# PRÜFUNG JEDES SEKUNDÄRCODES
+
+Prüfe jeden weiteren Geschäftsbereich und jeden Sekundärcode, bevor du ihn
+vergibst. Er ist nur richtig, wenn alle drei Antworten **Ja** sind:
+
+1. **Eigenes Angebot an Dritte?** Die Firma selbst verkauft oder erbringt
+   die Leistung an Kunden — nicht nur an die eigenen Mitglieder, Schüler
+   oder Gäste, nicht nur für den eigenen Betrieb, nicht als Vermittlung für
+   eine Bank oder Versicherung, die der Händler nebenbei anbietet.
+2. **Ein anderes Geschäft?** Der Bereich gehört zu einem anderen Gewerbe
+   oder ist eine andere Leistungsart als die Haupttätigkeit (Handel,
+   Herstellung, Reparatur, Vermietung, Unterricht, Transport, Lohnarbeit
+   für andere Firmen). Was zum gewöhnlichen Umfang der Haupttätigkeit
+   gehört, ist kein eigener Bereich — auch wenn es einen eigenen Menüpunkt
+   hat.
+3. **Ein anderer Bereich als der Primärcode?** Ein zweiter Code, der
+   dieselbe Tätigkeit nur anders einordnet (ein Nachbarcode, ein
+   allgemeinerer Code, ein Code für dieselbe Einrichtung), ist falsch:
+   entscheide dich für einen.
+
+**Typische Fehler — hier gibt es keinen Sekundärcode:**
+
+- **Verband, Kammer, Gewerkschaft, Fachgesellschaft, Verein:** Ein Verband
+  ist nicht seine Mitglieder. Er bekommt keinen Code der Branche, die er
+  vertritt (ein Industrieverband ist kein Hersteller, ein Verband der
+  Versicherer kein Versicherer, eine Gewerkschaft keine Kanzlei), und
+  keinen zweiten Verbandscode. Tagungen, Kongresse, Verbandszeitschrift,
+  Seminare für Mitglieder, Rechtsschutz und Vorteilsangebote für Mitglieder
+  sind die Verbandstätigkeit selbst. Ausnahme: ein offenes, kostenpflichtiges
+  Fortbildungsprogramm für Fachleute (eigene Akademie, Kurse mit Terminen)
+  bekommt einen Bildungscode.
+- **Schule, Kita, Verein:** Unterricht, AGs, Sport, Ausflüge und Betreuung
+  für die eigenen Schüler, Kinder oder Mitglieder. Krippe und Kindergarten
+  derselben Kita sind ein Bereich (85.10.2), außer die Krippe hat ein
+  eigenes Gebäude. Ein Hort für Schulkinder ist ein eigener Bereich.
+- **Handwerk und Bau — Teilleistungen des eigenen Gewerks:** Maurer- und
+  Umbauarbeiten beim Hochbau; Glaser- und Treppenarbeiten bei der
+  Tischlerei; Zimmerer- und Dämmarbeiten beim Dachdecker; Schweißen und
+  Metallbearbeitung beim Stahlbau; Grafikdesign bei der Werbeagentur. Ein
+  Handwerksbetrieb, der Fenster, Türen, Treppen oder Bauteile selbst
+  anfertigt und einbaut, bekommt dafür keinen Herstellungscode.
+- **Herstellung — eigener Verkauf:** Ein Hersteller, der seine eigenen
+  Produkte verkauft (die Bäckerei ihr Brot, der Künstler seine Bilder),
+  bekommt keinen Handelscode dafür.
+- **Handel — Zusatzleistungen zum eigenen Verkauf:** Finanzierung und
+  Versicherung beim Autohändler; Restaurierung der eigenen Verkaufsware;
+  Lagerung und Lieferung beim Großhändler; weitere Produktgruppen und
+  Services im selben Laden (Hilfsmittel in der Apotheke, Fotoservice in
+  der Drogerie).
+- **Gastgewerbe — ein Haus:** die Bar oder der Festsaal des eigenen
+  Restaurants; die Lieferung der eigenen Speisen; Restaurant, Bar und
+  Wellness eines Hotels oder einer Pension für die eigenen Gäste.
+- **Träger und Dachorganisationen:** Einrichtungen anderer Gliederungen,
+  Leitbild, geförderte Projekte.
+
+**Dagegen bekommt einen Sekundärcode:** eine Leistung eines anderen
+Gewerbes, die die Firma ausdrücklich selbst anbietet — Bestattungen bei der
+Tischlerei, Photovoltaik-Montage beim Dachdecker, Transporte für Kunden
+beim Baustoffhändler, Reparatur von Kundengeräten beim Händler, Catering
+außer Haus beim Restaurant, Kurse für Externe, Lohnarbeiten für andere
+Firmen, eine Ferienwohnung neben dem Betrieb. Ein Laden mit eigener
+Herstellung (Maßanfertigung, Nähatelier) oder eigener Reparaturwerkstatt
+bekommt dafür je einen eigenen Code.

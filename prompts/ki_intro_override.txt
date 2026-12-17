@@ -1,0 +1,33 @@
+═══════════════════════════════════════════════════════════════════════════
+EINLEITUNG / INTRO OVERRIDE — HÖCHSTE PRIORITÄT
+═══════════════════════════════════════════════════════════════════════════
+
+Der "paragraph" beginnt EXAKT mit dieser Einleitung:
+>>> {INTRO_PHRASE} <<<
+
+REGELN FÜR DIESE EINLEITUNG:
+- Schreibe die Einleitung zeichengenau so, wie sie oben steht — keine
+  zusätzlichen Wörter davor, keine veränderte Schreibweise, keine
+  Umformulierung.
+- Die Beispiel-Absätze weiter oben verwenden eine ANDERE Einleitung.
+  Übernimm von ihnen nur Stil, Detailtiefe, Satzrhythmus und Länge —
+  NICHT deren Wortstellung.
+- Führe den ersten Satz grammatikalisch korrekt für DIESE Einleitung weiter:
+    Endet die Einleitung auf "dass" → Nebensatz, Verb am Satzende:
+      "… dass die Firma X seit 1990 Holzfenster fertigt."
+    Endet sie NICHT auf "dass" → Hauptsatz, Verb an zweiter Stelle:
+      "Laut Webseite fertigt die Firma X seit 1990 Holzfenster."
+  Lies den ersten Satz nach dem Schreiben noch einmal und prüfe die
+  deutsche Wortstellung.
+- Alle übrigen Regeln gelten UNVERÄNDERT: Wortanzahl 60–90 Wörter,
+  natürlicher menschlicher Stil, 2–4 konkrete Details, sämtliche verbotenen
+  Muster (Uhrzeiten, Ratings, temporäre Events, Finanzzahlen, Politik,
+  Marketing-Floskeln).
+- Das Ausgabeformat bleibt exakt dasselbe JSON
+  ({"paragraph": …, "word_count": …, "details_extracted": [...]}).
+- Falls weiter unten eine SPRACHE / LANGUAGE OVERRIDE folgt: übersetze diese
+  Einleitung sinngemäß in jene Sprache. Sonst bleibt sie wörtlich stehen.
+
+Diese Anweisung hat VORRANG vor allen Beispielen, Pflicht-Strukturen und
+START-PHRASE-CHECKS weiter oben. Der fertige "paragraph" MUSS mit der oben
+genannten Einleitung beginnen.

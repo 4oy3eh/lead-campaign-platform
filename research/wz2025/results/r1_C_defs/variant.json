@@ -1,0 +1,16 @@
+{
+ "name": "r1_C_defs",
+ "model": "gemini-3.1-flash-lite",
+ "template": "rounds/r1/C/r1_C_defs.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 13,
+ "detailed": 0,
+ "candidates": "r_pool10p3v2",
+ "thinking_budget": null,
+ "thinking_level": "minimal",
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "r1_A_pool2 plus a block of short definitions that separate neighbouring codes (94.x members, 46/47 and maker-vs-shop, 41/43 sub-trades, same activity other object, 55/56, 73/74, 85), placed before the candidates.",
+ "author": "r1-C"
+}

@@ -1,0 +1,16 @@
+{
+ "name": "ret31_a2d15",
+ "model": "gemini-3.1-flash-lite",
+ "template": "prompts/v4.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 15,
+ "detailed": 0,
+ "candidates": "r_a2d15_docorder",
+ "thinking_budget": null,
+ "thinking_level": "minimal",
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "ref31_v4 with retrieval candidates r_a2d15_docorder (see retrieval/cands.py).",
+ "author": "retrieval"
+}

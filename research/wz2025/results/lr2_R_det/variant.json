@@ -1,0 +1,16 @@
+{
+ "name": "lr2_R_det",
+ "model": "gemini-2.5-flash-lite",
+ "template": "rounds/lr1/Q/q_k1.txt",
+ "max_secondary": 3,
+ "schema": "default",
+ "top_k": 10,
+ "detailed": 0,
+ "candidates": "r_snip10",
+ "thinking_budget": 0,
+ "thinking_level": null,
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "Determinism check: q_k1 + Q schema + floor mittel, identical to lr1_Q_k1m, on 20 golden docs.",
+ "author": "lr2-R"
+}

@@ -1,0 +1,1 @@
+r2_D_trim_rep golden/dev: answered 203, failed 0, $0.215; lab total $22.85 of $60.00

@@ -1,0 +1,25 @@
+═══════════════════════════════════════════════════════════════════════════
+SPRACHE / LANGUAGE OVERRIDE — HÖCHSTE PRIORITÄT
+═══════════════════════════════════════════════════════════════════════════
+
+Schreibe das JSON-Feld "paragraph" AUSSCHLIESSLICH in dieser Sprache:
+>>> {LANGUAGE} <<<
+
+REGELN FÜR DIESE SPRACHE:
+- Übersetze die Pflicht-Startphrase sinngemäß und natürlich in {LANGUAGE}.
+  Beispiele:
+    Deutsch  : "{KI_INTRO} …"
+    English  : "From your website we gather that …"
+    Russian  : "Судя по вашему сайту, …"
+    Italian  : "Dal vostro sito web rileviamo che …"
+  Nutze die in {LANGUAGE} übliche höfliche Geschäftsanrede (Sie-Form / formal).
+- Alle übrigen Regeln gelten UNVERÄNDERT: Wortanzahl 60–90 Wörter, natürlicher
+  menschlicher Stil, 2–4 konkrete Details, sämtliche verbotenen Muster
+  (Uhrzeiten, Ratings, temporäre Events, Finanzzahlen, Politik, Marketing-Floskeln).
+- Das Ausgabeformat bleibt exakt dasselbe JSON
+  ({"paragraph": …, "word_count": …, "details_extracted": [...]}).
+  "word_count" zählt die Wörter des "paragraph" in {LANGUAGE}.
+  "details_extracted" darf in der Sprache der Webseite bleiben.
+
+Diese Anweisung hat VORRANG vor allen deutschsprachigen Beispielen und
+Formulierungen weiter oben. Der fertige "paragraph" MUSS in {LANGUAGE} sein.

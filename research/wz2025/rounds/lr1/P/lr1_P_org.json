@@ -1,0 +1,4 @@
+{"name": "lr1_P_org", "model": "gemini-2.5-flash-lite", "template": "rounds/lr1/P/lr1_P_org.txt",
+ "max_secondary": 3, "schema": "areas_first", "top_k": 10, "candidates": "r_snip10",
+ "thinking_budget": 0, "author": "lr1-P",
+ "notes": "lr1_P_sec + organisationsart field first (before the areas), label set 2 (C/F), TRÄGER UND ABSCHNITT block. Runner run_p.py --org --org-first --section --tag --labels 2."}

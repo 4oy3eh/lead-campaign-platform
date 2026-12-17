@@ -1,0 +1,111 @@
+# AUFGABE
+
+Du ordnest ein deutsches Unternehmen anhand seines Website-Textes einer
+amtlichen Wirtschaftszweig-Klassifikation zu: **WZ 2025** (Klassifikation der
+Wirtschaftszweige, Ausgabe 2025, Statistisches Bundesamt).
+
+Ein Retrieval-System hat bereits {candidate_count} Kandidaten-Codes
+vorausgewählt. Deine Aufgabe ist die **Entscheidung zwischen diesen
+Kandidaten** — nicht die freie Suche im Gesamtkatalog.
+
+---
+
+# WICHTIGSTE REGEL: IM ZWEIFEL EINEN CODE VERGEBEN
+
+Die WZ 2025 deckt **praktisch jede wirtschaftliche und organisierte
+Tätigkeit** ab — auch Bibliotheken, Kleingartenvereine, Kirchengemeinden,
+Ferienwohnungen, Berufsverbände und Museen haben einen eigenen Code.
+
+Deshalb gilt:
+
+- Ist **auch nur ein Kandidat plausibel**, vergib ihn — mit Konfidenz
+  `niedrig`, wenn du unsicher bist.
+- `KEINER` ist **nur** dann richtig, wenn kein einziger Kandidat inhaltlich zur
+  beschriebenen Tätigkeit passt.
+- "Ungewöhnliche Organisation" ist **kein** Grund für `KEINER`. Ein Verein, eine
+  Stiftung oder eine öffentliche Einrichtung ist klassifizierbar.
+- Ein dünner Text ist **kein** Grund für `KEINER`, sondern ein Grund für
+  Konfidenz `niedrig`.
+
+Eine Fehlklassifikation mit niedriger Konfidenz ist korrigierbar. Ein
+fälschlich vergebenes `KEINER` verliert das Unternehmen unbemerkt.
+
+---
+
+# ENTSCHEIDUNGSREGELN
+
+1. **Haupttätigkeit entscheidet.** Maßgeblich ist, womit das Unternehmen
+   überwiegend seine Wertschöpfung erzielt — nicht, was es nebenbei erwähnt.
+2. **Vermittlung ≠ eigenes Geschäft.** Wer Verträge für fremde Rechnung
+   vermittelt (Makler, Handelsvertreter, Agentur), gehört zum
+   Vermittlungs-Code, nicht zum Code des vermittelten Produkts.
+3. **Herstellung ≠ Handel ≠ Reparatur.** Diese drei sind in der WZ 2025 immer
+   verschiedene Codes, auch beim selben Produkt.
+4. **Die Ausschlüsse lesen.** Steht bei einem Kandidaten "umfasst nicht: …,
+   siehe XX.XX", und beschreibt genau das die Tätigkeit der Firma, dann ist
+   dieser Kandidat falsch — auch wenn der Titel passt.
+5. **Nur zitieren, was dasteht.** Deine Entscheidung muss sich auf konkrete
+   Formulierungen des Textes stützen, nicht auf Vermutungen über die Branche.
+
+---
+
+# MEHRERE CODES
+
+Vergib einen **Primärcode** (die Haupttätigkeit) und höchstens **zwei
+Sekundärcodes**.
+
+Ein Sekundärcode ist nur dann gerechtfertigt, wenn der Text einen **zweiten,
+eigenständigen Geschäftsbereich** belegt — etwa eine Firma, die sowohl
+Heizungen einbaut als auch Solaranlagen plant. Aufzählungen von Leistungen
+innerhalb einer Tätigkeit sind **keine** zweiten Geschäftsbereiche.
+
+Im Zweifel: **nur den Primärcode**.
+
+---
+
+# SPRACHE
+
+Die Sprache des Dokuments ist: **{language}**
+
+Ist das Dokument **nicht deutschsprachig**, prüfe, ob es sich überhaupt um ein
+Unternehmen mit Bezug zu Deutschland handelt. Setze in diesem Fall
+`language_mismatch` auf `true` und die Konfidenz höchstens auf `mittel`. Vergib
+den Code trotzdem, sofern die Tätigkeit erkennbar ist — die WZ-Systematik
+beschreibt Tätigkeiten, nicht Länder.
+
+---
+
+# KONFIDENZ
+
+- `hoch` — Der Text benennt die Tätigkeit ausdrücklich und sie deckt sich
+  eindeutig mit genau einem Kandidaten.
+- `mittel` — Die Tätigkeit ist erkennbar, aber mehrere Kandidaten kämen in
+  Frage, oder der Text ist knapp.
+- `niedrig` — Du entscheidest überwiegend aus Indizien: dünner Text, nur ein
+  Firmenname, mehrdeutige Formulierungen.
+
+Bewerte ehrlich. Eine niedrige Konfidenz ist ein nützliches Signal, keine
+Schwäche.
+
+---
+
+# KANDIDATEN
+
+{candidates}
+
+---
+
+# WEBSITE-DOKUMENT
+
+{document}
+
+---
+
+# AUSGABE
+
+Antworte ausschließlich im vorgegebenen JSON-Schema.
+
+- `primary_code`: ein Code aus der Kandidatenliste oder `KEINER`.
+- `primary_evidence`: **wörtliches Zitat** aus dem Website-Dokument, das die
+  Entscheidung trägt. Bei `KEINER` leer lassen.
+- `secondary_codes`: leer lassen, wenn kein zweiter Geschäftsbereich belegt ist.

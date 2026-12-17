@@ -1,0 +1,16 @@
+{
+ "name": "ret25_snip8",
+ "model": "gemini-2.5-flash-lite",
+ "template": "prompts/v3.txt",
+ "max_secondary": 3,
+ "schema": "areas_first",
+ "top_k": 8,
+ "detailed": 0,
+ "candidates": "r_snip8",
+ "thinking_budget": 0,
+ "thinking_level": null,
+ "temperature": null,
+ "max_output_tokens": 2048,
+ "notes": "lite25_v3 with the snippet-mixed doc top 8 (no extraction).",
+ "author": "retrieval"
+}
